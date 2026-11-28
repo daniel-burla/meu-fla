@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-28T16:22:27.782832+00:00",
+ "atualizadoEm": "2026-11-28T22:34:32.194990+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 52
+   "itens": 37
   },
   {
    "id": "colunadofla",
@@ -23,23 +23,183 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 48
+   "itens": 55
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 89
+   "itens": 55
   }
  ],
  "itens": [
   {
-   "titulo": "Jogo do Brasileirão hoje: Botafogo e Bahia disputam a 37ª rodada neste sábado",
-   "link": "https://colunadofla.com/2026/11/jogo-do-brasileirao-hoje-botafogo-e-bahia-disputam-a-37a-rodada-neste-sabado/",
-   "data": "2026-11-28T14:59:13+00:00",
+   "titulo": "Torcida do Flamengo reage ao título do Palmeiras na Libertadores: 'Inacredtável'",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3BhMktYXzhPWWdlR001V2RrbC1rcFJ0Q213NXh0emd6N2ZnUGt6TWRya2pfeDVqTGFPM3hJNV9MRmEyeGxMaWJZR1RIcDJnUlhSelRJTUZxLW9fWXhWLVlSTzlCM1ZxZzNnaTM1Q3h1YXhsZDcyOG4tMnRjRUZjWnNySmRLYXVUejlpR25DWGNNNWwzVlF1d2FQNDhZQU1nanhrdzhGZ2JSRVZtWVhvdFE0b09VWURLTF9NUnRB?oc=5",
+   "data": "2026-11-28T22:29:25+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo chega a Curitiba sob gritos de \"decacampeão\" na última viagem de 2026",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/28/flamengo-chega-a-curitiba-sob-gritos-de-decacampeao-na-ultima-viagem-de-2026.ghtml",
+   "data": "2026-11-28T22:17:45+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Coritiba x Flamengo: informações e palpite para o jogo O Flamengo desembarcou em Curitiba para a partida deste domingo, às 16h, no Estádio Couto Pereira, contra o Coritiba. O time foi recebido por torcedores com faixas…"
+  },
+  {
+   "titulo": "Palmeiras conquista o segundo tetra do Brasil na Libertadores e iguala Flamengo; veja ranking por times",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOanRadDFVa3I0aVpXaXR0VkRUcU1rVC1tWHVWV1c2aFduNEZsWUxCZjJUOFotNW84eUtTMGluX3VNS2xLdzBsSkItalNVVjNOUlBvNk4zYVlBbmpETUpvaTkyNVBsRi1XZk8yMlZzcER5dXY5Zm11YXpKNklTVEVKd0dlOUEwc25KMkl3Mm9JTUVCX2NnMFpGUWQtWkhlOENQNE1wenVtWGNoN1BaWlEtMU1vemFwQ0V4NVhQQXZzNWFXM1JIMWcweXpRSFR2YzQ3TGR3NURNZnVWcTVRZWF2QWY0czZQX09fVHpsN3FneWxMd1JRNGVIVmpqbi0?oc=5",
+   "data": "2026-11-28T22:15:39+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Palmeiras iguala Fla, e Brasil vira país com mais títulos da Libertadores",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3d2RkcwTmxiTlhkVllGRVpjek5CVnRmQXlJVzcwRUxXYlh6RGhIVWhXS1Z6OWd6dzRmalVUaHlsWlI2R1FqN3dMWUZBVjgtUXFUSHFhUHI4cHFfNVlybFdlY1ZoUlpiS2VhaWloT3BBUTZnU25aS1N5cEJKMnVMX0cwQVVpc2ZrNDdkSERaWWJWa2VjUXkyN0JlcFc2VWdHNTZvcldJMzhkVDhfQ2dyRTBLQlA0a241UjU3NTlveW9ON2NQN3FDLThfSFV3aGowb2M1dlMwN0xYZWpw?oc=5",
+   "data": "2026-11-28T22:11:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Palmeiras é campeão e iguala Flamengo; o ranking da Libertadores",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHRidWlpS2Q3dGV1LXNKOC1VTWtHWTRKSi13NU41VGJHZjZJM09xaEY3QXBuUjlRMk1rZ0FDeGhmYkhDR0M4ckhmY0gzMWlxYzZWQ1pYdDM3c2JlcnJqS0YwQmp5OVkxWGpWeEdYVldTS0w1YURBeGVma1Y0RnNnMVBNZE9CS2VsODV5V0xZcjByUTV3WUVIRmFkRnNEYmdpTVdNak90ZmdmT1prMmZPUThHMm1mbHdYZkhvbmdONnd6QVU?oc=5",
+   "data": "2026-11-28T22:05:21+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Palmeiras supera Estudiantes, vence a Libertadores e iguala quantidade de títulos do Flamengo",
+   "link": "https://colunadofla.com/2026/11/palmeiras-supera-estudiantes-vence-a-libertadores-e-iguala-quantidade-de-titulos-do-flamengo/",
+   "data": "2026-11-28T22:04:55+00:00",
    "fonte": "colunadofla",
    "fonteNome": "Coluna do Fla",
-   "resumo": "Veja horário, onde assistir e a situação de Botafogo e Bahia na tabela Botafogo e Bahia se enfrentam neste sábado (28), a partir das 21h (horário de Brasília), no Estádio Nilton Santos, no Rio de Janeiro. O duelo vale p…"
+   "resumo": "Palmeiras venceu o Estudiantes com gol de Ramon Sosa e se tornou tetracampeão O Palmeiras encarou o Estudiantes (ARG) neste sábado (28), pela final da Libertadores 2026. O jogo aconteceu no Estádio Centenário de Montevi…"
+  },
+  {
+   "titulo": "Destaque, ex-Flamengo celebra acesso à Série A do Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkJ1OFNobTlaQjhhNFhzellMYzRIU2VKMm1ZbWhFUmd0UEpmMU9ySHJLaG1qUTV2NTZLbWEyRUJvWFAyeU50bTBjdWxGRkg2OS0tWWpjbkJQaVBJYm10RGtIVWE3ZkF1czVTbnhqY1pYMER2b1V0cW5yQVotck1zRHB3SHBBS1dOYUgzYjI4elRCbFl1VDlxMGZ1bjB5M1Zwd1lmSWFESFFoVnI0RnVEQUNycGp4SWNZ?oc=5",
+   "data": "2026-11-28T21:08:37+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo conhece calendário do Carioca de 2027; veja os jogos",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0MyMXB5NnpnaDEtWkJvUFpOdjBYM1BHajFyelBsQTJWWDBJWm11d0Q4T2QzMHI1X2l0YUpIZXJ5MjctU3ZJUDRxWWRweElXdEJ3MGJpeUg0T3N6Q2EtaVVlTmEwOGdfdU1FdVBFbkt1R043bGlMR2JwQjF6WkhzbUFCdV83cy16SDN2TUg2Ni13VF9fNDlXT0FwbG5pN2Ez?oc=5",
+   "data": "2026-11-28T20:58:24+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "River Plate quer contratação de Pulgar, do Flamengo, para 2027",
+   "link": "https://colunadofla.com/2026/11/river-plate-quer-contratacao-de-pulgar-do-flamengo-para-2027/",
+   "data": "2026-11-28T20:54:59+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Time argentino mira Pulgar, mas saída do Flamengo é difícil O River Plate (ARG) acompanha de perto a situação de Erick Pulgar, volante do Flamengo, e pensa no chileno para a temporada de 2027. A informação é do diário O…"
+  },
+  {
+   "titulo": "Flamengo provoca Palmeiras durante a final da Libertadores",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNEhlS0dpSzVVZzNqWnFNU2dTR1A5ZVRCZzJMUnZncWljQmpxcTVmSkpLdS05QjBRWG90Tm9LWG1IdnB5bEotdWgyV09yLUlDOS1TTTVQQ1E2SDljaEFBLVFGclkyQUxpVGcyVDQ0WG5LZzB1MC04dGdYajQ5UzZ3aGhTZ0R3MUFxUXhiaVpiRTV5Y2xjbmhUUTZRRUkydGsydm13OTJnZ1VnOFpSYkVROHEydl9PMnJCOWFzV3RabjhJRlU?oc=5",
+   "data": "2026-11-28T20:22:09+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "AO VIVO E COM IMAGENS: assista a Palmeiras x Estudiantes, na final da Libertadores",
+   "link": "https://colunadofla.com/2026/11/ao-vivo-e-com-imagens-assista-a-palmeiras-x-estudiantes-na-final-da-libertadores/",
+   "data": "2026-11-28T19:56:38+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Palmeiras e Estudiantes (ARG) decidem o título da Libertadores 2026 neste sábado (28), no Estádio Centenário, em Montevidéu. A equipe brasileira tenta igualar com o Flamengo e chegar ao quarto título da competição. Enqu…"
+  },
+  {
+   "titulo": "Veja escalação do Estudiantes para final da Libertadores 2026",
+   "link": "https://colunadofla.com/2026/11/veja-escalacao-do-estudiantes-para-final-da-libertadores-2026/",
+   "data": "2026-11-28T19:45:28+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Time argentino busca o 5º título contra o Palmeiras, neste sábado (28), às 17h, no Centenário O Estudiantes (ARG) definiu a escalação para a final da Libertadores contra o Palmeiras. O jogo é neste sábado (28), às 17h (…"
+  },
+  {
+   "titulo": "Veja escalação do Palmeiras para final da Libertadores 2026",
+   "link": "https://colunadofla.com/2026/11/veja-escalacao-do-palmeiras-para-final-da-libertadores-2026/",
+   "data": "2026-11-28T19:16:10+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Palmeiras divulga escalação com Sosa e sem Vitor Roque para a final da Libertadores O Palmeiras divulgou a escalação para a final da Libertadores contra o Estudiantes (ARG). O jogo é neste sábado (28), às 17h (horário d…"
+  },
+  {
+   "titulo": "O torcedor do Palmeiras não tem medo do Flamengo!",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1dxdWZHd0d0Y21oUWtZZ3FaWjQ5NnA5ZXhlMFowdlVxZmhhZjJ3RFBOclZHbEwwVkZ5UTZQTG84eWljSWtBbVc0YXptQmlvMVVlX1VraDRlcUNxR2gxNy03Y3FVS0VpMTVBWlBHbFFDR0dpTXZEbmVILUxURWFWdDhFUy1rblpBNVdlVmswSWlNb2FNVFdzS2lEcTVOZ25KSXdFdGw0M2dvcmM?oc=5",
+   "data": "2026-11-28T19:14:21+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Coritiba x Flamengo: onde assistir, horário e escalações pelo Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakFmSzV4SGZJSEFGRm1GRVRwZGNSaElENDFmMXNfNzNMYVJLejF4ajc3aEZxdEp1QnNuR2lWMGpkMW1SMjRETzdScTlGRV9wZHFpQUdjNjVybnp3bFNBSVB5d1hUcHVNRHRubk5abnlHZjlzUjEzd0JQRDQ0M25CRjd0ZURZRjJ1VmtPc3VWNno5UjJ3TmhtbE9tM2xJSm8?oc=5",
+   "data": "2026-11-28T19:08:57+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Escalação: Flamengo tem desfalques no time titular para enfrentar o Coritiba",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjFneTZFbG0wdG5NX3ZUaTlLUnpMcm9nZWRhTGhQaXRVZXVyZmM0TUZ4UUZENGs2a3h2ZFhJVUpJNHprNzNlR1pKaWNfdnBQajNiYlRSaVFFUUt1N25QMjNWMDlqMDl0Z2RGY1kxalBJNDFVZUZ5Y2hLbnYtUi16TzdWMnpOUEdBaWxNNTBNQmNDb1JSeEdGbFdSZDNNWXIyTmtoYUpiX3hBY3dBY1BXVEJFOFE?oc=5",
+   "data": "2026-11-28T18:23:49+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Rossi é poupado de penúltimo jogo do Flamengo no Brasileirão",
+   "link": "https://colunadofla.com/2026/11/rossi-e-poupado-de-penultimo-jogo-do-flamengo-no-brasileirao/",
+   "data": "2026-11-28T18:20:14+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Rossi jogou o ano todo e acabou de fora da última viagem após título do Flamengo no Brasileirão O técnico Leonardo Jardim optou por não relacionar o goleiro Agustín Rossi para Coritiba x Flamengo. O jogo é neste domingo…"
+  },
+  {
+   "titulo": "Mesmo após o título, por que Coritiba x Flamengo ainda vale muito no Brasileirão? Assista",
+   "link": "https://ge.globo.com/pr/futebol/brasileirao-serie-a/noticia/2026/11/28/mesmo-apos-o-titulo-por-que-coritiba-x-flamengo-ainda-vale-muito-no-brasileirao-assista.ghtml",
+   "data": "2026-11-28T18:07:06+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Coritiba busca classificação para a Sul-Americana contra o Flamengo Coritiba e Flamengo entram em campo neste domingo, pela 37ª rodada do Brasileirão, no Couto Pereira, em Curitiba. Campeão antecipado da edição de 2026,…"
+  },
+  {
+   "titulo": "Fla: Bruno Henrique, Leo Pereira e Plata são desfalques contra o Coritiba",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3hmcWVubWRNbWxOWG1uLVlzRzBiOTJ3a3Y1T1ZoM2lDdkhVeGNEZHIxc0pwdk9jbmh1Vnlmb2ZqRlRUT1doRlpYTjNCa3BkeWNzZkZER0MwSlFzQTlyYS0yZElMMU9PcG5sVkZSU05wLVZFNzJ1MjQtTTJvTkk2Ry10ZXk5OEdieHRIZlVodU1tRmQtR2lNcEh3S3MxMzBGV1VkclFjNzc3WlR4aDdlRzFHU3JlaVlvUmFnRmpFUTM?oc=5",
+   "data": "2026-11-28T17:57:51+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "SAIU! Sem Bruno Henrique e Léo Pereira, Flamengo divulga lista de relacionados para jogo contra o Coritiba",
+   "link": "https://colunadofla.com/2026/11/saiu-sem-bruno-henrique-e-leo-pereira-flamengo-divulga-lista-de-relacionados-para-jogo-contra-o-coritiba/",
+   "data": "2026-11-28T17:40:28+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Flamengo enfrenta o Coritiba, neste domingo (29) Atual bicampeão brasileiro, o Flamengo se prepara para o último jogo fora de casa no Brasileirão 2026. Neste ínterim, pensando na partida contra o Coritiba, neste domingo…"
+  },
+  {
+   "titulo": "Bruno Henrique e Léo Pereira estão fora do jogo contra o Coritiba; veja os relacionados do Flamengo",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/28/bruno-henrique-e-leo-pereira-estao-fora-do-jogo-contra-o-coritiba-veja-os-relacionados-do-flamengo.ghtml",
+   "data": "2026-11-28T17:33:13+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Coritiba x Flamengo: informações e palpite para o jogo O Flamengo divulgou na tarde deste sábado a lista de relacionados para enfrentar o Coritiba, e o técnico Leonardo Jardim ganhou mais dois desfalques para a partida…"
   },
   {
    "titulo": "Saiba onde assistir ao jogo do Flamengo x Coritiba, pelo Brasileirão",
@@ -48,6 +208,14 @@
    "fonte": "colunadofla",
    "fonteNome": "Coluna do Fla",
    "resumo": "Flamengo encara o Coritiba neste domingo (29), no Estádio Couto Pereira O Flamengo entra em campo neste domingo (29) para enfrentar o Coritiba, pela penúltima rodada do Brasileirão. A bola rola às 16h (horário de Brasíl…"
+  },
+  {
+   "titulo": "Coritiba x Flamengo ao vivo hoje 29/11: siga placar agora | Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDhSUUd3RmJUaXl5Ui1ETElheTRSMVc5ZTQzbFJtdTlRMW42VUlOb3l6TFhuMlhoU0xzaEdYNWZRS2FLLS1KazdpR3F6T1VpcmUxQ0dha254YzRFTUZRRXdXRFhBTllGeDJJYW95RXFjaWNweWtQTnZTcldZLU85Qm5aaVdSSEx3aUg5anhReWh5dw?oc=5",
+   "data": "2026-11-28T12:05:12+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
   },
   {
    "titulo": "A reação do campeão da Libertadores pelo Flamengo após acesso do Vila Nova à Série A do Brasileirão",
@@ -82,6 +250,14 @@
    "resumo": ""
   },
   {
+   "titulo": "Rafael Reis: Palmeiras pode alcançar Fla e virar maior campeão do século na Libertadores",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelF2aG4zanBoSzNJRUwtc0lsS2dBXzZUSVJlLWhqMk9MY2hQR3ZsMFU4VHhrOU91NjBZNFQ4Vkc5Q0hvbDFaSE9LY1EyYVNhUFd0dkNkUXhXWG1VMHAxck1vWmk4WkZLVENmNTZrRkhUeEJIUTBXYTZGUFcwRENoT2F1U1RfZ01saEIzLXBDVm1veTYxZDFTdXFTd2d2QzRMZDlEYTlianQ3OGRYSnE2YmZ0YURYdEE5dHZMWXVnWFZVYUtjbEJnOG9Cd2xmM21iQnFfZFZiN2d4Zl9MZkQwYWpKNA?oc=5",
+   "data": "2026-11-28T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "Já campeão, Pedro mantém foco por artilharia no Flamengo e adia resposta a Boto sobre renovação",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/28/ja-campeao-pedro-mantem-foco-por-artilharia-no-flamengo-e-adia-resposta-a-boto-sobre-renovacao.ghtml",
    "data": "2026-11-28T07:00:01+00:00",
@@ -90,52 +266,12 @@
    "resumo": "Top 10: Maiores golaços do Flamengo no Campeonato Brasileiro de 2026 O título antecipado do Campeonato Brasileiro fez o Flamengo já começar a olhar para 2027, e o presidente Bap espera nos próximos dias uma definição de…"
   },
   {
-   "titulo": "Dois campeões da Libertadores pelo Flamengo pedem para sair do São Paulo",
-   "link": "https://colunadofla.com/2026/11/dois-campeoes-da-libertadores-pelo-flamengo-pedem-para-sair-do-sao-paulo/",
-   "data": "2026-11-28T01:22:49+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Com passagens marcantes pelo Flamengo, Dorival Júnior e Rafinha anunciaram saída do São Paulo Dois nomes com história no Flamengo estão livres no mercado. O técnico Dorival Júnior e o gerente de futebol Rafinha anunciar…"
-  },
-  {
-   "titulo": "Vitão aponta diferenças entre Filipe Luís e Jardim e revela ‘susto’ diário no Flamengo",
-   "link": "https://colunadofla.com/2026/11/vitao-aponta-diferencas-entre-filipe-luis-e-jardim-e-revela-susto-diario-no-flamengo/",
-   "data": "2026-11-28T01:21:47+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Zagueiro do Flamengo teve baixa minutagem no ano Vitão pouco trabalhou com Filipe Luís. Afinal, o zagueiro chegou ao Flamengo no início do ano e, em março, o treinador foi demitido. Porém, o atleta vê tempo suficiente p…"
-  },
-  {
-   "titulo": "Time de Lincoln, ex-Flamengo, volta à Série A do Brasileirão após 41 anos",
-   "link": "https://colunadofla.com/2026/11/time-de-lincoln-ex-flamengo-volta-a-serie-a-do-brasileirao-apos-41-anos/",
-   "data": "2026-11-28T00:54:44+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Vila Nova, que não joga a primeira divisão desde 1985, confirmou acesso nesta sexta-feira (27) A Série A terá grandes novidades em 2027. Depois do acesso do Novorizontino, estreante na elite, agora o Brasileirão terá o…"
-  },
-  {
-   "titulo": "Campeão mundial coloca Arrascaeta acima de Messi; ídolo do Flamengo reage",
-   "link": "https://colunadofla.com/2026/11/campeao-mundial-coloca-arrascaeta-acima-de-messi-idolo-do-flamengo-reage/",
-   "data": "2026-11-28T00:16:15+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Torcedor declarado do Flamengo, José Aldo Júnior rasgou elogios ao camisa 10 do Flamengo Arrascaeta é melhor que Messi, Maradona e Pelé? Na visão de José Aldo Júnior, sim. O ex-campeão do UFC e lenda do MMA mundial exal…"
-  },
-  {
    "titulo": "Flamengo faz acordo com Estrela Amadora para receber dívidas por André Luiz e Igor Jesus; veja valor",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/27/flamengo-faz-acordo-com-estrela-amadora-para-receber-dividas-por-andre-luiz-e-igor-jesus-veja-valor.ghtml",
    "data": "2026-11-27T23:54:39+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
-   "resumo": "Bancada do Tá na Área dá nota para o trabalho de Leonardo Jardim no Flamengo; veja O Flamengo formou um acordo nos últimos dias com o Estrela da Amadora, de Portugal, para conseguir receber as dívidas referentes às vend…"
-  },
-  {
-   "titulo": "Bom para o Flamengo? Argentina segue o Brasil e aprova proibição de patrocínios de bets a clubes de futebol",
-   "link": "https://colunadofla.com/2026/11/bom-para-o-flamengo-argentina-segue-o-brasil-e-aprova-proibicao-de-patrocinios-de-bets-a-clubes-de-futebol/",
-   "data": "2026-11-27T23:28:42+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Em setembro, Bap comentou que os times argentinos estavam em festa com veto no Brasil O Senado da Argentina aprovou, na quinta-feira (26), uma lei que proíbe a publicidade e o patrocínio de casas de apostas online a clu…"
+   "resumo": "Bancada do Tá na Área dá nota para o trabalho de Leonardo Jardim no Flamengo; veja O Flamengo firmou um acordo nos últimos dias com o Estrela da Amadora, de Portugal, para conseguir receber as dívidas referentes às vend…"
   },
   {
    "titulo": "Andreas recorda escorregão na Libertadores de 2021 e revive trauma no Flamengo",
@@ -282,14 +418,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Everton Ribeiro deve deixar o Bahia em dezembro, e Flamengo aparece como opção",
-   "link": "https://colunadofla.com/2026/11/everton-ribeiro-deve-deixar-o-bahia-em-dezembro-e-flamengo-aparece-como-opcao/",
-   "data": "2026-11-27T14:29:17+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Meia de 37 anos quer seguir na ativa, e o clube pode ser Flamengo, Cruzeiro, Coritiba ou Corinthians Éverton Ribeiro deve deixar o Bahia no fim do contrato, em 31 de dezembro. A informação é do jornalista PVC, em coluna…"
-  },
-  {
    "titulo": "Flamengo mira analista de time da Premier League para o departamento de futebol em 2027",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHdqVDYwWU1neGdiSWZZS1NmcE8tbXlMVkR4azJIeUFJSFNNeU1Nb0txbWZ4SU9zSVVVeThWZG4xcGFkdzhjd0ZXSDA1cTZhN3JjbUlENVNiaHkyTDlKa09jeFRKTy1MMFNrSnl6bkJ3YkZReTV3YjRudEtDX0hyTW5VRjlLQ0xmak1fc2xZUWIzSEtWME9DSG0tQ3lmZWF3enRURXZSOU9RUlJ4TkRid1dqelRqRGJDc2JiNzIyVjhTMDRSVTJLY0Z3?oc=5",
    "data": "2026-11-27T14:21:00+00:00",
@@ -365,14 +493,6 @@
    "titulo": "Vídeo: jogadores do Flamengo fazem festa e cantam música nova",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW54anlVZmpkblREZXZSbW5jT2xISTZBbDkwT3FhcVBsNnU5amdXcDI0SjMtTzNKTWptM2R3U2FaeXBWQjZlaUZYT3V0a2xiWVZ3ZUhBYzRLOGR0bDJBOTdVdnFBc05NZDl1WHBVZVVFWU11NHE0RU5rREFLSTF0LWNHSnRyYWFFcGtOVkdwVlNhckI0SlpFQW9UbHA1enJSNXgzWkEyV2w1TVFoWWdwM2RMblMwQVNLZDFiR0dR?oc=5",
    "data": "2026-11-26T23:00:57+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jogadores, comissão e funcionários do Flamengo celebram título do Brasileirão em festa no Rio",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUxNNmhaWUdXSDYxeE1qSHV1dmp6a3cyYXk1c2ZWVmExbEhndHZzb2JvMTVEZzRuZk5rbGVaOVpGMWtUSnhkZi1RRUh5STBUVU41U1lpN21aeWlKbWprVFN3QmNKSlJUYlVhVWtfcmg2M0N1bFBUU0k2RDdaS043UFQ5VlNwc2tfYlFaQ01nWGZpVE1ES2J1SmE1cExQNWpYNkdCZ2c0NWViclFZU0xYbUtrMUQzOXRxSzh2eThGRnQtdw?oc=5",
-   "data": "2026-11-26T22:56:23+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -538,12 +658,36 @@
    "resumo": ""
   },
   {
+   "titulo": "Samuel Lino canta música criada pela torcida do Flamengo; veja",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVTltbXF6SkxPelpUQzVVRnBfZHUwX0VJSVZyLUp2Y3R3M055QW5Ca1h2N3AyQjVIRkNQdG9CaVRoUGNsRHZrY01mNXNfejFXLVkzS2l3VndrTWJLWjV2UlRjZGtyc3lTRlRSTkV3OU9wT3E1Q29zSVplb2JQM1ExejljekNJZXBpcEI5NTUwUEFSVUFNMTE2SHZWWFdLMjJGTGZnNWxObkhSaDZNZFNaWFdR?oc=5",
+   "data": "2026-11-26T14:51:56+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Presidente do Flamengo, Bap defende redução de número de rebaixados no Brasileirão: \"Futebol não suporta\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/26/presidente-do-flamengo-bap-defende-reducao-de-numero-de-rebaixados-no-brasileirao-futebol-nao-suporta.ghtml",
    "data": "2026-11-26T14:15:11+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Flamengo não antecipará férias dos jogadores mesmo com título O presidente do Flamengo, Luiz Eduardo Baptista, o Bap, se mostrou contra o sistema de rebaixamento adotado pelo Campeonato Brasileiro, que determina a queda…"
+  },
+  {
+   "titulo": "Flamengo adia venda de ingressos para jogo contra a Chapecoense por instabilidade no sistema",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3M5ZVVlVEFxOE9xZWNBd0xrYkNKUlYxb1N5Z1RMYzItZUktaFhYLTZGaU9CaGMyNTV4MFB6YVJJUkJjSjRVaEdfYmM1aDU2MmhhWmVwbjNXT052aEdBYnBEdEtUeUpZcEhjcVBDMC0zM3RTOUJwY0tydEZiM3luZ05VWC1YYkRvb1I0bWNDdGNzWllLRmxIWnlFQXNPWDZyRDNrck9TcHQxdFc3S2FJaU85Y21kclZIQk8zLWNUSDdvdVhUS29nSHppNA?oc=5",
+   "data": "2026-11-26T14:06:03+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Zico reage sobre volta de Gabigol ao Flamengo: 'De braços abertos'",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2pLaDNCeG9MWUdpc0J2RnVqVnVOQ0NsMk5HWGVPQ192bjNxRG5LUzRNWTlucEFLSTNMcVF5RmszYnBQRUVWcXZYa0JXZUc5amN6NXpMcW5QS1pIR0YzZjZJUlNONEl2WGYxWWZpRy1FTUo2OVBkVnYxa3Vsak1HNFF5aVNsYmV5Q1NIeVRqNDl6WkcwT0hwNC1KQlZqUzRGcmt2UnZPMFNuWms0S3Qw?oc=5",
+   "data": "2026-11-26T13:48:31+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Flamengo: o que diz Justiça sobre ex-dirigentes ao julgar recurso do Ninho",
@@ -591,6 +735,14 @@
    "data": "2026-11-26T09:10:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Coritiba x Flamengo ao vivo: onde assistir, horário e prováveis escalações pelo Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWE10bm1yOHNiVTNnTkZDWDUtalhIWFFPcEpuUXZXaVNUNkhPUElsbHFyMWVQdUdENkY1Z2wwc05EQ3cxbG9ETGdtemJ4Z2FocWsyTEZDR3hPWmFMU2tMQWdQc0YyQmVraTZJMl81WnZBcW1xMDd3aHo1bmF6WHBKSzdySk1GdGI0NnU5Q19fUjM2cFlsRjlILWJjakpxSzRKeDRBbEhBUnZTdEZpaFNkT2dIQU8zQ3dqd0xNeWZTQjd2Z2wtWEtqMVpnT01iMWtQUHpkS1FzZU15bU52UUxfZE10bzdSY18yVlpacU9jSQ?oc=5",
+   "data": "2026-11-26T08:33:27+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -858,11 +1010,27 @@
    "resumo": ""
   },
   {
+   "titulo": "Guilherme Bala relembra Palmeiras x Flamengo em 2020",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUwwdnRZcG9HT2dkcnlFb0I4Vk45bF9URFBwQkppaUh4ZXVHa0N1cE82d1JOT0ZSVzNRbXJ4TGtZZkZIVkpiNDJWSHA0LTQteXNiMURrbmtPYmptajRZUDFrVFNQcWYyWE0xUDV6RnY0cmFaVXhrR2k3U2FhQ2xDREE0U2VqQmNyZjFIaTVlSjBnYjZhb0ltN2tkU0t5QTRCelRaREt1WV94cGlEU1oweE1pM3dPeGNvYkhYcnZBSUtFU1E?oc=5",
+   "data": "2026-11-25T11:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Título brasileiro coroou consistência do Flamengo sobre os rivais",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRHdJbGNXS0tnMllVWks4UHdOX3pCc19nNjZSZUhXWXduRV90bDdISGRPenhrVGhZS3pBSTlvYkktcS1IOTF5cHpQSGJVZkVHSnFST1hBcm8xa2lQXy1JT1VYdXhuWGpORTNJOWllQkRoVXNQdGVZVC1JeEs4R2k5WU1nczlNUkJwMDEySHlkNHl1VEZ2QlcxNUlHSFloalRPR2NxTzFJd0NDanp0Mm9xbkp2SVZxdXdfb3c?oc=5",
    "data": "2026-11-25T10:00:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Rodrigo Mattos: Como posição do Grêmio interfere no prêmio de campeão do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOclpTQm1qbElqeUU0RU9jT0ZlNmtTUzNKRGNKc1VoclU3YkJWRERzbVU2SWptRFZRWFdxb2J6T0pfLXV5OU01b0VpNEZ4UFAwb0VfZ0NqUnphXzF3WFdzTHA5WlZ0SDRCMl9WZlo1cFl1VmVtTEZnQl9LQ2gwYk5HQ094RUJoaWNKd1ZlaGM4SkZ3WGtaTFMxQTh3VFRpM0xxUUxDVWlCMjV4MGt4S1Q4NktzSHhqcEFuUXp4MmJRaV9TTGp2ckRaOE1lN2dxdEhURWJCN1VobFFSdw?oc=5",
+   "data": "2026-11-25T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -914,9 +1082,9 @@
    "resumo": "Flamengo não antecipará férias dos jogadores mesmo com título Campeão por antecedência, o Flamengo corre risco de ter um desfalque para as última duas rodadas do Campeonato Brasileiro, contra Coritiba no domingo e Chape…"
   },
   {
-   "titulo": "Justiça condena dois acusados por incêndio que matou 10 atletas do Flamengo no CT do clube",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQjhqT2VxSVJzTmNsSC16N2NLREhISlY2MXhOd0k3NU43X2FQTDAwN0daaEFIM0pfWVhNOXoxeV8xZDFzNWlrN2VDYVI4OW9SMllSNGd5YkstMk5XbU13RV85ZTlwTklkUGJVTHRCSEQtalRXaHdLdW9DWEY3OHdzdmc4dUdUZW1RZjlub1N6d2NhaEIzeEhxVnNReXNlUnZKZTR0ajZqVVRBN3drRm5VSXZpR1g1SWpnVWVtVU1IWnp2VUQ4T2pieFJORVRJcHF2QWUyRWRmU2lHVGdkRFE?oc=5",
-   "data": "2026-11-24T20:49:00+00:00",
+   "titulo": "Mauro Cezar Pereira: Ninho do Urubu tem 2 condenados e 5 absolvidos. MP avalia se pode recorrer",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMy1HVWtRQ0pVelcwZGNLdHlqREwyMjRrS05hUG5JUnBTaDVYWGlLRElKeS1LWVZsdXBNdnZQcDRlS3FEY0Q1ejNuT1lheWtBandKWlVjbF9MbVd6QkdUV0RTZnhlRFpaanh5cmc1X0gwS3lOcG1PdkN4MUw3enNuMTlpY3NDZ241dDMzcEk4VTBQN2NzSko3UjJwODVYZjJXNGlFLWlwLUg3WVZ3X2w4dWt5eFl5azUtU0JRMG1DdzVEb19wdWtST0k0d25hQ1RaQkc2enZCU0c3VFdJRzJqcVR6ejI5Y3E4ajhB?oc=5",
+   "data": "2026-11-24T20:42:03+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
@@ -1042,14 +1210,6 @@
    "resumo": "Leonardo Jardim falou sobre a missão de substituir Filipe Luís O técnico Filipe Luís passou a ser alvo críticas na imprensa francesa por conta do desempenho ruim recente do Monaco no Campeonato Francês. O time dele, que…"
   },
   {
-   "titulo": "Sesc Flamengo x Osasco na Superliga: horário e onde assistir",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN2Iwc2hiWnZIanJhODE4LTREeFFsNGhaWThQQTBZWGRrSUtsUDEtRW40RnVrVmlVbUdIcTlTY2lzQmVCaDZubFRlcWtibGUwRU1sMDZ5c1pUaFV1X3JOYkJLRk5pLXhIZXJqLUhMZnRhT2RPbzI3Y2hmbmtzVDZFU2NWUmttLUFsalpTR0FoTUt4bGFGdjFGY0xKSQ?oc=5",
-   "data": "2026-11-23T21:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Jardim agradece aos jogadores do Flamengo pelo título: \"Se não correrem pelo treinador, ele está f***\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/23/jardim-agradece-aos-jogadores-do-flamengo-pelo-titulo-se-nao-correrem-pelo-treinador-ele-esta-f.ghtml",
    "data": "2026-11-23T19:43:37+00:00",
@@ -1072,166 +1232,6 @@
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
-  },
-  {
-   "titulo": "Saiba qual foi o ibope do título do Flamengo no Brasileirão contra o Palmeiras",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTFwaU1seFpNV1hQWXpTRjhHbkdmc0podDlhdlFmYkxhVzJxMlplQ29IaVlrMmV3aEZaSTB0LXNFNjUxYzhtYkVLdEJSdlRERl9hOUdOb0VJOHpZU0RjbUgxcTZHTlBmdlIwSWVnbElYUjVOSGlJbGpyWktfLS1xMk9qWl8tQUZuWV9jVVl3a2pmY1ZGeVJlWTFTVkR6MklDbFNmc3VCZWIyMXZXMFFDNXFBenpPVEdWcXZyVXl0czE0WkdKeHNOOVZSQk42Qmh5eEHSAeABQVVfeXFMT2IxTVowazB0UXRYNUhLcTc4cXVvOHRPVmNocW05bmtWZ09ubkdiR2t2RXBWaVZneTdYcUwzcTZfOVBocXV3TkJNRkJ1YTZWUWdUS29Qa1puTFFEUDlPb2twOXM0YmxRbWE2U2VxU0R1UmRvWExlQ21ITm0tV3NiWnUtaHFrV3pTVDE1S0ZVOGRBQ0MyVG9FaUowVzdSTnV1d2VQYTNyZy05ejU0N3FweTcyUk9wT0ltRktwVzR0ZkFlbEd2c3g2WFVYYTM3V2h5OEN4NUx2X2JWbWtKNjhEVWQ?oc=5",
-   "data": "2026-11-23T16:57:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo tem 'vitória' em processo de R$ 43 milhões contra Gerson antes de decisão final",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDh0Mk5vTVdLMVdnX2w4VUtUNnBySDQybU5VbDBLV1NHWDB6RWpLeVFrbTJpMEg4ZEp0T2xuTDFrZ3ltbmhqVkpWVnFZd0d3YmE1LVkxVjBPM3ZOOGJyQVRoTVFqLVdZb3YwMGlXNGdZcUZEaU1UU25QN28tdlhJMXVXRzJ1UlRwQm11bWhRNTJHQW1rVjhSOTRhcXlPYlBvcG9RZzlRODlzMnkxTnBWTlFFWTFpWjE0NGVTZFVR?oc=5",
-   "data": "2026-11-23T16:52:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "MPRJ apresenta recurso para reverter decisão que absolveu denunciados por incêndio no CT do Flamengo",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/23/mprj-apresenta-recurso-para-reverter-decisao-que-absolveu-denunciados-por-incendio-no-ct-do-flamengo.ghtml",
-   "data": "2026-11-23T16:30:41+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Justiça absolve sete réus acusados por incêndio no Ninho do Urubu O Ministério Público do Estado do Rio de Janeiro (MPRJ), por meio do Grupo de Atuação Especial de Combate ao Crime Organizado (GAECO/MPRJ), sustenta, nes…"
-  },
-  {
-   "titulo": "Jorge Jesus parabeniza Flamengo por título: 'A nação rubro-negra está em festa'",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdmM4cmdxdTFnaWtINDZIb20yaHVvc0tFZEU1S3g0LW9mdnRjLXRqVERUMmVBMU5oWElZT25zcmVyN1F5STZNdjIwdVVmUU05dURFMWdIZ0RlWVZ1WERXaDd3TGUtQ2JsNWdUX1U5MkREV0JrLWVRRlBnRzRpamh3aDlZd2hLT1otNmwtWm0zLURXcnl5VG5FczdNUzYwYkJyZzlWYmxfNTZodjFjSkh4Q0JILU9lSnJlRmRlaHA3NlJoeTFJckhUT0UwVkRCNWdQMUF1WUljcjZMVHVNazJTM1pzakJlU2xZZ0FwbC1PTUhycGc?oc=5",
-   "data": "2026-11-23T16:13:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "De saída do Flamengo, Leonardo Jardim desperta interesse de clubes do Oriente Médio e até de seleção",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcXVVUUZYdjN0bUhyTEtSek9ZV0p5T0FtdjdjV3dJZFhWcV9lcHBrU2pSTkw1Wlh2RDJtMWdDa2dhaS1UUmJvRU9XZ0lMeUJZRmZnMFFDS1NXR2JpcDdSNlVmZW5NQ0FwN1J6bU5RYmI2MXVIbFUtMnh5U3BHaVNGMHlzMW95SmFHSzBoRW1zTEg4V2hLLUhtQzZoN1JyRTVISlJsMUFjOW5aR25IVDJSUnpJbzMzYXRDd2I1ZVRiNlVKR2RDdU5LT0pYMnZ0UkVydEdfVDZwTjVQRmVuRlJzSWhEZ2lnajJUVDZsdFM4N3BQWlk?oc=5",
-   "data": "2026-11-23T15:33:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Como nota do Flamengo caiu no Palmeiras - e os bastidores que tiveram até encontro de Bap com Leila",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb2szeklfZ0ZOTFFEcURxUWVFaVJjQWxLczVsVW90TktlRm4yREs0bFVqamUzTTA0QjRlV2NwY0FUaWRhdnBycTJjTmlhdW1ESnRFNDZkQ3JObDJQMTVZYmFfbjZ1M1dfcUNaS0xrQWdQOHkyVzVQVy0tLVI5cHBscEhGSlpzQUhFdVFZLU9GdndQVjF4M2lyQ0FzbjdWdHF3VzNWcS1uT3NEYS1ZeE1SMjNDcHdGZmZJcFhlR3NXazYzTzlOOWlQMjlSNU9aQzRJZVFJZVU2cTRrYk4zSXdueQ?oc=5",
-   "data": "2026-11-23T15:32:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Sete anos da virada em Lima: Diego e Rodrigo Caio revivem a Libertadores de 2019 do Flamengo",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/23/sete-anos-da-virada-em-lima-diego-e-rodrigo-caio-revivem-a-libertadores-de-2019-do-flamengo.ghtml",
-   "data": "2026-11-23T15:00:00+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Título da Libertadores de 2019 na partida entre Flamengo x River Plate - Jogo completo O dia 23 de novembro sempre será especial para o Flamengo. Em três minutos, o torcedor foi do inferno ao céu com a conquista da Libe…"
-  },
-  {
-   "titulo": "Quem é Aydano André Motta, marido de Flávia Oliveira que comemorou gol do Flamengo ao vivo",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUxTcnBQcXNjdzIwMXozZDF4SldQQ3ptNlZSNW42eTZnZjdiREExN0VtTGdaUXM4VDl1SGhacG9QYVZIaURsTlNqQmtTWXFaa1NjTTBWTmliT1FLb0EtYk9hX1pBM2xPSkJPU3dMVWJGQmxqdTgzSWdJaWEyQlcwYnhxMFhiVlZGckU5OWFuNDV4ektDVEZlUVVPeXdSQjljQldQZ3dpRWpDX2pLcmxkWGlJTVdDWXB6TlhVbWVnRUFVUmJVdXIxMlcyWmo4ak1nTVlkb0l4S1BtLVlk?oc=5",
-   "data": "2026-11-23T14:23:37+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jornalista destaca virada de chave do Flamengo após eliminações",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSXVrNDZCMGJzRTZrMVNTNGFVVkEwLVZ6cGdJeVNIWURKZlRqSlBpX1o3QjBhWm5kY0F6SWN0dno4Z0NDWDcyVG8tbV9OcHFxZ0lfUmJrNVRNLVNqMkRZNV9wOUcwWlBBRjQ0WW1DaVh5TVNhU0VveVJJbVNOUXk2NFNQdzJQdllDdzdEeklZTDhHc3JxYU9aUk1lTDU4OHdVN0lTOGFZTlliVlE?oc=5",
-   "data": "2026-11-23T14:16:44+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "'Flamengo errou ao abrir mão do Filipe Luís': Juca critica diretoria",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNGFLTDVKcE11ejNsODQ4a1FBS3M5c3plTVZWMWVUb0xhQnRwS1hrVVZuZHJoNzNBRHN0SVMxekJQaUNlU0JQRld6TFZETE9UVmhJU0t2WVEtUTJNTS1NdnFub2RaZVRLNDBoeEJKTnhZVnlJb05lNU83NlVyajl1OG5GcFZNT1lJc1M1b3cwaF9jYVRhdmdDTjlQZ2p3QVJNSE92XzR2OGtnOHhoTFJ5SWpZTmRTRjYwcVpfOWpXb09sa21OVzhlT1Fn?oc=5",
-   "data": "2026-11-23T14:11:56+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Lavieri: Lino carregou Flamengo nas horas difíceis; evolução chama atenção",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNWRMMlZhcEYyeFFEQW9ZbU9TVmFRNUFqWUdicmJnbGpiOUVjZXZVU2g1d1ZKYzRLT2FVX2J2dnl4VVFTZXFMSFZBenhpcTNXaVlvV2pkVnhueWw0NS0wRUZ3XzN2RzdHckxKdWZ3QWowU3RQZnd4cnFuTUlBaGQ3ZGl0d0stcGw5TElXc1pNNWgyQUFkNUpnR242eDd2VVZ5RGZlLU5MZVRpVnZzcmRFYXN2bk1QR2ZCZWUtRGphSjJlSlNNR2UxNFo4a0FTR2NWRk9yU0xmMmNncjZpVEw0?oc=5",
-   "data": "2026-11-23T13:47:03+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro Cezar: Virtude de Leonardo Jardim no Flamengo foi não ser teimoso",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHpUVVlqTUhEQ3lZYXQ0SVhMV0VUZGxWLUh5T0hDbVZ0R21meVJwQU9qYTh5a09GdDBNdk93SW5Xam5oZlQ2cFppbkFOOTlPOG1pREF1OUlQTmwxRmxtMkNaRHpFYVRoeDl6SnZ6bHFWQlJLUGJabEZHRl8xcmxQY1Yxb2QxVV8wUldwVkVvbUVvRWpEbUF6aF8wSnV3VGk4aTJKU1JGLUtHQ2VMUHFlaTBaTWdhRmVlNGEzeFdUcnFuOUhWRmNsbUtiaU1mT1RXREpnb2xuWDFrdw?oc=5",
-   "data": "2026-11-23T12:58:52+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "'123456', 'admin', 'flamengo' e 'saopaulo' estão entre as senhas mais usadas no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUExHWUZfX2kxRlFFaHowMzkzZkQ1ZXpYWmhGSzNfNFB2V1Q2UmE1TjI4MlpTc1ZWcXVYX2s2eGlwVnJkVUg4SFVnSFc1RHVGMUt2d09NckxMOGF6emZ6OThMdGZWajJVYnpCRURfbG1ZaS1yaEJjaXU5d0N5cFhQeDRzNTFiUmpOYllFUi1oeFhhSU9fM25GVjBtM1VRYkFzMlJkcVdybGRiYmhTRmFYQmJHbnR1Q252VmJ3TGtlWEtjS21IOWJVV3F2WU95N2ZLNGN3?oc=5",
-   "data": "2026-11-23T12:18:52+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Título brasileiro coloca Supercopa na rota do Flamengo; entenda o planejamento para 2027",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/23/titulo-brasileiro-coloca-supercopa-na-rota-do-flamengo-entenda-o-planejamento-para-2027.ghtml",
-   "data": "2026-11-23T09:00:01+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Veja os bastidores do título do Flamengo do Brasileirão no Nubank Parque Depois de confirmar o título do Campeonato Brasileiro, o Flamengo já sabe qual será a primeira disputa valendo uma taça em 2027. Prestes a entrar…"
-  },
-  {
-   "titulo": "Flamengo quer Pedro artilheiro e mira seu melhor ataque nos pontos corridos",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVi1LeWZYaXNCRjdIY0xMeDNNT2RVWHhNUlp0ejRwZUNSaWNraTluZ0FIUHg1RmxWN1dJempaTjdJbjNpaWpodG5ReDdyMU43TzdtRC1oUmJ2N0dyY19rUFUwV2g2bVMwUGpad3dueFVOM1FZRUJ1Z2hoMTlXZlE2dnJCcG9iMG9ILThsUjh0eGZ2cjNVb3d6ZGp0cjAzME1jcXVlUnRMRFZhM1dWODF3X251SmhidHdwMExmQ21HVXlVXzFBR2RucFZMV1lWenNXQUcxQV83WFdsU2M?oc=5",
-   "data": "2026-11-23T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Por que Jardim citou Real Madrid após título do Flamengo e reforça discurso prometido por Bap há um ano",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYVVpa3psLTBHTmhVX0RCaFRlT1ptWTUyVElhTHVkOHN6eWU4cXJHN1g2YmcxalR0ZzlDR0xlay1WeFloMVZpVHZIQ1Z0UU5YajQzUDI4dFp2VndaUnVJSHpVRV91M3psWi1sTHpTb1NBVXlfZzlycEdfc0xMUHA4MnFGajBYYjlSaE93a3dlZnNJWDc3MkZDbnQ5UTFLaDVfREZXdDIwbFJyNEQzZlY3al9tZGx2VTJBajdGN2djNTBXNXVXZE9IaDFwNXRxc051bWxfR1NtZkxHeDFPa3BPTVhLNVBNUWlwMGd1MWZHUQ?oc=5",
-   "data": "2026-11-23T08:00:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jardim e Boto ficam no Flamengo em 2027? Entenda cenários e o que pesa para clube, técnico e diretor",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFZXM2FXU2dqcjFjcnAyRnlxZGxhYjZkV0xNbjFiYjE4ZnlqOWlJN3RsT1pUUDJNQk9EYmp2cVdiZGlGM25iYWJ0YUhneWo1X2FaeG9YWk9Vcm5nd3dYX3Z0Vm1HM0JBNnNOS3M0RmM0SVZtRWVkb3J5SmhRVHl6VlRiU0VHdVB0dDNsWjdlaUFZOTNncWlDamZDcE5YMk9meGRMZUlsRm1MYVhXaUxuXw?oc=5",
-   "data": "2026-11-23T08:00:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Paquetá promete mais títulos, espera volta por cima em 2027 e se declara ao Flamengo: \"Queria me sentir acolhido\"",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/23/paqueta-promete-mais-titulos-espera-volta-por-cima-em-2027-e-se-declara-ao-flamengo-queria-me-sentir-acolhido.ghtml",
-   "data": "2026-11-23T05:00:01+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Paquetá celebra título do Brasileirão: \"Meu maior sonho sempre foi ser campeãpelo Flamengo\" \"Decidi voltar para viver momentos como esse no clube que eu amo\" O retorno de Lucas Paquetá ao Flamengo parecia um roteiro de…"
-  },
-  {
-   "titulo": "Flamengo garante Supercopa e prevê R$ 54 milhões com título",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcWxDT3FMX2RRd3J4c0R2WjI1RXdXUFE0NzJGdkJLMlNkMU55WlBxc1hzclBvS1I1eFNpSGJKNGE3WVJ5ZkFVYThibk1JcnRwN3ItaWhPMGswb0Z4TnhWdjJlb01Vc0F6RjJmaFhIQUlyZGtPTEhRMFBNaFlfMDhMT0g5ZERpZFVhRzE4STNXRlVQUC1yeHdQWS1XUUlfSjJJZ2gwWGFGV2xJQzAtbjNLOGhWUk5FUmJ6TzA3eFNzeTNSYXN3NHRBUUVR?oc=5",
-   "data": "2026-11-23T00:07:14+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Com Yago inspirado, Flamengo supera o Basquete Cearense por 92 a 66; veja como foi",
-   "link": "https://ge.globo.com/basquete/noticia/2026/11/22/com-yago-inspirado-flamengo-supera-o-basquete-cearense-por-92-a-66.ghtml",
-   "data": "2026-11-22T22:25:10+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Basquete Cearense 66 x 92 Flamengo | Melhores momentos | NBB 2026/2027 O Flamengo venceu o Basquete Cearense por 92 a 66 neste domingo (22), no Centro de Formação Olímpica, em Fortaleza, pela quinta rodada do NBB 2026/2…"
   }
  ]
 }
