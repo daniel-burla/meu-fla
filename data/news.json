@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29T20:50:17.202761+00:00",
+ "atualizadoEm": "2026-11-30T02:38:16.823791+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 40
+   "itens": 41
   },
   {
    "id": "colunadofla",
@@ -23,23 +23,215 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 61
+   "itens": 62
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 40
+   "itens": 46
   }
  ],
  "itens": [
   {
-   "titulo": "Rogério Ceni é sincero ao falar sobre possível retorno ao Flamengo",
-   "link": "https://colunadofla.com/2026/11/rogerio-ceni-e-sincero-ao-falar-sobre-possivel-retorno-ao-flamengo/",
-   "data": "2026-11-29T20:07:55+00:00",
+   "titulo": "Flamengo provoca o Palmeiras e relembra frase de Leila Pereira",
+   "link": "https://colunadofla.com/2026/11/flamengo-provoca-o-palmeiras-e-relembra-frase-de-leila-pereira/",
+   "data": "2026-11-30T01:28:10+00:00",
    "fonte": "colunadofla",
    "fonteNome": "Coluna do Fla",
-   "resumo": "Rogério Ceni aparece com um dos possíveis alvos do Flamengo em caso de saída de Leonardo Jardim O técnico Leonardo Jardim ainda não deu o veredito final se irá continuar à frente do Flamengo na temporada 2027. Um dos no…"
+   "resumo": "Flamengo resgatou provocação de Leila Pereira nas redes sociais A festa pelo decacampeonato ainda não acabou. Neste domingo (29), o Flamengo provocou a presidente do Palmeiras, Leila Pereira, nas redes sociais. Afinal,…"
+  },
+  {
+   "titulo": "Jardim elege ‘jogador do ano’ e desabafa: “A maioria não quer que eu fique no Flamengo”",
+   "link": "https://colunadofla.com/2026/11/jardim-elege-jogador-do-ano-e-desabafa-a-maioria-nao-quer-que-eu-fique-no-flamengo/",
+   "data": "2026-11-30T00:15:29+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Leonardo Jardim concedeu entrevista após o empate do Flamengo em 2 a 2 com o Coritiba Campeão brasileiro pelo Flamengo, Leonardo Jardim não tem presença confirmada no clube em 2026. O treinador, inclusive, desabafou sob…"
+  },
+  {
+   "titulo": "Torcida do Palmeiras ‘surta’ e canta música para o Flamengo em comemoração de título da Libertadores",
+   "link": "https://colunadofla.com/2026/11/torcida-do-palmeiras-surta-e-canta-musica-para-o-flamengo-em-comemoracao-de-titulo-da-libertadores/",
+   "data": "2026-11-29T23:57:21+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Torcedores palmeirenses puxaram música de provocação ao Flamengo em festa neste domingo (29) O Palmeiras foi campeão da Libertadores 2026, porém, o torcedor do time paulista não esquece do Flamengo. Na festa de celebraç…"
+  },
+  {
+   "titulo": "Jardim rebate pergunta sobre Ceni no Flamengo e trata futuro como 'assunto fechado': 'Vou responder uma vez só'",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMnAyMzZMY0RzWWdjWmdJOFY2TkhZcGhUTGFhMTRkMmFuMXVuLVJFNTlqWFVSWW5VaW1TRkMtcEhLVFJHMUsta3dXWWFvUHZRRUw2VnRSVER0ZGNEVko2V0J2Y0FaenE2RVlqdDRUalNxaDhHRTJjSHlNeFJLZmVKOUI5T1JJVHQ5WFlRQjhveGN4b2ZZUERsaGlkZVRqMTdJaWRpV1BuWmZhSkFQT1owbnd3VXBNMnF1akx1d2RLWjB0UW5ZbHVrUnFDT0VuNWRFV0ZmemJWOTFpZXA3bFRKNTVNNERqTUhxWHd2a1c3b2ExSjVyMmpOcnlRbDcwYzRIUTBRNFBR?oc=5",
+   "data": "2026-11-29T23:50:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Gabigol x Tite: Santos pode rebaixar o Botafogo no Brasileirão; veja tabela atualizada",
+   "link": "https://colunadofla.com/2026/11/gabigol-x-tite-santos-pode-rebaixar-o-botafogo-no-brasileirao-veja-tabela-atualizada/",
+   "data": "2026-11-29T23:32:33+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Botafogo, de Tite, vai ter que vencer o Santos na Vila Belmiro para não depender de outros resultados O mundo do futebol dá voltas e é cruel! Gabigol nunca escondeu que não teve uma boa relação com Tite no Flamengo. Alé…"
+  },
+  {
+   "titulo": "Flamengo empata com o Coxa em tarde de testes de Jardim!",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEtJUlBObktCYTVQb2hnZ0p3QklnVlhGZHNMQ0YxMUl6dHlPS3A1bld5cDdCd1ZXcVpQaU15cDUwbl9mamVuM0k5T2dTbTVtT05raWpzSmlrbFZmSExvLVlIMHRnZHVqNkJHV3RSSV9XWTZySkZSYWRoZGdBWkpfQS04UnM2b3h2QVZpMG9aOUFidkE?oc=5",
+   "data": "2026-11-29T23:13:27+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Leonardo Jardim expõe plano para fazer jogador ser campeão brasileiro pelo Flamengo",
+   "link": "https://colunadofla.com/2026/11/leonardo-jardim-expoe-plano-para-fazer-jogador-ser-campeao-brasileiro-pelo-flamengo/",
+   "data": "2026-11-29T23:04:34+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Técnico português pensa em dar minutagem a Dyogo Alves para ser campeão brasileiro atuando pelo Flamengo O jogo do Flamengo contra a Chapecoense será o último do time na temporada 2026. Diante dessa situação, o técnico…"
+  },
+  {
+   "titulo": "OS GOLS DO EMPATE ENTRE CORITIBA E FLAMENGO PELA 37ª RODADA DO BRASILEIRÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmVoX3I3SElzVlpDNW1SNE0zeTMyLWxTX095MHdrUjdNTEUzVHViQmlhNWVRMDE2X1QyUjM5Q19zdUdaLVJweG9oZkJtQk5sWG5IU3ZMZWNOSThDR3lHSlBrT3o3QTVQMVBvSTdPQXQ2OFU1TmtsZHoyOE9CU19HdFNkX1ZSWVdqelF0TGJKYUZQTWVVTHZKMW5JMGpzTEdYRkNXMkM0aHRVQQ?oc=5",
+   "data": "2026-11-29T22:58:51+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Jardim despista sobre o futuro e diz: “Uma vez Flamengo, sempre Flamengo”",
+   "link": "https://colunadofla.com/2026/11/jardim-se-irrita-com-pergunta-sobre-saida-do-flamengo-e-avisa-vou-responder-uma-vez-so/",
+   "data": "2026-11-29T22:45:43+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Futuro de Leonardo Jardim é uma incógnita O torcedor do Flamengo vive a expectativa para saber quem será o treinador em 2027. Leonardo Jardim tem contrato até dezembro do próximo ano, mas a permanência é um ponto de int…"
+  },
+  {
+   "titulo": "Arrascaeta manda recado à torcida do Flamengo: 'Fez parte'",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFl2UExDVVR4THJVbmxHM2pmcl9pM1ZnOURsbVVuTklrMVZBb1pMbG1jTW84TVdRbVd6eC1nY3Y1LUMteDdILWwtT3gtQmI3SUFXOVpBTXdlRUxHMV9HMTNUTDR0Qnk5NWwtOWdvQ2kwS0JtQlRxZmI3QUxjRHdMaG1IUDVRMHRRb2t3b1ZhQVNKcEZadVM3eDN2eWJBeWpfRkVFQWVSMVNYNlV5OUs3MEhoeVR0S04wN1BENnl5NFhrSGtGSXZncw?oc=5",
+   "data": "2026-11-29T22:31:21+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Andrew se despede de jogador e manda recado sobre vinda ao Flamengo: “Não caí de paraquedas”",
+   "link": "https://colunadofla.com/2026/11/andrew-se-despede-de-jogador-e-manda-recado-sobre-vinda-ao-flamengo-nao-cai-de-paraquedas/",
+   "data": "2026-11-29T22:18:14+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Goleiro ganhou primeira oportunidade como titular em jogo do Flamengo no Brasileirão no empate com o Coritiba neste domingo (29) O goleiro Andrew foi o dono da posição no empate do Flamengo em 2 a 2 com o Coritiba, pela…"
+  },
+  {
+   "titulo": "Flamengo busca virada, mas Coritiba reage e arranca empate em jogaço no Couto Pereira",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NTBBMHZRSmhnQ3VVMlFMdFdCTkU0ZzgwN1Uzc3NDdEltYTliUkVGTWJmV241MHhOUzE5ZjFDVVZMMTZWWkpXcnNNVXp5cEcyZ2xLX2lvU2w4V2lZT0p0V3JRaURON0k?oc=5",
+   "data": "2026-11-29T22:12:41+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Pedro alcança Viveros na artilharia, e Flamengo cede empate ao Coritiba no fim",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdlFNT3l6b3lhVHdxcHM3YWJwbGpJWTIwNnZINHYwejZTTFdxM1V6Z0p3Z3NwU053RGFrbG1QTEVrWkE4U3BJT0VwS0hEYWpYZ3pWSXZrb0d6X014ajNENXJNeGhwSVoxXzAtZ2VrQURCSHN1T3F4YnRWeVl6bUJzNlhGX25HV3FvOGFSMFhqMnVyRFVLSkhjSk0ydW5wenpFcHRIbHJoZm9aaDZMekctdmxDVEQ0X1VZY2RYVkp3MGdrZllNTC1iYnBfdHpuZkEzdk03ekNrVGJLMTNUbDllWktHMmtfS1lGRkszNDh0Y3ZBWG8zcVFxbWQxNWdINFBPWEhPRzA0ZkE2Ykd0OTF3QlFONA?oc=5",
+   "data": "2026-11-29T22:11:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Jardim despista sobre permanência, mas cita trecho do hino do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWnp3VlVEa1ozQWl0Wk1OVWRPTkFrVC1KdXhwMG9SZzF0cFYtbUFsMkh4QWYtb1VRUWt0OEhYUFVUOWpLWXlfbGxxNEs1NlN5ZFVvb3lxWnhnUS1aaWVnVUw3SUVzN3hEQXhNT1lucUlCWXNNbmZVVlFpdUItbmRBQlZsNC1wam95OXVLbGZIckpLaW5jOWpvUDZLZUp6RnMwTS1wTEZwLWZjT2RRVDBMdnY2VEpzT0ZlWXk1Qkt2OVM3Y1NHZG0tNE43T3pNYTNmUW5ZMUhMRFg?oc=5",
+   "data": "2026-11-29T22:08:32+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "CORITIBA 2 X 2 FLAMENGO – MELHORES MOMENTOS – BRASLEIRÃO 2026 – 37ª RODADA",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWRBeTM0V3lrWHlyNjhYWlFjT24tcGpkWl80RFhlMkI1XzNmRkIxWDRCMjJJY1gyV05vVlJZQktJazVYcjQ3MGctV2xjbW1LcUpVaVp2dzIySUgwWW5VUlBySmFDWGpuaXVzNDNmRnJobWxuX1paMmdFRUNpU3IxcXZiX1h3LXNrbFY5V1gtTWJWSXFwYU5VaFJSV2RXbGdqVUVPQg?oc=5",
+   "data": "2026-11-29T22:07:34+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Arrascaeta exalta atuação de torcida do Flamengo no Brasileirão e avisa: “Falta a melhor parte”",
+   "link": "https://colunadofla.com/2026/11/arrascaeta-exalta-atuacao-de-torcida-do-flamengo-no-brasileirao-e-avisa-falta-a-melhor-parte/",
+   "data": "2026-11-29T22:00:57+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Arrascaeta vive a expectativa de levantar a taça do deca na quarta-feira (02) No Flamengo, tudo é festa. Depois do empate em 2 a 2 com o Coritiba no Couto Pereira neste domingo (29), o Mais Querido vai receber a taça do…"
+  },
+  {
+   "titulo": "Jardim abre o jogo sobre futuro no Flamengo e cita Bap e Boto",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHBER2FOQ3hYNjE5MnpaSnJqTzBTUVZrZ1d0ZTQwTXc4REdEOVpMUjBMODM3YTd3Nnd2VVZfMTRQWmxsQjhRMVd3UGt2MjNsRjFuYlp0WmZNQWt3bDBqVVc1R01Fc3prb3d6VVJPUFFuOFZVMVhVTlZZOTdmMEhqUlREX3dZU2NOV1RIUDVWTDJPd3pyb3J2d2l3Nl94SVRraXdya3ZDTUo0YTZ2TTVwc05nV0lmeHFqUTVodjFwMkZaZw?oc=5",
+   "data": "2026-11-29T21:55:12+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Jardim comenta especulações sobre saída do Flamengo e elogia Lino: \"Jogador do ano\"",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/29/leonardo-jardim-faz-misterio-sobre-permanencia-no-flamengo-para-2027.ghtml",
+   "data": "2026-11-29T21:51:30+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Coritiba 2 x 2 Flamengo | Melhores Momentos | 37ª rodada | Brasileirão 2026 Já campeão do Brasileirão, o Flamengo empatou por 2 a 2 com o Coritiba, no Couto Pereira, pela 37ª rodada. A torcida já pensa em 2027, e o técn…"
+  },
+  {
+   "titulo": "Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão - TNOnline",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSlpySF9JdnA1ZDFLN0t6enZORU0tdEMzX3IzSkwtd3ZrR3FSTlI3anFZdnRlNHVlelJOM1dKVzEwY0pydnh6aDNDaE9jUHZ1R0pzOHNMLVdHLUJ5MTNkQWJzYUp6T0hZNFNNTGFLZC1YODE0NHIxckx1UXpFbnhHN2pHYTd6aU84Q2liVmRUMWYybWMwMzgzTEktdGt4YjdDcXRyd183Qzh3QW5fR0FKQzI2M3FXOUhtLXdfVkdn0gHIAUFVX3lxTE1xNUk2TE96T0tKeGV4WmJROGNFYjB4YU9pdmIxVGs3cmN4MmtxSURJVmdHYnM0SFNZSGUySWxmTFRBTnd5aEVPeEt5Z2tKd004VDZtbG9CbjcyTzI4RXNHcXZmZVN0OW50SlZnSDdpZS1IVVl4S2RjQ09FRDB3X3U2MWUydUFBRE84SkRqVG8wZW90X0pZbkQ4clJuaWZtVW9oQzlLbjVXd3hNV0FDQk1QemE1VlBNM1p4cW0xV1VRTTNIU3paLVFQ?oc=5",
+   "data": "2026-11-29T21:51:17+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Jogador do Coritiba explica motivação extra para jogo contra o Flamengo, pelo Brasileirão",
+   "link": "https://colunadofla.com/2026/11/jogador-do-coritiba-explica-motivacao-extra-para-jogo-contra-o-flamengo-pelo-brasileirao/",
+   "data": "2026-11-29T21:34:44+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Josué marcou gol e deu assistência no empate entre Flamengo e Coritiba, no Estádio Couto Pereira Josué foi o principal jogador do Coritiba no empate com o Flamengo, em 2 a 2, neste domingo (29), pela penúltima rodada do…"
+  },
+  {
+   "titulo": "Freitas sobe o tom e faz críticas após jogo do Flamengo contra o Coritiba",
+   "link": "https://colunadofla.com/2026/11/freitas-sobe-o-tom-e-faz-criticas-apos-jogo-do-flamengo-contra-o-coritiba/",
+   "data": "2026-11-29T21:26:30+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Joaquín Freitas não ficou satisfeito com o próprio desempenho neste domingo (29) Atacante do Flamengo, Joaquín Freitas fez o primeiro jogo como titular no Brasileirão neste domingo (29), contra o Coritiba, no Couto Pere…"
+  },
+  {
+   "titulo": "Os gols do empate entre Coritiba e Flamengo no Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZC1CclpYM1F4SWxpdVlkM1Z0cWdZNlN0ckJCM1hLMVV0LTdMMDJLWXRKVllFSXZ5Q05GN3dWdm91OXVROWliR0xPNE1YajNQSWZ1dlp2blhPaUltT1E?oc=5",
+   "data": "2026-11-29T21:24:31+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Atuações do Flamengo: Carrascal é o melhor em empate com o Coritiba; dê suas notas",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/29/atuacoes-do-flamengo-carrascal-e-o-melhor-em-empate-com-o-coritiba-de-suas-notas.ghtml",
+   "data": "2026-11-29T21:23:01+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Coritiba 2 x 2 Flamengo | Melhores Momentos | 37ª rodada | Brasileirão 2026 Initial plugin text Jogadores do Flamengo antes da partida contra o Coritiba Robson Mafra/AGIF + Leia mais notícias do Flamengo 🎧 Ouça o podcas…"
+  },
+  {
+   "titulo": "Flamengo empata com o Coritiba e vê Pedro 'colar' na artilharia do Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWVBIdENTVGVSMjN3V2JUZUxMeTlfMFlNRU5sX0RuRE9keE1EeDUwQ2RiV21Dek9pLXhmZG1hLWotZ1FyaWZlT2dxV1NxVGpUWl9nWDUwX3hjN0ZVLXpUUS1pTHAxa3JlZ25LV09qNW5rZ1Y0dERwY3FHckxGbUI2WHhpTGRYUmtOeEM3U3lNd2xvckdDR0hveFByb1ViTmhLcnR6Z3NkQ0dwWENqOG5lWWJROVRxVm53WDJDNTBnRkgzeG5YYUU5dE9GZ3U0Mk1PZVEzV0hGMnZvdmJjeHI2LQ?oc=5",
+   "data": "2026-11-29T21:23:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Brasileiro: Campeão Flamengo ensaia virada, mas cede empate ao Coritiba em jogaço no PR",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2t6ZW4xeXF5cVludy1CelJoUTNkaW9IQk9zODZhblhKR2pYYzJyaFA3Q3ZXbElyM1doaFEtaVJJc09wbURBcmwtTGs0WEhJNzhfTWJYNWRnWTJQWmpTT0syVTV1Sk1MLUVxMjF3S09HbGdlSnR0RkZlY3V3Y2w5anY4bmFmTzRRNk5OUmdMVVVUck12S3ZERE05V2Q4TE83Sm9RZWVVdWxQVWRfWUllNTdSR3ROTEhBeTYxVGRQUQ?oc=5",
+   "data": "2026-11-29T21:04:43+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
   },
   {
    "titulo": "Pedro, do Flamengo, marca sobre o Coritiba e se iguala a Viveros na artilharia do Brasileirão",
@@ -47,18 +239,10 @@
    "data": "2026-11-29T19:59:15+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
-   "resumo": "Aos 46 min do 1º tempo - gol de pênalti de Pedro do Flamengo contra o Coritiba Ao marcar o gol de empate, em 1 a 1, do Flamengo contra o Coritiba, Pedro se igualou a Viveros, do Athletico-PR, na artilharia do Campeonato…"
+   "resumo": "Aos 46 min do 1º tempo - gol de pênalti de Pedro do Flamengo contra o Coritiba Ao marcar o primeiro gol do Flamengo no empate em 2 a 2 contra o Coritiba, Pedro se igualou a Viveros, do Athletico-PR, na artilharia do Cam…"
   },
   {
-   "titulo": "VÍDEO | Veja os gols do Flamengo em jogo contra o Coritiba, pelo Brasileirão",
-   "link": "https://colunadofla.com/2026/11/video-veja-gol-do-flamengo-em-jogo-contra-o-coritiba-pelo-brasileirao/",
-   "data": "2026-11-29T19:56:13+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Pedro foi o primeiro a marcar para o Flamengo contra o Coritiba, no Couto Pereira O Flamengo saiu atrás do placar, porém, conseguiu o empate já na reta final do primeiro tempo. Artilheiro absoluto do futebol brasileiro,…"
-  },
-  {
-   "titulo": "Veja gol em Coritiba x Flamengo: Josué abre o placar",
+   "titulo": "Veja gol em Coritiba x Flamengo: Tinga empata para o Coxa",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXB6eXlXYVpKYUlFa2xBa2tuT2hkOWUzOHVZWTk4bS1Nd0xrTlJkVERqdUs3aXQtNmw1eDhIM3BMMWZOcng2cVRkLTJVMFM2U2pWS1NadEN0WXFTODRFTUVoY1BrMjB0VUpMWlZ2ZHhvdDdFT0cxN2NJTzU3ZVdyT2lQYjdJZUxDdUZreXNUdnB2S3o4aUMyZHAxcw?oc=5",
    "data": "2026-11-29T19:31:37+00:00",
    "fonte": "lance",
@@ -66,25 +250,17 @@
    "resumo": ""
   },
   {
-   "titulo": "Coritiba x Flamengo (29 de nov, 2026) Estatísticas dos times",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmVuMHBpcGk1bXl2QmltX2RkVHc4RnJsVmlCQzd6aFpvMC1EeXkzU1pqajNoUnByR3lHaVN5MnhMUjBMaTQtTDBNS1NLVDQ4VlQ1cktTWlo4SUk2SEMyeDZUZnUyRHNudk5qQmllVU5rRVZRZHFlV0JsSUMyS1NuUnJoSTktekVQMnc?oc=5",
-   "data": "2026-11-29T19:04:08+00:00",
+   "titulo": "Coritiba x Flamengo: onde assistir ao vivo e escalações do jogo do Brasileirão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjI4aU1ONVQwanUxOG5ZRmFYbFlhbUJmMEhKc2JQMEtvX1hQNF9EVTV4RG5TS0RjVThVeTh6cV9ERWZRVmlMX3ByS3NhWlRaWF92QlJrOS1GVklwTXdBZUMzX2Z0azBTQWZ3OTQwLVZVaFZTd1JEWkpvN0tFblgzd3Rzc3RsLV9SaURwd1ZKSjAwc2V3RFpkMzVFUWxyVGlFbU1oNGRUU2xTVDBod29UU3VzY01DZVdodXZmYmJORk5JWGdYVmpWVkp6cDFiMW9XV3pybW5FT2dwZw?oc=5",
+   "data": "2026-11-29T19:12:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
-   "titulo": "AO VIVO: assista ao jogo do Flamengo x Coritiba com o Coluna do Fla",
-   "link": "https://colunadofla.com/2026/11/ao-vivo-assista-ao-jogo-do-flamengo-x-coritiba-com-o-coluna-do-fla/",
-   "data": "2026-11-29T18:48:20+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Coluna do Fla faz a transmissão mais rubro-negra da internet no YouTube, além de site e redes sociais O Flamengo está pronto para entrar em campo contra o Coritiba, pela penúltima rodada do Brasileirão. A bola rola às 1…"
-  },
-  {
-   "titulo": "Coritiba x Flamengo: onde assistir ao vivo e escalações do jogo do Brasileirão",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjI4aU1ONVQwanUxOG5ZRmFYbFlhbUJmMEhKc2JQMEtvX1hQNF9EVTV4RG5TS0RjVThVeTh6cV9ERWZRVmlMX3ByS3NhWlRaWF92QlJrOS1GVklwTXdBZUMzX2Z0azBTQWZ3OTQwLVZVaFZTd1JEWkpvN0tFblgzd3Rzc3RsLV9SaURwd1ZKSjAwc2V3RFpkMzVFUWxyVGlFbU1oNGRUU2xTVDBod29UU3VzY01DZVdodXZmYmJORk5JWGdYVmpWVkp6cDFiMW9XV3pybW5FT2dwZw?oc=5",
-   "data": "2026-11-29T18:47:41+00:00",
+   "titulo": "Coritiba 2-2 Flamengo (29 de nov, 2026) Estatísticas dos times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmVuMHBpcGk1bXl2QmltX2RkVHc4RnJsVmlCQzd6aFpvMC1EeXkzU1pqajNoUnByR3lHaVN5MnhMUjBMaTQtTDBNS1NLVDQ4VlQ1cktTWlo4SUk2SEMyeDZUZnUyRHNudk5qQmllVU5rRVZRZHFlV0JsSUMyS1NuUnJoSTktekVQMnc?oc=5",
+   "data": "2026-11-29T18:57:44+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
@@ -98,14 +274,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Andrew titular! Veja escalação oficial de Flamengo x Coritiba, pelo Brasileirão",
-   "link": "https://colunadofla.com/2026/11/andrew-titular-veja-escalacao-oficial-de-flamengo-x-coritiba-pelo-brasileirao/",
-   "data": "2026-11-29T18:03:10+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Já campeão, o Rubro-Negro deve ir a campo com um time alternativo no Couto Pereira. Do outro lado, o Coxa recupera duas peças importantes Coritiba e Flamengo se enfrentam hoje (29), a partir das 16h (horário de Brasília…"
-  },
-  {
    "titulo": "Coritiba x Flamengo: veja escalações e onde assistir",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOG9QYWFaSURwZ0FkTG1TRGhQXzd1QmctdkNDc2szOHRvZlBhQS0wdXlKVHlQWnF5YU9VRDJPQ1lHV2NMRTB2TGRhUGs3Y3M5Y1BfQUFhTkwzQUZ4Qi1NUlB1Wl8weHZfWkhuWUVBcDVraHpVUER6N3JNZ0xBbWpCYjQ1d2tJd3JDNTlVbkE2NThwN3QzTGJIVC1fRjJTM3BnNExtM3RfQmlIWWpaMFM5WE5XREc3ZGd3ZElFTw?oc=5",
    "data": "2026-11-29T18:01:14+00:00",
@@ -114,19 +282,11 @@
    "resumo": ""
   },
   {
-   "titulo": "AO VIVO: acompanhe Coritiba x Flamengo pelo Brasileirão",
+   "titulo": "Flamengo empata com o Coritiba por 2 a 2 pelo Brasileirão",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0ZycTUxRkV5Nko5aUxtY2R5ZnBDd25VRUl1S3ZCb1hlUEVYOEMzUzk2RnJ6ckhKSVBsMGhCV2dXMjg3WFZJeWM3Y1VwLU9ad284TTNVZlpSeXlhLURNa0w4MUxfbk1ncEdxRGFqZEJyNGd0VlZtMFFuUE1LenZ1cU1ydlg?oc=5",
    "data": "2026-11-29T17:48:33+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Ceni no Flamengo? Treinador fala sobre especulações e garante permanência no Bahia",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Qc2ZmdjA4X3JWZ19ORjdyaHhFRnkwWTFNTXNzdjhicFJ2SkRmRlJ3ek5EUzQ2TlhUQjRIZnl1TW9RYUk0NFhLbGZ1eVlvdEpVckx4LVBkaVFLMmk2S2c?oc=5",
-   "data": "2026-11-29T17:34:32+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
@@ -138,36 +298,12 @@
    "resumo": ""
   },
   {
-   "titulo": "Jogos do Brasileirão hoje: Flamengo cumpre tabela, mas briga contra a degola esquenta a rodada",
-   "link": "https://colunadofla.com/2026/11/jogos-do-brasileirao-hoje-flamengo-cumpre-tabela-mas-briga-contra-a-degola-esquenta-a-rodada/",
-   "data": "2026-11-29T17:23:39+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Campeão antecipado, o Rubro-Negro visita o Coritiba no Couto Pereira. Na parte de baixo, Internacional, Mirassol, Grêmio e Corinthians entram em campo sob pressão Os jogos do Brasileirão hoje reúnem seis partidas da 37ª…"
-  },
-  {
    "titulo": "Rogério Ceni abre o jogo sobre possível ida ao Flamengo",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1luby1TdmEycmRVaUtxcm1WOFpxRHpReXd1MFlfX3dNOXh1RW55MG5PSE9fLUx5ck9CclgzSDJkWEctQ3JuaThiOGhLa2pRXzZ5bWJNUlNoRHF3dzRhVHJ3RjlFQVVVVkk2WmlISjNVTldVVVhmN2Z3YWp5Y1lvbWRSQ1hJdE5maDFNaVNDWWNncFlSWnhKMGk0eDlrV1EzR05SNFg2azctY1JZWEIzeEFB?oc=5",
    "data": "2026-11-29T17:18:29+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
-  },
-  {
-   "titulo": "De olho no rebaixamento do Brasileirão: que jogador dos times no Z4 reforçaria o Flamengo?",
-   "link": "https://colunadofla.com/2026/11/de-olho-no-rebaixamento-do-brasileirao-que-jogador-dos-times-no-z4-reforcaria-o-flamengo/",
-   "data": "2026-11-29T16:44:04+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Com o título garantido, o Rubro-Negro pode observar o mercado. Chapecoense e Remo já caíram, enquanto Internacional e Corinthians correm risco Dos grandes clubes que podem cair para a Série B, você traria algum jogador…"
-  },
-  {
-   "titulo": "Jogo do Flamengo x Coritiba vai passar na Globo?",
-   "link": "https://colunadofla.com/2026/11/jogo-do-flamengo-x-coritiba-vai-passar-na-globo/",
-   "data": "2026-11-29T16:24:01+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Flamengo volta a campo pelo Campeonato Brasileiro neste domingo (29), pela penúltima rodada da competição O Flamengo enfrenta o Coritiba neste domingo (29), pela 37ª rodada do Campeonato Brasileiro. A bola rola às 16h (…"
   },
   {
    "titulo": "De vendedor a \"novo Dedé\": vítima no acidente da Chape, Marcelo viveu melhor fase no Flamengo",
@@ -184,14 +320,6 @@
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
-  },
-  {
-   "titulo": "Léo Pereira, Bruno Henrique e outros 2 jogadores desfalcam o Flamengo contra o Coritiba; veja lista de baixas e pendurados",
-   "link": "https://colunadofla.com/2026/11/leo-pereira-bruno-henrique-e-outros-2-jogadores-desfalcam-o-flamengo-contra-o-coritiba-veja-lista-de-baixas-e-pendurados/",
-   "data": "2026-11-29T14:56:36+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Flamengo tem quatro baixas confirmadas para a partida deste domingo (29), pela 37ª rodada do Brasileirão O Flamengo enfrenta o Coritiba neste domingo (29), às 16h (horário de Brasília), no Couto Pereira, pela 37ª rodada…"
   },
   {
    "titulo": "Torcedor rubro-negro trocou voo da final da Libertadores por Coritiba x Flamengo: \"Primeiro jogo do deca\"",
@@ -216,14 +344,6 @@
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
-  },
-  {
-   "titulo": "Andrew será titular? Veja a provável escalação do Flamengo para enfrentar o Coritiba",
-   "link": "https://colunadofla.com/2026/11/andrew-sera-titular-veja-a-provavel-escalacao-do-flamengo-para-enfrentar-o-coritiba/",
-   "data": "2026-11-29T13:05:53+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Flamengo terá mudanças na equipe para partida deste domingo (29), pela 37ª rodada do Brasileirão Flamengo e Coritiba se enfrentam neste domingo (29), às 16h (horário de Brasília), no Couto Pereira, em Curitiba, pela 37ª…"
   },
   {
    "titulo": "Onde vai passar Coritiba x Flamengo pelo Brasileirão? Como assistir ao vivo",
@@ -346,14 +466,6 @@
    "resumo": "Coritiba x Flamengo: informações e palpite para o jogo Campeão brasileiro com duas rodadas de antecedência, o Flamengo ainda não vai usar o patch do título de 2026 na camisa nas últimas rodadas, só em 2027 como manda o…"
   },
   {
-   "titulo": "Leonardo Jardim vai promover estreia de jogador do Flamengo no Brasileirão",
-   "link": "https://colunadofla.com/2026/11/leonardo-jardim-vai-promover-estreia-de-jogador-do-flamengo-no-brasileirao/",
-   "data": "2026-11-29T00:21:34+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Andrew assume a titularidade na 37ª rodada porque Rossi não foi relacionado por opção técnica O goleiro Andrew vai fazer o primeiro jogo pelo Flamengo no Brasileirão. A estreia é em Coritiba x Flamengo, neste domingo (2…"
-  },
-  {
    "titulo": "Torcida do Flamengo reage à fala de Abel Ferreira: 'Não esquece'",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkJ5dlhKTHRsdmU5SHRicEEyWXpHMkE3OFJfc1JSTVVnVjVJOGpodXUxdk41b3daNldFSXQtUnNmd1RneGt0TUdKQm1QVXhDQlQ5V1V1Wk9Sc2lqa3pzY3dwc01LTFlXTEhBTWljSUY4VEFNTVVQcFhmZ1VudjN6dWI2bUhCZHhRN210X20xR3RJRHJoZTNVY3JBVWNqRENCcFdFc1F0dmU?oc=5",
    "data": "2026-11-29T00:03:54+00:00",
@@ -389,14 +501,6 @@
    "titulo": "Palmeiras manda recado a Flamengo após título da Libertadores",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckU0VFAzc3Zpa3RkTzkyQ1JsTy14a0xrcHdGcUJ0V1R0ejNSS09fNVV3Q0RKdGM2LUJHakJKU2JEY3VtYW5GZlFXNFAyRTlVbnNTQnhwNnlOcm9BTG1FclRGbEdwY2xYVzNtN215OFp3SmJzQlJXQWwwcjV2WGYxdmlqRkVvbGd3VnE1TDNaNml0TFRKMlFrMzg0ek1kaGgydnFwVTYyRmI?oc=5",
    "data": "2026-11-28T22:49:59+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Torcida do Flamengo reage ao título do Palmeiras: 'Inacredtável'",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3BhMktYXzhPWWdlR001V2RrbC1rcFJ0Q213NXh0emd6N2ZnUGt6TWRya2pfeDVqTGFPM3hJNV9MRmEyeGxMaWJZR1RIcDJnUlhSelRJTUZxLW9fWXhWLVlSTzlCM1ZxZzNnaTM1Q3h1YXhsZDcyOG4tMnRjRUZjWnNySmRLYXVUejlpR25DWGNNNWwzVlF1d2FQNDhZQU1nanhrdzhGZ2JSRVZtWVhvdFE0b09VWURLTF9NUnRB?oc=5",
-   "data": "2026-11-28T22:29:25+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -674,6 +778,14 @@
    "resumo": ""
   },
   {
+   "titulo": "Varela prepara tatuagens de títulos conquistados pelo Flamengo; veja",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnNHdEJ2cVdvUmx3TGx2c08yUFUzYURpUzlXYVcyYS16NkR5S1psNHNIWjZQNGg4OVBxU19iQ0dCRGQ1YS1NS1NKb0lyem5RdE16S3pPUUZTdzMxQ1hJSUF4STVCS2JtZFgxdW4zV1R2V241dktrdEVDU1hxNkdmcUVXTEFqVkNrcFR0MGdveUZaRGRhSHI1Snc5bVFiRDV6eTVUSUtCVndIbmwtRmw4d21zWjhCZmVob01Vclg2OA?oc=5",
+   "data": "2026-11-27T14:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Flamengo toma decisão e demite treinador",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHRIYXRuY2VURUxLLVdWeW9yMjhFUm1UbnBUWWlIUTFzZFNMOTVzNkdkcVV1SGdVWUdnVkFTMk9Kb0tEODI1WDZFMTFiTy1HVzdTVWlGSnAxWHpUR091dkZRaVI5dG9lZWhfelhqOHA0d2VMa1U4YUtxT3ZjRUNtY0tCOFFQVjVGS1RDRWtCYklGaVdiYUdXZllkMnpzaTViLU1xbGh1eDZEZw?oc=5",
    "data": "2026-11-27T13:39:52+00:00",
@@ -730,25 +842,9 @@
    "resumo": "Top 10: Maiores golaços do Flamengo no Campeonato Brasileiro de 2026 Campeão brasileiro, o Flamengo se prepara para os dois últimos jogos da temporada. Durante o ano, o técnico Leonardo Jardim evitou mexer muito na equi…"
   },
   {
-   "titulo": "Vídeo: jogadores do Flamengo fazem festa e cantam música nova",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW54anlVZmpkblREZXZSbW5jT2xISTZBbDkwT3FhcVBsNnU5amdXcDI0SjMtTzNKTWptM2R3U2FaeXBWQjZlaUZYT3V0a2xiWVZ3ZUhBYzRLOGR0bDJBOTdVdnFBc05NZDl1WHBVZVVFWU11NHE0RU5rREFLSTF0LWNHSnRyYWFFcGtOVkdwVlNhckI0SlpFQW9UbHA1enJSNXgzWkEyV2w1TVFoWWdwM2RMblMwQVNLZDFiR0dR?oc=5",
-   "data": "2026-11-26T23:00:57+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Jogadores, comissão e funcionários do Flamengo celebram título do Brasileirão em festa no Rio",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUxNNmhaWUdXSDYxeE1qSHV1dmp6a3cyYXk1c2ZWVmExbEhndHZzb2JvMTVEZzRuZk5rbGVaOVpGMWtUSnhkZi1RRUh5STBUVU41U1lpN21aeWlKbWprVFN3QmNKSlJUYlVhVWtfcmg2M0N1bFBUU0k2RDdaS043UFQ5VlNwc2tfYlFaQ01nWGZpVE1ES2J1SmE1cExQNWpYNkdCZ2c0NWViclFZU0xYbUtrMUQzOXRxSzh2eThGRnQtdw?oc=5",
    "data": "2026-11-26T22:56:23+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Monaco de Filipe Luís vence e mantém campanha perfeita na Conference",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSURSdDNpOV9uWDV6SFlQYlFGRFpnbGtfTmVaRDBkWVFjcmdtMHZGVGJGNmNsOXdJMUZibFVIX0tsQnh3X2NzcVVlaldoeFl3UUpkTThSWURkeUdCVGRmalpZRzNEWXVGZS1sbVZTLTROQTc3Ml8zZXFyaDN4cm9PMDdTMDVld3ZYWU9zdlBfTWxqek9zZFl6Y25tdGx0Q1p5NUVUSXdaNm0tV3NwcVdNdTZZempWMGZ5bkZIQ29Fa3c0RjdrQVNF?oc=5",
-   "data": "2026-11-26T22:24:01+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -831,14 +927,6 @@
    "data": "2026-11-26T18:02:50+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "De Flaco López decisivo ao terror de Corinthians e Flamengo: relembre momentos marcantes de Palmeiras e Estudiantes na Libertadores",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04T3ozd2ZBWFdBMzF4TlJYd2VLc0w3ZXJoRW8yQ3FLT2VfaUQwTFp1M1l1Z21ZOXB2UTg4SEh4am9ILTJpYW16NVM3SDVQX1F1QXE5U0JiRTJmOGxkMWc?oc=5",
-   "data": "2026-11-26T17:13:16+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
@@ -973,14 +1061,6 @@
    "titulo": "José Boto admite 'erro' em demissão de Filipe Luís do Flamengo",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUC1OVGNNQnE2MUszNGlXRXc1RnFFclloT09CVUJETVltSVdmZUg4ZGE4OVZjTjBubWtTT0p0NDFmaWdoZlBmS3k0VzAtSWFxN1Mwa2FEV0k1WklZbkdfNkhIcWZpcTBnd3plTHdfVUFBOHE1c3BzeEprcU03M3RGMExFbEZoTUhmcHlpRjdiSFl3SFVUV09vTFJtSl84SFJsaXhaWDVicG55eVVzNy1iTnd6YU5ZMkZv?oc=5",
    "data": "2026-11-26T09:15:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Estrangeiros reagem à atuação de Wesley, ex-Flamengo: 'Não é'",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW9tX3FzcXJkeDhDdGhTS0RleHMtYWlXNUoxM2tpTTZmZ0l6d3plODRNLWRZMnduQ1RmZWY4UTRjaHhkM0tOWDJmZkpCOExSdjRzYUlYbnh1RThNRmhUbjVvNlBTcG1wQ2NMWFNyYWhGaWdHc0dxYjh1ME4xWnlvZkNoT0xrZXpoOVhsaEJUeXhqRFR2VXN0M1hjMk02SG9MSWhZ?oc=5",
-   "data": "2026-11-26T09:10:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -1151,86 +1231,6 @@
    "data": "2026-11-25T17:29:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Fica? Boto responde sobre futuro no Flamengo e diz o que espera do clube em 2027 com ou sem Jardim",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2ZaMHZGUkFjcWNYWndCYjdYNklKb3FyaWRweS0zOTBxRUtKWEx4UmtoNmVmSUlSTHhIUmJEOXI3bWxuTXFSVzktMW1jOU1PblhEVjR0VW5nWDdDLWVTeTB4UWUzdUFEM0RENDFjeDIwUzdxb09uNTZBUkNFbmtjNG5MSHhueXNvc21SVzN3R2pzZGNtZXZ0SWNxTzZtcGR2S3ZWWXlB?oc=5",
-   "data": "2026-11-25T17:07:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo prevê perda de R$ 260 milhões sem bets e irá fazer cortes",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkN6SjhfSF9qblB4aDdMRjdtbFVNbnE2aGpOMWlCSlEwSWs1SkF0dVJYYVNxbUFWWW00T2JOV2VxalVaRlpubW5KSnNFMFBPc1I3eFJaU3ZMdWZJVnhhSDhEemotcG9mcm9YZ1lscmJNZ1E1OUlwWGIwQVJ3Q184QkZWd0Q5WC1rTHBCQ29Senh5bmFvZzVReUZ5MTJxdTlicjNadkhUeW5LYVJuRzZyTlZZbHoyNEE1MnhYRy1UQUlrTmVYWmhnZWxXUFJLNzhTU1E?oc=5",
-   "data": "2026-11-25T16:58:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Boto diz que Lino é negociável e projeta mercado do Flamengo para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTm43TlEweDQ5YVB5RjNwRTkwbEVxNGhlYXhZUzNUeTF5NmNXX294WGV0a1NZcWJGTTFLWEJFVGNWSW5RSllPV1Y0Y0pVS1pnMV9vdDdVOTJyeEtHMzNhYkJtZHpDaHFiaFUzRjNFdGNVRFNGM2YxYXhuMEw0MGNoaVVoOE9JX1J2eUJVUmsyeE5HenRGTGY0dWMwRFBvMW8tUVVWOEFVdy1fWjBBdHl1TTNJX2Q4TkpnVmN4YkNMVlNFa2JJSkFBUTVn?oc=5",
-   "data": "2026-11-25T16:24:28+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Bap comenta futuro de Boto e Jardim no Flamengo: 'É igual casamento'",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFZiUzNZWDY0UkZtTV9sX0FkbWdXN3FaUnlJUlB0M2RIUnRucDlKVlBDZURzTGFIT2M3ekN4enZQTEhlWXNSaHJRTnU5ZGpQWnRBLUoxaENCOHhGOUJmRmFSX0FrNm9ZaXUzaFdaalZ4Q3I1U0Y4eDFERnJHVjduLWlmc2RKSTNoNDBDbnZyNWQwMGNmWVIxQ0FlY3NMdk9ZWEdrcVRHSQ?oc=5",
-   "data": "2026-11-25T16:15:30+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "O Flamengo vai precisar vender jogadores? Bap é direto sobre planejamento após fim das bets: 'Vamos precisar de ajustes...'",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IX1NoaHNscFUwTG41MnBPSGpMY1JSdDJnaVZGeEpsbmlOQ3VGZVdpYVNSN2lyUnE1SlVFRjFEQ3VveFJ2QUgxd0U5cWZvMkJFTi1MNWdBOTRmemtQWVE?oc=5",
-   "data": "2026-11-25T16:02:33+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Bap prevê perda de R$ 260 milhões e diz que Fla vai fazer cortes no futebol",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmd0N3VMVE1Pd1pub3RxMkJPd1VJRFJ3aHZSQ0dmU2hOTnJDRmFXMFA4OWd1Slc2eFZYd0F3Z3RWZjZnelhWZGxzQVNVZlkteG5iVEZrN09GdHp6U0NYT1FVLWZkU1R5ZTVVVjJZd190aE00X0tuc3Rra1FUVmxkd1R5UzdKelFBNGlUbUJCcUlEajZKQnI4VDJiSmtwT0J6Qy1scjhPbw?oc=5",
-   "data": "2026-11-25T15:52:28+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Bap trata saída de Jardim do Flamengo como rumor, mas pondera: \"É casamento, a outra parte precisa querer\"",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/25/bap-trata-saida-de-jardim-do-flamengo-como-rumor-mas-pondera-e-casamento-a-outra-parte-precisa-querer.ghtml",
-   "data": "2026-11-25T15:50:55+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Com a conquista do Brasileirão, Flamengo segue colecionando títulos O presidente Luiz Eduardo Baptista, o Bap, falou sobre a possibilidade de saída do técnico Leonardo Jardim, no painel na CBF Summit Academy, em São Pau…"
-  },
-  {
-   "titulo": "Bap revela 'buraco milionário' sem bets no Flamengo e admite cortes: 'Porta da rua é serventia da casa'",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3FTWG03LW9VdkxtdDUzWFdpVnNCdDBzTlcxc241ZHY3dFp6dTFYakdSMDNQTFVXSDFDXzg4MkdRWExkLTlzaWhNa2FHOEpEalppN0czM09ON25CX2RLTERLdjZ1U1Z5dXNuQTN1ZEYyeHlCMnpOSXppS085NlhSaW9ySXVsU1kyUVJYa0Iyelp5UE9nNHpadkxySG1VOWZLbTJXR3FjRmZmS19UbWNoMXBNZ0pUemla?oc=5",
-   "data": "2026-11-25T15:44:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Allan é 'afastado' no Corinthians e deve voltar ao Flamengo em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUUZrMmFlWFRQYnk5WF83djdLMkFVWDhWN3U4SVVoeG9Yczg3V3M2cXJBTzdzSEhSOVY2elRVNGhZWXhrenRDQjgybXV2SnctcWkyWml2V1YzdU5BUHEtbGpZeW5pWlhMTnNSUVYyOFZVQmRFb0lMMk04YU1VNVhpZ2FONW5qM09YUjFpVG9lNWR0eDVFWnFwdnhfNmhrZlh3R3RfdFg0MlVsc20waHY3N1NKeG9zU0ctV1ZNcHlsWWJFa19LQW1UdE5xb29uZUVQMW5fTGY2QUhtNnFtVUE?oc=5",
-   "data": "2026-11-25T15:33:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jornalista usa queda do Flamengo na Libertadores para alertar Palmeiras",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1RncExlNnFkSmZ2QTB6UTNFUS1DQ1FyMlpUNXJ4b1Q1Nm5vak94X0ljekZKTUJ2ZmRuMGg1eF96U2duemJIdml0cGJkTHRxTHhRc2FQMDdadkhXdXpKVDVJNmI4NzdxTUU5WTk4SWpzNFdJdjB6dkR6UVg4UTNhbWd4LWVQZEhoRzVONmxJeVBma05hWHpjaVpiWlBkVnh1V2JIVWxfQlpUNTNDRy05ekRsM3dRdw?oc=5",
-   "data": "2026-11-25T15:13:02+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
    "resumo": ""
   }
  ]
