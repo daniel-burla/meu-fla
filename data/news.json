@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T10:12:52.599581+00:00",
+ "atualizadoEm": "2026-12-04T19:24:03.186966+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 56
+   "itens": 52
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,264 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 60
+   "itens": 55
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 76
+   "itens": 74
   }
  ],
  "itens": [
+  {
+   "titulo": "Rômulo: Jardine no Flamengo é melhor que o clichê de técnico português",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd0x3ZEdDZmo2bzlUZmpTeVJLcVNaMXlTYjJEb3hpN2lNOHk0bjNUQklVZlFyU0t1b3J1Snd1SnNmV0FHUXN2THRqdVRXdnQtYW9sQmhMeEMxd1F4VkM2ODNwd003a20xcTBiZUtPUFVrZXQ2SEFVcVcta2FJWmdtT3NTQ2VWNE4wMlNkdVkzWTJVenpwS0ZUdS1hTzkzcTdhbmNiR1dKemktNnlQOHNmTVE1bEFoZFpEWVRhS2hhalFxcWpPRFdSU01XRHNiN3duVFBnZHpDZGtiNjVL?oc=5",
+   "data": "2026-12-04T18:45:29+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Possível reforço do Flamengo para 2027 viraliza: 'Enlouqueceu'",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkJyYXZqT2ZTNHBCOWdES0psV3hfWFdIaDNCY3BEYlhNaGJGYUFLZGJhUmc4R25RcWh2bVZSM21zeGF1bVJFeFZQUTg5Njh6RjIyQlM2T1VQRURkVi16SERtZWZhTGdtZzdVMUstem95Q25MZHBLSThDNklGbk4yQ0RSLU9nN29Dd01UVV9iQUpjV2I2bWU0UDk3ZXBZOHpWOXdpODRB?oc=5",
+   "data": "2026-12-04T18:32:13+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Luiz Araújo, do Flamengo, entra na mira do Bahia para 2027",
+   "link": "https://colunadofla.com/2026/12/luiz-araujo-do-flamengo-entra-na-mira-do-bahia-para-2027/",
+   "data": "2026-12-04T18:29:21+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Atacante não teve muitas oportunidades nesta temporada no Flamengo, mas tem contrato vigente com o clube até o final de 2027 A temporada acabou, porém, as movimentações dos times no mercado seguem a todo vapor. De momen…"
+  },
+  {
+   "titulo": "PVC: Barroca será coordenador do Flamengo e já trabalha para trazer Jardine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa2JIaUtyYUFQUDBBN0w0WHRPdnBKdHlRQm1ZS0FDX2gwUDAzekFJUE83R2lIcFZDUHBXZVpicHg5YnBWSGhCUWV0TXFoeVAybjdhY1lLRlQ1a19oWlVDRXhrc0VIa0NMWGM2QzdULUZyaHhVeWJzOUtOSTdIYW9qdzZCaWhpeVgzYTd0WFE4Q0pHQXo5amxWZkZYYnNDbUJuR05zM0dFOTNxMzg0SEptZ1c1ZUk1QVFRT0Zqc19ZcFI3LW1FcTZJSWZPSjlDSEhIZHNB?oc=5",
+   "data": "2026-12-04T18:25:01+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Yuri Alberto tem prioridade definida e Flamengo e Palmeiras estão atentos",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOREk2dFY2dkRlcVhkZ0k0UHFDZWNKM3loQ2dpWUhVeXRhSjBoajkyQlN2SUpSZEgzUThESlMxOUQxWDVEQVMyS0pybVY5LVJKOHIxLU9QbEI4ZGFZVXhFU0lNMzJUREcwcTFyaDB1RnBMZW1TaWlRWWRTOTQzWnNRQlV0anFhcHJER0w1TUNrbjFjUzJhZ3A5a2JZVzJ4bmMyQjc3Z0dMU3NFVDlaYmlMaDdGOHVSMThSa1czMjUtYUhPXzFjREY4UEd1YXFsYzI5RTFTWjBEaGVQaFdqblEwcUs2bTlScGRRWEhiZnNtcTlwejE0OFU3Mg?oc=5",
+   "data": "2026-12-04T18:13:39+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Barroca será coordenador do Flamengo e já trabalha para contratar Jardine como técnico, diz PVC",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13SkMycTRZWGFuVHpGbmlNdjFCRDdvUFllVVE5dHhzNVY2d3g5bmF5RTZBYnAtR3VkQUc0VEludUg3TkRGVWRGbkpfaFVraHJ2M0VqTHJwXzhfeWFuN05WR3NtNXRGTDA?oc=5",
+   "data": "2026-12-04T18:00:41+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Técnico do Flamengo, Demétrius avalia preparação para decisão continental no Maracanãzinho e importância do título.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSllNd1l3NEMtdmF2OEZMZDdSN1lIYXE0SUJSZ1FuSGJsMkNZYjZUNjd2UnhIa29nWnBaSGpLT1pRUGtCZGQzcGNVR1NYR3VBSFptbDZIVThsT1NURTZnbUJfUjdoSDIwUWh0UXM0aUYyQV9yUnJEQ294bE1qMXR0Q2Ric1Z2VWNmU1RWZFlvUV9tUGNneTI3TFpsaWc4b2dCTnoyN1J5bEF4S0IwcVVOY0ZVcGsxNlU5MjExczVORUJnV096S3hOUlRXRlRPU0xwLWQtSDJPUzIzYkFFcXc?oc=5",
+   "data": "2026-12-04T17:43:08+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo estuda contratação de Rafinha para cargo executivo",
+   "link": "https://colunadofla.com/2026/12/flamengo-estuda-contratacao-de-rafinha-para-cargo-executivo/",
+   "data": "2026-12-04T17:42:24+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Rafinha deixou o cargo de diretor executivo do São Paulo na reta final da temporada 2026 Com as saídas de José Boto e Leonardo Jardim, Flamengo vive um processo de reformulação na estrutura do Departamento de Futebol pa…"
+  },
+  {
+   "titulo": "Flamengo tem exatos 31 dias para ter novo técnico na reapresentação do elenco",
+   "link": "https://colunadofla.com/2026/12/flamengo-tem-exatos-31-dias-para-ter-novo-tecnico-na-reapresentacao-do-elenco/",
+   "data": "2026-12-04T17:09:25+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Elenco volta aos trabalhos em 4 de janeiro, e o clube precisa de um comandante a tempo de iniciar a temporada 2027 O Flamengo tem 31 dias para contratar um novo treinador, se quiser que o novo técnico comande o plantel…"
+  },
+  {
+   "titulo": "André Jardine favorito no Flamengo: os motivos que fazem técnico largar na frente para vaga de Jardim",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN0VENWlUOFBXVFU3dUxPSHBDRlVXUTVYVWNiZmZqZFZhU3dkbFp1THBqV3JSSDhSZnVZZjBFQlFWVTRsMDlJc0VmUFFwRE5vcU9MUGZYYUdHQkN1d1VkZkMyX0hWRTBxYkRfdzRja2labkFBeGxBYllkdmNaak5EN3N0MmF6b1NkRDBlQWZlanp6WU0xTWZOQzJzLXF2eFpkOVpaMEdrWDhRSzZoN2VTYTNVSWZoLUZSaldjbk9Yd0FNckhTbExoY1VvZ2J3WHdPeXBZR1IyZHk?oc=5",
+   "data": "2026-12-04T16:59:30+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo x Vila Nova na estreia do Brasileirão? Presidente de time goiano cria apelido para jogo",
+   "link": "https://colunadofla.com/2026/12/flamengo-x-vila-nova-na-estreia-do-brasileirao-presidente-de-time-goiano-cria-apelido-para-jogo/",
+   "data": "2026-12-04T16:57:52+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Hugo Jorge Bravo, presidente do Vila Nova, comentou sobre o reencontro com o Flamengo Fora da primeira divisão há 41 anos, o Vila Nova vive a expectativa de enfrentar os maiores clubes do país em 2027 após o acesso à pr…"
+  },
+  {
+   "titulo": "Flamengo avança por Eduardo Barroca e mira três coordenadores em nova gestão do futebol; entenda divisão",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMG9wbDBRbVIxMlNqUTc4bnVlcDV3WEVjamxrMENmSG1LX3JBUzJraWJfRVVidkp4NV83UFBjdng2X2ZfclVpaHVLWExSVmk0RDd4eVJjSHp5cnE3UlFKSU00YU9aNnNTU2lRN2FuSEczc2MyZUFlZG5xN0pPMEpEV0tzMUFxREFKamM4Vl9NeGlJVkFxTUR1MkVnVTYwZUZQbVFZcnF1clMtTXBIYzl0V2pMb0R1U1I3ci10OA?oc=5",
+   "data": "2026-12-04T16:13:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Samuel Lino manda recado para Filipe Luís sobre Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0IyaEVEWEhoSDhrSk5jbUtJalkwYUktZUdGMnIyLTlmaXlTWUQ1RzVPQVJfaVVXMmh6ekhaZWJMWTFPQnRrRS0xN0pWdUI4WmR2QnpsY0xKeU5OeGV3NTlTclBFZjY1UUN2T0hMRUFGQW9SQWVVcmZBb1pSeE9OX2hxSmpweU9SV1luRl90U2p4RmdmcGhZb2UweWVqZGoyb0JEcHJzdHc5VVMzcFpEeFRaZXRFcGEyMWdFbF9fc2toczNUSWJzaUJ0VQ?oc=5",
+   "data": "2026-12-04T16:10:57+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Samuel Lino surpreende ao falar de Filipe Luís e assume responsabilidade por queda no Flamengo",
+   "link": "https://colunadofla.com/2026/12/samuel-lino-surpreende-ao-falar-de-filipe-luis-e-assume-responsabilidade-por-queda-no-flamengo/",
+   "data": "2026-12-04T16:01:03+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Eleito craque do Brasileirão, atacante agradece ao ex-treinador e reconhece que poderia ter apresentado desempenho melhor durante passagem pelo comando rubro-negro Samuel Lino fez questão de sair em defesa de Filipe Luí…"
+  },
+  {
+   "titulo": "Torcida do Flamengo elege os 10 gols mais bonitos do clube no Brasileirão 2026; veja a lista",
+   "link": "https://colunadofla.com/2026/12/torcida-do-flamengo-elege-os-10-gols-mais-bonitos-do-clube-no-brasileirao-2026-veja-a-lista/",
+   "data": "2026-12-04T15:41:05+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Seleção reúne golaços que marcaram a campanha do decacampeonato A torcida do Flamengo elegeu os dez gols mais bonitos do clube no Campeonato Brasileiro de 2026. A seleção foi divulgada nas redes sociais e reúne lances d…"
+  },
+  {
+   "titulo": "Samuel Lino sobra, e Seleção do Cartola 2026 tem trio do Flamengo e quarteto do Palmeiras",
+   "link": "https://ge.globo.com/cartola/noticia/2026/12/04/samuel-lino-sobra-e-selecao-do-cartola-2026-tem-trio-do-flamengo-e-quarteto-do-palmeiras.ghtml",
+   "data": "2026-12-04T15:19:01+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Melhor do mês: Samuel Lino, do Flamengo, é o maior pontuador de novembro no Cartola A seleção geral do Cartola 2026 está fechada, e a edição do game foi comandada por Flamengo e Palmeiras. Montada no 4-3-3, a escalação…"
+  },
+  {
+   "titulo": "Barroca levou 'nó' de Filipe Luís e se tornou recordista contra o Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlZoSEtRTHdlMTAyWVdOTGY3ZmFTc1htRXRfbFZwT0M2RjRyNXlONGFqaW95WUcybGgyTXIzN0hQUnBHYlZfT2Z3XzFvUnJhSW04OEFSUXVIVGMzb2ZkMjc0eW56VDNId1VxVXd0TnltNGRKcTdfRmxBUHdTVmRnQ0FiTUVvTEhMcjlOTXg0WHlRNlZXN0RVR1B4NkRiOUtlYVBQelln?oc=5",
+   "data": "2026-12-04T15:03:41+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Maracanã inicia troca do gramado e prepara instalação de nova tecnologia para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd2ppQXNDUkNiVTJPaU12dGJoVmQ5ZFEtNm5vallyTHc5QjVudEZWSjdWeUJwQldBY3FUNnJ6cEtkMGNTWDJ6ODZMTGp6Rl9SbWNnNXNwaTg0Slp4T0paa29KUFBPcWFKWlBOZlhNOTlrR1FhcHZGY3U4TjhlNnkxSnFsRkVyLW1GZ2NXTkJzNXlaVURhVGlIOEVKLUY1ODYxbXFlSHdoSHZHUkYxQW5mV0NpeEJlRDkzbTFTUzVDd1hST08zZV9qdg?oc=5",
+   "data": "2026-12-04T15:00:22+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Maracanã inicia troca do gramado para 2027; veja fotos",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/04/maracana-inicia-troca-do-gramado-para-2027-veja-fotos.ghtml",
+   "data": "2026-12-04T14:58:46+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Confira o que muda e as vantagens do novo gramado do Maracanã para 2027 O Maracanã deu início à troca do gramado visando a temporada 2027. Na manhã desta sexta-feira, a primeira etapa da mudança para um novo tipo de gra…"
+  },
+  {
+   "titulo": "O que Bap ouviu de líderes do Flamengo sobre busca por novo técnico após estreitar relação com jogadores",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcTBmRHh5cERPR19mUGVZQ0Rzd3FfaERoTEJtWW55NURwRXpTaXFydGJ5UzIwejJQd0JWRy1YdGJWRVhmdDVnWGhBSXFJQnZ4bEVhTTdXczNkTFJOS3lRTVhoNFBnU3dPQ2QwcTkzM2JlR3laejBIUTFRY3pOMzBJZ2JPN2VPR1NEVlV1RU1jbi0xNUhJZ1pQRTM3MkNLRUwyNXB1MzR5d1pDbk5hUEdYREFoNTE5MlpZekE?oc=5",
+   "data": "2026-12-04T14:42:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Contratações do Flamengo para 2027: veja quem chega, quem fica e quem vai embora",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/contratacoes-do-flamengo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
+   "data": "2026-12-04T14:38:31+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "O Flamengo passará por mudanças em 2027. Depois das saídas confirmadas do técnico Leonardo Jardim e do diretor de futebol José Boto, o clube rubro-negro agora busca novos nomes para a sua direção para depois pensar em r…"
+  },
+  {
+   "titulo": "Mauro Cezar: Flamengo busca técnico mais jovem, e Bap deve decidir rápido",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOakhWUVAwYmNSZ2dXWTR3ZUp3MUtLcm5YRE45MVRtT2lWZ2RhTzA2M1dRaUdNSjFUZmllR3lEdS1MM196cmtmTG5zSjRxemVrRF81ZnJhYnFVMWp2cndDd0w2eFV6SGh5X1FMeUFpOTFLRl9DNWNNZk1RQXl2dl9Gbl9mM011ZnE1ZzFuaHBFVTF2TTZMWl93TFNYSTRtcmUzbnZ0X1FEbkQ4NktNak5qUE1DWjRuaHF6TW91R2lfSHpoZlcyOG1xNGJOWkdCTFBRcFE?oc=5",
+   "data": "2026-12-04T14:27:32+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo avança para contratar Eduardo Barroca; entenda os bastidores",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUmV6WXpUdUNBei1HOGwwWG1SeGVPNTlpZUxyWDhzNHQ2bHhLLUJJdkI4Z3Y0R3ItWVpSa29zbW9WSzMzTG9YN3RxUXBpcEpMbkxhQ3g4M3FIUnpocHl0U1dIWV9EZWxobmVVb0hwTHpEeDRpMHduem92dlk3aXFteFBkS3BtZDAxS0hLTl9Nd0lnY3Ffdi1uZUV1N0xxSkFwWlhGVlNJeXFRNXBqaHlrX3NpXzV6R1lZ?oc=5",
+   "data": "2026-12-04T14:17:33+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo avança para ter Barroca em novo cargo do departamento de futebol",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/flamengo-avanca-para-ter-barroca-em-novo-cargo-do-departamento-de-futebol.ghtml",
+   "data": "2026-12-04T14:06:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Samuel Lino, do Flamengo, celebra a conquista do prêmio de craque do Brasileirão 2026 O Flamengo avançou mais algumas casas no planejamento de mudar o organograma do futebol para 2027 e tem conversas com Eduardo Barroca…"
+  },
+  {
+   "titulo": "Arnaldo: Técnicos cotados no Flamengo são os mesmos que o São Paulo sonda",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQjVYM2NRNkJFWkRROTBjVklDaFduY19HOFh1RDJUMHpxVWhaY3pIQVgzUWRpQ3dpUlpzZlk3VnlVVE5rTFprX05Gbzl4aVJHaVdCbk5PMWFIdGw4SFVnT09zcS1rczZYcXM2T1pPQkdDTm9jYWVlQXBkQXlkS2ZGMzQ2QjJYYzFMMHdhcGRMRy0zVWVZTHhwMHUya2NfTEZuNGVSclVHYUFTZGtjQnNGYi1FVmVvQVpJQXpSNlVVcXRiVUZpaU5SSllxY0hSLUoxMGJVdFllUGY5UmxvWm9wVUdRVlNvT28?oc=5",
+   "data": "2026-12-04T13:49:52+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Salário afasta Viña do Cruzeiro, e lateral deve voltar ao Flamengo em 2027",
+   "link": "https://colunadofla.com/2026/12/salario-afasta-vina-do-cruzeiro-e-lateral-deve-voltar-ao-flamengo-em-2027/",
+   "data": "2026-12-04T13:01:16+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Questão financeira impede avanço do clube mineiro pela permanência do uruguaio, que tem contrato com o Rubro-Negro até dezembro de 2028 O Flamengo deve receber Matías Viña de volta em 2027. O Cruzeiro não pretende contr…"
+  },
+  {
+   "titulo": "O sucesso e as contradições de Leonardo Jardim no Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZUJ3UDJWVUk5bTQyY3E1TGxoTk8tUVdJbmJfMEJQNkRRYWg1OHlndGQzQ2NsWThnOHNITlduME5MbC1EWnhuNkc2ekJlSlFkZmhGbTQ1YWE4SmNvcVF6Z3VQSEtnMWRGcngyNGc1SDVEaS1TYXRxNk5mUlJ6YVN0TU53dVV5OXBydlNjd29qLW84V2JDTG03M09fRFNsUnlhMzlpTnhJaUNiTk4xd2wtVXlQaTQwVUY2ZUNZODQybw?oc=5",
+   "data": "2026-12-04T13:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Santos tem interesse em contratação de Gonzalo Plata, do Flamengo",
+   "link": "https://colunadofla.com/2026/12/santos-tem-interesse-em-contratacao-de-gonzalo-plata-do-flamengo/",
+   "data": "2026-12-04T12:04:53+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Equatoriano pode deixar o Rubro-Negro na próxima janela de transferências O Santos mira a contratação de Gonzalo Plata, atacante do Flamengo. A apuração é do repórter Jonas Stelmann, do Coluna do Fla. Em resumo, o equat…"
+  },
+  {
+   "titulo": "Flamengo tem conversas avançadas com Eduardo Barroca para assumir cargo acima de novo técnico",
+   "link": "https://colunadofla.com/2026/12/flamengo-tem-conversas-avancadas-com-eduardo-barroca-para-assumir-cargo-acima-de-novo-tecnico/",
+   "data": "2026-12-04T11:02:48+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Ideia é ter Barroca como coordenador, com poder de opinar sobre questões táticas e técnicas O Flamengo tem conversas avançadas com Eduardo Barroca para assumir um novo cargo no departamento de futebol do clube. O coluni…"
+  },
+  {
+   "titulo": "Flamengo perde 1º e 2º turnos, mas leva o Brasileirão; veja tabelas",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlQyVl8tV0VXdENfU29JcEwtSllBNmlIekEwSGtZbk9kQ1ExVUVzbHd5R1prQVVuQlYzbWczcU8wV21WMm1yX3h3TVhUOHpDYzFOSHUzNzVNbHpSa09hRkthSzZ2dHdLWjBiaVd1aW5JdGx6NXM4VGpiWXYtQ29sZVRVQlRMdXpyV3RkNzQ3cWhuR1F2bnBQRm5hUGt1TDVGN25VTUc0aVpRNzA4Uy1RNjBWamY1elB1MDdwVHVsbXB3dw?oc=5",
+   "data": "2026-12-04T11:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo vive jejum de quase 47 anos no comando técnico; entenda",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTnhILTEzMy1jQkVqQ0RFc1hEa19QZ3YtRkE1SWx1WXRTaEUzZHdUSmtvcGNCaExFMmxJenFKOVVmRHNXU0FDcVdPRkRTaTR3Mm1NYjQ4RGFEcE0xTlRiT1c3QkFYOU9JSjJrRm5vTGlKRzFMVG5HbEx0WkpSY21ZNE9lWnpLWnB4LUtFVm4yTk1yWVhWX0ZGYXV3RzFSMzlXdDh5MnZHMDJQZ2lfUmdtelBuSXZqTXM1QlpRT2tZR0F3Zw?oc=5",
+   "data": "2026-12-04T11:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
   {
    "titulo": "\"Braço direito\" de Boto, Alfredo Almeida vai seguir no Flamengo mesmo após saída do dirigente",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/braco-direito-de-boto-alfredo-almeida-vai-seguir-no-flamengo-mesmo-apos-saida-do-dirigente.ghtml",
@@ -50,14 +298,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Mauro: Fla e Palmeiras têm conta todo mês, 'mas eles pagam' e rivais, não",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeC1ZUGVvQlpsSkwzbS0yNlhtdE1LZ01FdURXd1JQUEVKeUo3eTJDZWlIMlZYMFlkVVNySUZ2MFZiejB6Tm1rTVdSU3BkTVdtTmhoTnRYSW1FcXF0T1o4bG9aeFJIMk5ybm1DZUtfZW5GQ1U0elFaazRIV1JQaW9raGRVWFh2ZjlZeFRERm1lTWhhTnhkSEhwLVVoWTZITEI5azliU0lwSXBWZE84SGZleXNwdjFSUlFqS3Z1c2Z3eWIyMGpUZ1E2cGhMOFh3Z1FNeG5J?oc=5",
-   "data": "2026-12-04T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Flamengo avança com Barroca em novo cargo complementar ao futuro técnico",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXAzemtfeG01RXlZN1U5OWVqS1Jsd1UxeU42N2lkM0lEdE1aUkEyLVFqWG5IYzdtdzRhc1Q0THllQUFnRHFHWC04cTFCTnYwYlNQRFhmdGh6Q242aFRvRnoxWVhySmxxcHNzU3NtOE5zdEZjQWJWeVB5MFBjNDgxMmE4WXlZNy1RWFpoU2NtTTB3TFBqSHpLNDcxeHRseWladlJrVk1GY1RDaE94UUdiQmpSWDJVREtYVEZHd2RqU0dzMUJ0bUlSTW5zOWpuaUM5LVdMY0QzekluS00?oc=5",
    "data": "2026-12-04T08:30:00+00:00",
@@ -71,6 +311,22 @@
    "data": "2026-12-04T08:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Mauro: Fla e Palmeiras têm conta todo mês, 'mas eles pagam' e rivais, não",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeC1ZUGVvQlpsSkwzbS0yNlhtdE1LZ01FdURXd1JQUEVKeUo3eTJDZWlIMlZYMFlkVVNySUZ2MFZiejB6Tm1rTVdSU3BkTVdtTmhoTnRYSW1FcXF0T1o4bG9aeFJIMk5ybm1DZUtfZW5GQ1U0elFaazRIV1JQaW9raGRVWFh2ZjlZeFRERm1lTWhhTnhkSEhwLVVoWTZITEI5azliU0lwSXBWZE84SGZleXNwdjFSUlFqS3Z1c2Z3eWIyMGpUZ1E2cGhMOFh3Z1FNeG5J?oc=5",
+   "data": "2026-12-04T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Marcão responde se 'acabou com carreira' de Gerson e desabafa sobre atrito com Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ3BwdXFUUmVrNXpPRjcyWGlhX2FoX01yUE1BSk5RTWg5RFRPTWE0eWd0U2ExbkgtN2dWNl9vVUh6LWpRRVB4aHo0QWxZMnpxM2xqZVQ1NWo5QjV6SkI2SVc4S1NUaE12R2JMWDY2ZjhRM0p3Unp5YS15dy0ydTRJMHhoMlRPZnFKNWFBeHNlVDExcDJ3aHlQVFVjd0wzcWpYM1Uwc3ZfRWQxUnB0LThidjJiQnRVYy1rYmhvS2g0T2ZtTnJCZTVlQXZMMnBQVDJ3VWtZNkpKRQ?oc=5",
+   "data": "2026-12-04T08:00:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
@@ -96,22 +352,6 @@
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
-  },
-  {
-   "titulo": "Ex-Flamengo, Gabigol faz a festa com rebaixamento do Botafogo: “Caíram e vão para a casa chorando”",
-   "link": "https://colunadofla.com/2026/12/ex-flamengo-gabigol-faz-a-festa-com-rebaixamento-do-botafogo-cairam-e-vao-para-a-casa-chorando/",
-   "data": "2026-12-04T02:36:31+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Gabigol esteve em campo na vitória do Santos por 4 a 0 sobre o Botafogo Gabigol saiu do Flamengo, mas o Flamengo nunca saiu de Gabigol. Depois da vitória do Santos por 4 a 0 sobre o Botafogo, o atacante não perdeu a cha…"
-  },
-  {
-   "titulo": "Leila Pereira dá os parabéns ao Flamengo pelo título do Brasileirão: “Foi bastante merecido”",
-   "link": "https://colunadofla.com/2026/12/leila-pereira-da-os-parabens-ao-flamengo-pelo-titulo-do-brasileirao-foi-bastante-merecido/",
-   "data": "2026-12-04T02:17:32+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Presidente do Palmeiras concedeu entrevista nesta quinta-feira (03), no Prêmio Brasileirão 2026 Leila Pereira marcou presença na premiação do Brasileirão 2026, que aconteceu nesta quinta-feira (03), em São Paulo. Em ent…"
   },
   {
    "titulo": "Samuel Lino é eleito o craque, e Flamengo e Palmeiras dominam seleção do Brasileiro",
@@ -178,14 +418,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo tem 4 jogadores na Seleção do Brasileirão 2026; veja escalação",
-   "link": "https://colunadofla.com/2026/12/flamengo-tem-4-jogadores-na-selecao-do-brasileirao-2026-veja-escalacao/",
-   "data": "2026-12-04T00:43:53+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Léo Pereira, Jorginho, Arrascaeta e Samuel Lino representam o Flamengo na Seleção do Brasileirão 2026 O Prêmio do Brasileirão 2026 ocorreu na noite desta quinta-feira (03), em cerimônia realizada em São Paulo. Na celebr…"
-  },
-  {
    "titulo": "Samuel Lino, do Flamengo, é eleito o craque do Campeonato Brasileiro de 2026",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/03/samuel-lino-do-flamengo-e-eleito-o-craque-do-campeonato-brasileiro-de-2026.ghtml",
    "data": "2026-12-04T00:38:39+00:00",
@@ -210,22 +442,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Dono da SAF do Cruzeiro, Pedrinho define futuro de Gabigol para 2027",
-   "link": "https://colunadofla.com/2026/12/dono-da-saf-do-cruzeiro-pedrinho-define-futuro-de-gabigol-para-2027/",
-   "data": "2026-12-03T23:51:58+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Gabigol tem contrato com o Cruzeiro até 2028, porém, não deve retornar ao time mineiro em 2027 O futuro de Gabigol era uma incógnita para 2027, porém, Pedrinho, dono da SAF do Cruzeiro, deu início sobre o futuro do atac…"
-  },
-  {
-   "titulo": "Joia do Flamengo revela rejeições de outros clubes e se emociona após título",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVldIM0duRTRaRVJnOTJscExXeHFyWU1OS3diMDQtTFJRV0JRd1lPb3ZiR1RuRl9GbjBOZjFCT3NJOS1GSk5PNTNQX0ZNVU5NLUgwODgtaU53OS1IcXNKUldiMmVZR1ZKS0hNc2F4Vmt0ak81NGtkRHhiTVVMUHR0SjZaWmNZVTV2VVNwbGxDY0ZaYnF4cGNOdDRLSy1sSEZ5YV82S3E4TQ?oc=5",
-   "data": "2026-12-03T23:30:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Flamengo vence Pinheiros por 3 a 0 e mantém liderança da Superliga feminina",
    "link": "https://ge.globo.com/volei/noticia/2026/12/03/flamengo-vence-pinheiros-por-3-a-0-e-mantem-lideranca-da-superliga.ghtml",
    "data": "2026-12-03T23:17:44+00:00",
@@ -234,28 +450,12 @@
    "resumo": "Sesc-Flamengo 3 x 0 Pinheiros | Melhores Momentos | Superliga Feminina 2026/27 O Flamengo confirmou o bom momento na Superliga feminina de vôlei. Na noite desta quinta-feira (3), a equipe carioca derrotou o Pinheiros po…"
   },
   {
-   "titulo": "Tem vaga no Flamengo? Yuri Alberto pede rescisão de contrato com o Corinthians",
-   "link": "https://colunadofla.com/2026/12/tem-vaga-no-flamengo-yuri-alberto-pede-rescisao-de-contrato-com-o-corinthians/",
-   "data": "2026-12-03T23:16:13+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Yuri Alberto pede vencimentos de outubro e quatro meses de direitos de imagem atrasados do Corinthians na Justiça O atacante Yuri Alberto pode ter uma nova casa na temporada 2027. Isso porque, nesta quinta-feira (03), o…"
-  },
-  {
    "titulo": "Sobrevivente do incêndio do Ninho, Dyogo Alves se despede do Flamengo: \"Dedicação e respeito\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/03/sobrevivente-do-incendio-do-ninho-dyogo-alves-se-despede-do-flamengo-dedicacao-e-respeito.ghtml",
    "data": "2026-12-03T23:01:37+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Flamengo levanta a taça de campeão brasileiro no Maracanã lotado A partida entre Flamengo e Chapecoense marcou uma despedida. Sobrevivente do incêndio no Ninho do Urubu, Dyogo Alves não terá seu contrato renovado e se d…"
-  },
-  {
-   "titulo": "Rossi faz discurso emocionante sobre história de Dyogo Alves no Flamengo e expõe sentimento com a saída do goleiro",
-   "link": "https://colunadofla.com/2026/12/rossi-faz-discurso-emocionante-sobre-historia-de-dyogo-alves-no-flamengo-e-expoe-sentimento-com-a-saida-do-goleiro/",
-   "data": "2026-12-03T22:32:20+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Dyogo Alves é a primeira saída confirmada do Flamengo para 2027; goleiro não teve contrato renovado O jogo do Flamengo contra a Chapecoense, na quarta-feira (02), marcou a despedida do goleiro Dyogo Alves. Durante a com…"
   },
   {
    "titulo": "Jornal espanhol chama Samuel Lino de 'rei do Flamengo' após Bola de Ouro como melhor do Brasileirão: 'Uma verdadeira ameaça'",
@@ -271,6 +471,14 @@
    "data": "2026-12-03T22:12:43+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Rodrigo Mattos: Flamengo mapeou nomes e decidirá técnico mesmo sem diretor de futebol",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSVZkOWR5d19veDFrX05Ldk82Nm10dGVJQkhiMVUyc2pQTG9HeEswR1VwSXlySTBNUFZkeXBGOWdyTjZLbHZTLUNnU0gzRUdzdzNZWDRBUUx2T1BxOEJMNjYwWVlxY3VhV0RFWUlOSFJhQWpQM3BwSzBHQ2RUN0VXUEJEZEVvTG1jV1dSVXRoUFFuOWNmODNnZWU4V0FvZm8tRTBONmxSUU9iVlpxd082T09ZMlFNNTBBdG42dXRaM3lOY2xQZmtiYS1hd3ZVUEpoT1pIZDdDZ3c1bWx3V0o0?oc=5",
+   "data": "2026-12-03T21:39:49+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -314,14 +522,6 @@
    "resumo": ""
   },
   {
-   "titulo": "De La Cruz não garante permanência no Flamengo em 2027",
-   "link": "https://colunadofla.com/2026/12/de-la-cruz-nao-garante-permanencia-no-flamengo-em-2027/",
-   "data": "2026-12-03T20:58:22+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Volante do Flamengo pouco jogou em 2027 Mesmo o Flamengo conquistando o título com duas rodadas de antecedência, De La Cruz praticamente não jogou contra Coritiba e Chapecoense. A baixa minutagem do uruguaio é um sinal…"
-  },
-  {
    "titulo": "Léo Pereira comenta saída de técnico do Flamengo após título: 'Filosofia do clube'",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHFWb0x5Y2JlNDBYU1JueVRGLU5HY240akV1MXJCb1FUWGJPUzBPVzhSQVRWemtrSDBTOVFzMXBNbDlmT3BSMXh4NjROUjBhNFowTjBUb2JkLV8tT29oSU51dzRhRDhiRjN2SlRZR0pxRUFqUDhVSzN0TTBDWmM2SU5CZUdFTXRMRXZMeVZnaTE0ek0xX3h3bE1GVUM3RjJxeHlROFVnajBITE5wckViXzZzRnpwRGRfYlduTTAwUjRwRmFVUkROOE5aYmZvWTliVUlDSDhOZHdpbWotOWJpd3B2eFNnYmxXWUE2b0ZlOA?oc=5",
    "data": "2026-12-03T20:07:00+00:00",
@@ -330,27 +530,11 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo define estratégia para substituir Boto e Jardim; veja nomes no radar e bastidores",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlRIZllEdTl6WjBuV1pBRi1CNTZxSGZRX3Rid3I0UmJPSjNGNy1zeUdvTExiM2RvUlZETktaOGtuMGNUWkRrYWpVa1lxaDBVc09oOWRrampLRFdicExIa2pGX1NlQkw4dDVtQndJOTNIX3NqQllSMTRaRy1LbkhoY1Q2UWliNW9EbW5nYS1rSmcxd1hZRDRBMWhMRV9VVkhzZlZmQVBUOVZMcFQtbW5MNklaTEJkWTRrQ2lQdjBqaE5FOUxRaDdv?oc=5",
-   "data": "2026-12-03T19:42:08+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Bap detona ‘detratores, cretinos e hipócritas’ e cita Renato Gaúcho ao traçar perfil de próximo técnico do Flamengo",
-   "link": "https://colunadofla.com/2026/12/bap-detona-detratores-cretinos-e-hipocritas-e-cita-renato-gaucho-ao-tracar-perfil-de-proximo-tecnico-do-flamengo/",
-   "data": "2026-12-03T19:28:32+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Presidente do Flamengo, Luiz Eduardo Baptista provocou os ‘antis’ após receber a taça de deca Já virou tradição. Após títulos pelo Flamengo, Luiz Eduardo Baptista, o Bap, manda um recado para os “detratores, cretinos e…"
-  },
-  {
-   "titulo": "Bruno Henrique é sincero sobre aposentadoria e futuro no Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm1naFhZQzZqcllBRmpURGxmVU5wNXB6RDBGZXVjLVF5djBGRUNXNk1Ma3I4cHNodzJfYkRIMm51Z0FyU1dzcHk3aDk1Y0JYUmZxRXhKSHVkZXNUbmFCYUxFUzhOVi1qV3RMejkzNzZKMlJHZmkzRThsQXFzLWVtMlJIUlJJLUJVaU5jTnl2Tktwd2JXeDdSRzRaNUVXNXZmazllMUZ5TE1NQW5YNFZRU213?oc=5",
-   "data": "2026-12-03T19:21:05+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
+   "titulo": "Paulo Vinicius Coelho (PVC): Flamengo trabalha por Jardine técnico com guardião do estilo rubro-negro",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMVAtMzNySzN2RlRDLTRxamdCR0tiUjJXLTlUTERjVURrYWczWEtmVW0wZUdETldWM1JHMmZKOWdEdk50a0I2Rmd4UnZFcGxtSVVzTURiVkt5V2pza3JicTVDRFFyTG9mNmJEdmItS0pLaXRXLVRLd3hkNDRTS1FzdWoyZ3Z6Rld4UGVsY0poS004WTU0UGhuM2ZldFlqeC1lSnpZajE4cEZDMV9DMkxnNm5jWTk0X2pqZHFmcmwwbFYzanI0eGc4NVI2YTM?oc=5",
+   "data": "2026-12-03T19:20:48+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -376,14 +560,6 @@
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
-  },
-  {
-   "titulo": "Flamengo encaminha contratação de Gallego para CEO de futebol",
-   "link": "https://colunadofla.com/2026/12/flamengo-encaminha-contratacao-de-gallego-para-ceo-de-futebol/",
-   "data": "2026-12-03T18:35:18+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Dirigente do Real Betis teria funções esportivas, financeiras e administrativas, mas sem autonomia inicial sobre treinador e diretor O Flamengo avança para ter José María Gallego, do Real Betis (ESP), como CEO do futebo…"
   },
   {
    "titulo": "Léo Pereira revela que jogadores do Flamengo cobram técnicos do clube",
@@ -458,14 +634,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Samuel Lino coroa temporada pelo Flamengo e vence Bola de Ouro",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGttZ05ZRkhVb0g3UWlYVXJHQTl0d2NNWjNITWxONFo5NVZUbmRkeTNuLURocnF1V2lKWjBXMU9oRm5PdFU3RU9EMnh5alpOQkxsTXhVV3U5bnNWNGh2TkN4dHlaZUQ0OHZRSk5kOVNQQmN6UlYzVHVTOUUxV1BZeFNERXRRQ1VmdGdQVjJWWTY2dkFvbkhibTE5dXViaTNCMEwwaTZXSGdtdkdCVkFhSVZybmUydzNEcXc?oc=5",
-   "data": "2026-12-03T17:17:01+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Paquetá classifica ano como \"mediano\" no Flamengo e projeta 2027: \"Com pré-temporada, posso entregar mais\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/03/paqueta-classifica-ano-como-mediano-no-flamengo-e-projeta-2027-com-pre-temporada-posso-entregar-mais.ghtml",
    "data": "2026-12-03T17:00:01+00:00",
@@ -479,14 +647,6 @@
    "data": "2026-12-03T16:47:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Rodrigo Mattos: Flamengo mapeou nomes e decidirá técnico mesmo sem diretor de futebol",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSVZkOWR5d19veDFrX05Ldk82Nm10dGVJQkhiMVUyc2pQTG9HeEswR1VwSXlySTBNUFZkeXBGOWdyTjZLbHZTLUNnU0gzRUdzdzNZWDRBUUx2T1BxOEJMNjYwWVlxY3VhV0RFWUlOSFJhQWpQM3BwSzBHQ2RUN0VXUEJEZEVvTG1jV1dSVXRoUFFuOWNmODNnZWU4V0FvZm8tRTBONmxSUU9iVlpxd082T09ZMlFNNTBBdG42dXRaM3lOY2xQZmtiYS1hd3ZVUEpoT1pIZDdDZ3c1bWx3V0o0?oc=5",
-   "data": "2026-12-03T16:39:49+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -533,14 +693,6 @@
    "titulo": "Pedro diz qual ex-treinador do Flamengo sentiu mais falta: 'Primeiro que me encaixou como titular'",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5ZDdUdWphT3hkWTBqcFpzMW1UUlpYVEV6T2d5R0lSekdlcjMzekF0ZlhWVGstUkFIWkJUalJRSU00ZmpETXRmZ0JKUnEySjItT1NNbVNkT21fZw?oc=5",
    "data": "2026-12-03T15:20:42+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Pedro pede 'humildade, trabalho e dedicação' sem Jardim no Flamengo: 'Tem que estar sempre querendo mais'",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JT3A4M0JWWU9HMFgtWXFOYS1DMWdILW92WDFYcGhmdVlwVm5EZ3dyOGxwX0ZqWkRzZ00zcjdGS0RMZTV5WGVPRmkycks4S0ZINFUxajRnN1VXYms?oc=5",
-   "data": "2026-12-03T15:19:28+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
@@ -594,14 +746,6 @@
    "resumo": "O mundo do futebol chora a morte de Palhinha, vítima de um acidente de carro. Só que para Bruno Cheim Machado, as lágrimas são pela partida de Jorginho. Era assim que o ídolo de São Paulo e Cruzeiro era conhecido em Car…"
   },
   {
-   "titulo": "Paulo Vinicius Coelho (PVC): Flamengo trabalha por Jardine técnico com guardião do estilo rubro-negro",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMVAtMzNySzN2RlRDLTRxamdCR0tiUjJXLTlUTERjVURrYWczWEtmVW0wZUdETldWM1JHMmZKOWdEdk50a0I2Rmd4UnZFcGxtSVVzTURiVkt5V2pza3JicTVDRFFyTG9mNmJEdmItS0pLaXRXLVRLd3hkNDRTS1FzdWoyZ3Z6Rld4UGVsY0poS004WTU0UGhuM2ZldFlqeC1lSnpZajE4cEZDMV9DMkxnNm5jWTk0X2pqZHFmcmwwbFYzanI0eGc4NVI2YTM?oc=5",
-   "data": "2026-12-03T14:20:48+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Casagrande: Jardim foi desrespeitoso; Flamengo foi incompetente nas copas",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT0VoU0xuU0p1YldpNWpEdlBzZm02RWZadnR0WmhnMmNOZWNuaVNieEtiOENvQjdNOUpIbVFfZ01Eb3dDODY5OVBrUDNUSkdBai1sNFAtUTZ6MVVoUkxOeHVfSWJKdWJEN0VKa01mcWlfay1TdklPNEhXMm8yTXZKd05IaXRQRlNIbFFCaGJzZV9Rb2tSalEtWHFvZW1Pc0QwU3NkTnNNZTBXMi1SRVZGS0NWeWRlazQ4eXhMYUxwdjN5NHhqdlBJU0x3Y3NGM1BDMEdTWHhsM0ExZzA4MVJNWVQtNm9nZw?oc=5",
    "data": "2026-12-03T14:15:45+00:00",
@@ -629,14 +773,6 @@
    "titulo": "Flamengo recebe a taça do decacampeonato do Brasileirão",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGwwcHV4YnFvY250YUlueTkzN3c3NFgzTGVPZ1hERVB4YjlReTdWMFVTSkszUHZDUjY0QURKU0I1MTN4ZEtoTlRYcFlZa3RFY0Z2UkxIOG8wZnZzRDJKVHpLOFFOX1dFMlo0M0dTaWdpUlRtMnhtem4xRWNSOURKSzNnaV9BeTJmMzdURXdzMEFYeHc?oc=5",
    "data": "2026-12-03T13:45:50+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Freitas abre o jogo sobre saída de Jardim e compara Flamengo ao River Plate",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXZzVkVDVWppWTBUWWZCZHJWT1FpVTVGMGo1ZmE1VUlrR3A0RHFiUHdlaWUzRm90VGlCX2dTbGdrNEJNMFhCRHFBR3Bnb2xnNHh0Nk1VUElwOG8xM2ZUWlFIMzNvZmxkMEl0a2xEdzQxck9OVnpSMG9xSl9teExXWWlzcFkwZ2F5cmdKZG45NFlFNTRnRm9zZzF6YldUV1VuYXNCMHZ5czVnNXNsUzA0NVB5cEw?oc=5",
-   "data": "2026-12-03T13:00:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -714,16 +850,16 @@
    "resumo": ""
   },
   {
-   "titulo": "Boto tem renovação de Pedro como um dos últimos atos em saída do Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmtIUHJJamgzUDNMTUN6YW1TbzkzZVVxV1FsZ20tLXp1X2JLN3lwT2pQek1jU2ttMlpSN1UxcGkzUWFvWHgzbFFSTHNZSXZxSGpCWFFxSXEzQU9YcWFBRFRMUG9mb0NyZ0txV3VOTFJZdlF5ZG15T3VlTjRtTjdPNVBNYVA1NFpwaWVXakFmbVNRSHlhWWZTdW5xalZQb1VDd0xpdVphTnpwejFsR1ZueUhGeU1sT19GRFNjQ0ctTHZLeHhJbW83aWRlSS1QdnlVT2Q3Z3hBdF9BVHdEdkE?oc=5",
+   "titulo": "Mauro Cezar: 'Nunca aliviei o Flamengo e já fui odiado por dirigentes'",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWE5PVWRBYlEtd2RvSS1ZdVFYeGFUa2JVMHMteGFwZV92ODVyUlRTY0pZU1I5ZlptQm05UGo0V0wybVJBalk1VlVtUEdRcmNpM2dHMXlrZjd1Q1U1eGFlS0hvdGFGUFRJQ1AxSXd2TzBVQ3dKdVRqdnY5VDdjS2FSWjBxcC02MEs4RU5ncWprdHozYjB4Q1BLSw?oc=5",
    "data": "2026-12-03T08:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
   },
   {
-   "titulo": "Mauro Cezar: 'Nunca aliviei o Flamengo e já fui odiado por dirigentes'",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWE5PVWRBYlEtd2RvSS1ZdVFYeGFUa2JVMHMteGFwZV92ODVyUlRTY0pZU1I5ZlptQm05UGo0V0wybVJBalk1VlVtUEdRcmNpM2dHMXlrZjd1Q1U1eGFlS0hvdGFGUFRJQ1AxSXd2TzBVQ3dKdVRqdnY5VDdjS2FSWjBxcC02MEs4RU5ncWprdHozYjB4Q1BLSw?oc=5",
+   "titulo": "Boto tem renovação de Pedro como um dos últimos atos em saída do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmtIUHJJamgzUDNMTUN6YW1TbzkzZVVxV1FsZ20tLXp1X2JLN3lwT2pQek1jU2ttMlpSN1UxcGkzUWFvWHgzbFFSTHNZSXZxSGpCWFFxSXEzQU9YcWFBRFRMUG9mb0NyZ0txV3VOTFJZdlF5ZG15T3VlTjRtTjdPNVBNYVA1NFpwaWVXakFmbVNRSHlhWWZTdW5xalZQb1VDd0xpdVphTnpwejFsR1ZueUhGeU1sT19GRFNjQ0ctTHZLeHhJbW83aWRlSS1QdnlVT2Q3Z3hBdF9BVHdEdkE?oc=5",
    "data": "2026-12-03T08:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
@@ -970,7 +1106,7 @@
    "resumo": ""
   },
   {
-   "titulo": "Zico é direto sobre substituto de Jardim no Flamengo",
+   "titulo": "Zico despista sobre substituto de Jardim no Flamengo: 'Não vou falar'",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONlQwZlFNUzNkcXlFZi1ldkFUMmxHWkNueTlLU2Nnb3ZkWmtFYTY5TEs1aElyYy1pZDQtaHRYb1NEbkxsQVk2ejhGNlZZdHNwWUtBZlhoR2FESnRCcks3UFdrb2hSSTZGTTNRMzgtWUFEaEtfclAwZDNyaFRzLVptWjRDX1laWVZFSVp1d19wbDhmdWkwcFdub0dKY0U2Y3AwRE9IRi1XMUI?oc=5",
    "data": "2026-12-03T00:30:12+00:00",
    "fonte": "lance",
@@ -1015,14 +1151,6 @@
    "data": "2026-12-02T22:50:45+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "AO VIVO: acompanhe Flamengo x Chapecoense pelo Brasileirão",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnpMM290VkR3V2ZZS1prVDdBYXJiaVJUSmdjc3NJQUY3Nld4dW5GNnBqLTY3Uy1FRHRoeUpiOEpPUGtZS2hLRzF4RE9vM21sNkduU2lTQWlmVHA3eERQZ3Q0M1BXSGVwbkJ0VFVRdnFFUFFGcDlyQnlrY0JUUWJncEVsUjk1b2wwZUFEMk5hVVJoUG5mb1EwT01icjc?oc=5",
-   "data": "2026-12-02T22:49:17+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -1103,134 +1231,6 @@
    "data": "2026-12-02T17:23:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mãe do Bola de Ouro Samuel Lino relembra dificuldade em criar filhos sozinha e diz que troca de comando no Flamengo 'virou a chavinha' do craque; veja",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdVVpYWtQbXlCWE9WVUVKOU1FbHhhUGdqX2FmczJaZHFjSFRaVmZXX0F3NHJMVVhuNEEtOXE5bGhUMHdVdzcxZWF4UHE2SmFBWUEyOXJsaVRuR0JkVnc?oc=5",
-   "data": "2026-12-02T17:19:18+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Os motivos que fizeram Leonardo Jardim optar por saída do Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFU5T1NlaUZicHY1WUxISVVRWFFZRVJINTREOEpKcE9JaWptR3otV0RTTWkxWFBjM0N5bC1iU1NLNTNiWnB6cTBJZTBxZUlqTXNQMkxTVVVXMDF2WC1jTm1TUV8xQW41X1hIN2xodEVVRjdCQmhseFJnMkFmZi1mSGd4RTNHMkpldnpLUnhMOTl5Y1IwdWZtTjA1RWU4dU9QSHg3b3UtSzJ3TU5mRmc?oc=5",
-   "data": "2026-12-02T17:03:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Quartas de final da Copinha Feminina 2026: veja datas, horários e onde assistir",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/noticia/2026/12/02/quartas-de-final-da-copinha-feminina-2026-veja-datas-horarios-e-onde-assistir.ghtml",
-   "data": "2026-12-02T17:02:12+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Flamengo é campeão da Copinha Feminina de 2025 A Federação Paulista de Futebol (FPF) definiu nesta quarta-feira as datas e horários das quartas de final da Copinha Feminina 2026. A fase eliminatória terá jogo único até…"
-  },
-  {
-   "titulo": "JORGINHO PEGO NO ANTIDOPING E LEONARDO JARDIM NÃO FICA NO FLAMENGO | NEYMAR DESABAFA | LANCE! DIÁRIO",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYkxXUlI4dGh0MWkyUTZGSzQ5eTdlMGdkQmlBdXVsSjh3VkFfV0M3RWJVNEl0MHZ4bjEwTGVjczF6YjhkMzZnY1ppXy1jaWJfRmYtd3hGWW83eWhVeHRVUVQ2OXAyRlVoN09ra2tPQlJZR2UtQ0hXS2xEc0FJVG4tUFMzRlJsd1ZJUWlPb3VDd2cyZjBGUGRKYUdlOHJPOW53SmpOSndqMHpSLW9wM3BqaEIzQ0JubEVYNFFvVUhzNWQ3RWpFVUlORw?oc=5",
-   "data": "2026-12-02T15:37:37+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Textor diz que PSG, Palmeiras e Flamengo resistem a modelo de negócios multiclubes",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EZ1pPbDR0cHZVM1BVZmNNSkR3S3Byd0JNRjZHbHFaYl9EbzlhT3c4ZjZEVWt4WGhFQlRtWmdVejMybFoxcXZuR2g5ZV82NExubDByLXRMOE1RY2RJcWFCWS0tZFVSVVU?oc=5",
-   "data": "2026-12-02T15:25:04+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Sobrevivente do incêndio no Ninho, Dyogo Alves estreará em 2026 para ser campeão com Flamengo",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/02/sobrevivente-do-incendio-no-ninho-dyogo-alves-estreara-em-2026-para-ser-campeao-com-flamengo.ghtml",
-   "data": "2026-12-02T15:00:00+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Samuel Lino hoje é inegociável no Flamengo? Podcast ge Flamengo debate A partida entre Flamengo e Chapecoense é quase amistosa, mas tem atrações. A principal delas é a entrega da taça de campeão brasileiro pela CBF, cla…"
-  },
-  {
-   "titulo": "Jogador que se despede do Flamengo terá chance contra a Chapecoense",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWZ4a2VQQ1lKRTlJX3VPbEI1RG4wcGxGMkEwLWp5VEFnMGFITlZ2NHcxQUxUbHZaaUktYTc0MGkwNlZOaDlmQVBkNmo1UDRScXhtUTJpcmRQYzk3RWVJOGJDUWlRdEUtY2pjUFFQdDlWLXZLY1ZfMkhwRGV2c3dja01ieE1TUU9DenBBalZwTV9jdG40aE5EWGJ6cE5BWWdOYnluX0thNnV1UQ?oc=5",
-   "data": "2026-12-02T15:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro Cezar: Boto não é querido no CT, e trabalho dele no Flamengo é comum",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSDY1WTREb0pmdG5QOENpbWV5Z2Z5YjI3ZlJKMDBhQ0VFVDkyZXFYT0I1d3laUGtTTmEzb21sWDh3Y0NYQ2oxUlc0OGVHeGxWSldxY0xaeF9CNzJRbk5DVGRjR0ZhdkJYN1JjY3ZmbUV1V3N4alpvMXJmMlJsWnBlcENIaWY1dDViSlBSWVhvUmlFdEMwS1oyWVFTbUU3TjZEWlktdEg2Z2RKUUlFOU4wTFNaRXVEQW04OWtFcU5BVFFYel9KcGVnUXdhblhnSXVONlFQT3E3VFd5amVfWGFjNnh5ZEY?oc=5",
-   "data": "2026-12-02T14:35:56+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro Cezar: Flamengo deveria buscar técnico jovem e com conteúdo no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONTRCNUNOLUZzNFlnQVJPWVZET1N2ZVBjYTk5OUN6YkNiaVdpOFI0VVlEdDBxSE1HZEFIOGo4SGNaWHRvLWdhZ2lLV0dtbjI0cy1YZEx0azVtQlhaYzFEU3pHNzVJcUx3RklxdDk4UGp3aVBodFVZMjdCa2pZVThUVFAwLVVGall2MVRhMkpSM0kwOFB3ZktPellqMklYVlMwcUdGN3dHVmtMU09NcFlOZWxsY1FvMmJycXVHNzdjc283MzZwNW1weGUyQ01PN1NXa0Yw?oc=5",
-   "data": "2026-12-02T14:20:23+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro: Flamengo é campeão e a notícia é se o técnico fica; ofusca conquista",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWFCbkxKeFY1VVVJWWNkSmtsRU9CaTMyM0ZzaGY1aFJ6eGptNWZqazBfTUlVdHdwQ2twcVBJdlBtcy1nd2dHN21wRzFsYWhBY25VWFkxdzljVlZBaks1Tl9vQ1licnR2Z29GYmlUbGJ4bmxfbUdfM0ZScHZGUDJHQ09aemVQUkJSU214QkZUU1F2VmgyRFRBN0oxbVRPcGswRE83UGgyOVVoaXlpVW9zOUVSTmZ0Q3FDcmxyUWZocms2OFo4SDl2Wk5uUUNwd2NSRmdUNVJRclhqdGtV?oc=5",
-   "data": "2026-12-02T13:52:03+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo mira despedida com chave de ouro em noite de festa no Maracanã",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcG9hQU9CRjc1SktBNUlEOHdlRi1DN00xR0taN3lrV2t1U3RCQzdzeXpqeTlGYnVvb05wR0J5LXY0VDRYWWFEY0ZZN2Z2UDJGbHJaWUo3NGlfQmY5TGJwRU8tNEg5aUlFLWJvZlhSWlpUUWVnRGRpUy02T1lqMVpSdVRPVS1IVm01VGpFbzl5aXFUc3g2ZFQyNG5jVEQwYnNRUFlEUVExWndGMVFNZnRB?oc=5",
-   "data": "2026-12-02T13:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jogo do Flamengo hoje pelo Brasileirão: que horas começa e onde assistir",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONExldTkxSjNaZ3hPMnNMLVhPSEFaelo3R3VZRXVIYUozMFRaLVk1dVViU2hZRzR6QVFQYmtQWWZkaWhYeTdPNTVKUXpsVmp5eUNTZnZPckxjVXhkcHNuVHpmei1jVmlTRFF3MWRnRzhsWDJ6RTlhRWFQN3VaLVFHN1hpdDJNMUljOGYyM1VJQmp3RWNYb29VNEZFN1gyYnJZa1l0UmtZc0M0bkJFZjdoc0QzZEZRRjgxajZKbElFVGRDbDdqekYwU3N5OFNxZGg5?oc=5",
-   "data": "2026-12-02T12:00:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Pedro tem caminho livre para riscar Brasileirão de lista de artilharias que ainda lhe faltam no Flamengo",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/02/pedro-tem-caminho-livre-para-riscar-brasileirao-de-lista-de-artilharias-que-ainda-lhe-faltam-no-flamengo.ghtml",
-   "data": "2026-12-02T11:00:00+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "A última rodada do Campeonato Brasileiro vai definir a artilharia da competição. Pedro e Viveros estão empatados com 21 gols cada. O atacante do Flamengo, no entanto, tem o caminho livre para se isolar. Ele enfrenta a C…"
-  },
-  {
-   "titulo": "Flamengo x Chapecoense: veja a provável escalação do time",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYU5yRFhaVUN2OXhKWk5HWnZubU0yNFBKMWxmTTUxdVF6NVlNNi1PVHNVcXZTTDB6dHpwbFQtUnJVdTVZTU5IQUFWTGRRZld2MlUybThtY1J6a2NKazgxZnhyZldsUk1hejJfQUdNVWxTQzA5WDVKdngwbGxpVkYxSFluNjZYeC04dDJ6V1dnaWw4UTR1Q2NYdEVjZjJaQmYyMVdzRy1hang5WUxyeVZ5MmQybGQzM08ycll1bUtWTnllUQ?oc=5",
-   "data": "2026-12-02T11:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Imprensa internacional repercute caso de doping de Jorginho e destaca risco de suspensão",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/02/imprensa-internacional-repercute-caso-de-doping-de-jorginho-e-destaca-risco-de-suspensao.ghtml",
-   "data": "2026-12-02T10:43:22+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Jorginho será julgado por doping na Conmebol O caso de Jorginho ganhou repercussão na imprensa internacional. Veículos europeus destacaram nesta quarta-feira que o meio-campista do Flamengo foi flagrado em exame antidop…"
-  },
-  {
-   "titulo": "Último jogo de Jardim pelo Flamengo: o legado do treinador",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXdKMWxINVVzbzdIVWoyN1NkdFJUZEF0SlRnVXF6SUwwbjE5RG96TkZuakNuMVFEVzdyX2FVT0hReUZCMTMxVGY3UDZzUGlFUGZxbS03cHNGbUdoRjEybnBsSU04SlhPYl9DOTdYaVlNallweHB1NTh2aE92MlJfdVp3SHp4ekNhWlFxR3pQN0Fxb3FrSlpYa0Q3SzhCMXQwamtwZnd4TjZjbGVFRUlkdkUyQmFJR3hEVndFWjdB?oc=5",
-   "data": "2026-12-02T09:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
    "resumo": ""
   }
  ]
