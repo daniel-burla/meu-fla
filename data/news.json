@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T00:52:37.520158+00:00",
+ "atualizadoEm": "2026-12-17T07:06:52.245355+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 42
+   "itens": 43
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,56 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 39
+   "itens": 51
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 70
+   "itens": 71
   }
  ],
  "itens": [
+  {
+   "titulo": "Flamengo vai contratar substituto de Jorginho? Entenda cenário e veja as opções no elenco",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/flamengo-vai-contratar-substituto-de-jorginho-entenda-cenario-e-veja-as-opcoes-no-elenco.ghtml",
+   "data": "2026-12-17T04:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Eric Faria opina sobre o caso de doping do Jorginho Com a confirmação da punição de Jorginho, o Flamengo terá que incluir no planejamento da próxima temporada a ausência do jogador nos primeiros quatro meses de 2027. O…"
+  },
+  {
+   "titulo": "Libertadores 2027: veja classificados, potes do sorteio e datas da competição",
+   "link": "https://ge.globo.com/ba/futebol/libertadores/noticia/2026/12/16/libertadores-2027-veja-classificados-potes-do-sorteio-e-datas-da-competicao.ghtml",
+   "data": "2026-12-17T02:44:59+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Leila Pereira celebra título da Libertadores e fala do momento financeiro dos clubes Com o título do Santa Fe (COL) no Torneio Finalización nesta quarta-feira, a Libertadores conheceu os 28 clubes classificados para a f…"
+  },
+  {
+   "titulo": "Suspenso por doping, Jorginho pode desfalcar Flamengo em até 25 jogos; veja",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1N3aTZUemJ0UGtKaGNvRW5kS0dvOW8zTzVKRnVWbW5oQWFaT2FxYm1XYUczYzE0VWlZWGtwWUIzRmQ4QXZpYWUtVXdhUmxFczhnUXJVVnZISllrczJxZlVxUG9UaWk5VGE0QXlwZGdWdE5nanJubW55RERlSjBLTllyTU9TV1BOak1RYXFvWHJONDc3Q3RBX25FZVB1Mi1EU3dSMkgzNU96Qk1EbnFxMmVwcmRCY2dJLVVUTk00dXRzS2xCOWtlLUN4dG1FQzdDc19iWGFfbTF3eE1PX2c?oc=5",
+   "data": "2026-12-17T02:39:01+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão em caso de doping",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa290OVhoeXdvN3owdWpaLVRSZ1hTblFvbDBfcUx2Wm9jejNPcmYyblpKM0ZsN2lJb0VlTVdlZGNkalBxQnZkcUE4YlIzM1NDcVlJd0ZIWTV3c3VQb1AzeGZIV0MxdVNiWUhUMUhSTXo5eEM0OG9majFxa2hmQno4NDUyVkpNN3FnazUxY2hibDZvZ01jVGZXaUlaZXhWald3dlNFcUFuT3pXbXl6RV9mYlBfdzBuQllhWFB3TjFCYWNsSGhpMlo5XzhQeklvczBDaGNWb3VmZGE?oc=5",
+   "data": "2026-12-17T02:21:42+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Ex-Flamengo, Luxemburgo detona Bap: “Acha que sabe tudo e que os outros não sabem de nada”",
+   "link": "https://colunadofla.com/2026/12/ex-flamengo-luxemburgo-detona-bap-acha-que-sabe-tudo-e-que-os-outros-nao-sabem-de-nada/",
+   "data": "2026-12-17T01:30:08+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Vanderlei Luxemburgo fez duras críticas a Luiz Eduardo Baptista, o Bap As atitudes recentes de Luiz Eduardo Baptista, o Bap, incomodaram o ex-técnico Vanderlei Luxemburgo. Durante participação no programa ‘Galvão e Amig…"
+  },
   {
    "titulo": "Ex-Flamengo, Hugo Moura se emociona após jogo contra Cristiano Ronaldo: “Sonho realizado”",
    "link": "https://colunadofla.com/2026/12/ex-flamengo-hugo-moura-se-emociona-apos-jogo-contra-cristiano-ronaldo-sonho-realizado/",
@@ -66,6 +106,14 @@
    "resumo": "Eric Faria opina sobre o caso de doping do Jorginho A suspensão de Jorginho aplicada pela Conmebol nesta quarta-feira, após testar positivo no exame antidoping por uso de diurético, vai tirar o volante titular do Flamen…"
   },
   {
+   "titulo": "Jorginho é suspenso por 4 meses em caso de doping e desfalca Flamengo no início de 2027",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ29jekVMZUo4WVNzNHFIc2FOcUh5UzVfUlhNS2dRYWd3M3U1LXRDbVhKTm85N0pVREpkd1p1eHpxTmxxQkNqc0lLVUVydDdSNTNtbW9kc1lpU1Rlc0xfcC1XVGFrUWhBYmViblI4YjBkMVVkT3BYN2pqT1BYM1ZwUmZCTjI4YkFWczZzenJLd25pQk5HQTBwS0JCaTgxV2lndDZaQVYzdUs3V0Q3N2lQdi1LeFQ5T1lablBCcndIc28yM2hwZ2stWTdBeTZCQQ?oc=5",
+   "data": "2026-12-16T23:01:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
    "titulo": "Fora de jogos e afastado do Ninho do Urubu: veja o que acontece com Jorginho após punição por doping na Conmebol",
    "link": "https://colunadofla.com/2026/12/fora-de-jogos-e-afastado-do-ninho-do-urubu-veja-o-que-acontece-com-jorginho-apos-punicao-por-doping-na-conmebol/",
    "data": "2026-12-16T22:50:38+00:00",
@@ -74,9 +122,17 @@
    "resumo": "Jorginho recebeu ‘gancho’ de 4 meses após testar positivo em exame antidoping O fim de ano não está terminando da forma esperada por Jorginho. Isso porque, nesta quarta-feira (16), a Comissão Disciplinar da Conmebol ata…"
   },
   {
-   "titulo": "Jorginho é suspenso por 4 meses em caso de doping e desfalca Flamengo no início de 2027",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ29jekVMZUo4WVNzNHFIc2FOcUh5UzVfUlhNS2dRYWd3M3U1LXRDbVhKTm85N0pVREpkd1p1eHpxTmxxQkNqc0lLVUVydDdSNTNtbW9kc1lpU1Rlc0xfcC1XVGFrUWhBYmViblI4YjBkMVVkT3BYN2pqT1BYM1ZwUmZCTjI4YkFWczZzenJLd25pQk5HQTBwS0JCaTgxV2lndDZaQVYzdUs3V0Q3N2lQdi1LeFQ5T1lablBCcndIc28yM2hwZ2stWTdBeTZCQQ?oc=5",
-   "data": "2026-12-16T22:35:27+00:00",
+   "titulo": "Arrascaeta conta detalhes de reunião com Jardim que ‘garantiu o título do Brasileirão’ para o Flamengo",
+   "link": "https://colunadofla.com/2026/12/arrascaeta-conta-detalhes-de-reuniao-com-jardim-que-garantiu-o-titulo-do-brasileirao-para-o-flamengo/",
+   "data": "2026-12-16T22:30:28+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Meia uruguaio apontou conversa no Ninho do Urubu como momento marcante da temporada Arrascaeta definiu 2026 como um ano de superação para o próprio craque e para o Flamengo. Em entrevista à FlamengoTV, o camisa 10 revel…"
+  },
+  {
+   "titulo": "Jorginho suspenso: Léo Bertozzi diz que 'quatro meses ficou bem razoável' e que momento é bom para o Flamengo; entenda",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MN0pRMmZITURqdkwxYjhnenU1SThLazRhWllrWVRVdHplb2I3U1VsOHBKSEVRYW9mMEJvalJBbURXU3F4YUl2el94V2VvYTR2MWdybGJpZms2c3ZG?oc=5",
+   "data": "2026-12-16T22:28:30+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
@@ -120,14 +176,6 @@
    "fonte": "colunadofla",
    "fonteNome": "Coluna do Fla",
    "resumo": "Volante do Flamengo caiu no doping na semifinal da Libertadores O Flamengo não terá Jorginho nos quatro próximos meses. Isso porque, o volante rubro-negro foi suspenso por quatro meses após testar positivo em exame anti…"
-  },
-  {
-   "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão em caso de doping",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa290OVhoeXdvN3owdWpaLVRSZ1hTblFvbDBfcUx2Wm9jejNPcmYyblpKM0ZsN2lJb0VlTVdlZGNkalBxQnZkcUE4YlIzM1NDcVlJd0ZIWTV3c3VQb1AzeGZIV0MxdVNiWUhUMUhSTXo5eEM0OG9majFxa2hmQno4NDUyVkpNN3FnazUxY2hibDZvZ01jVGZXaUlaZXhWald3dlNFcUFuT3pXbXl6RV9mYlBfdzBuQllhWFB3TjFCYWNsSGhpMlo5XzhQeklvczBDaGNWb3VmZGE?oc=5",
-   "data": "2026-12-16T21:21:42+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
   },
   {
    "titulo": "Flamengo terá retorno de jogador emprestado ao Corinthians para 2027; veja situação",
@@ -194,6 +242,14 @@
    "resumo": "Zagueiro busca chegar a um denominador comum para estender vínculo com o Flamengo, que se encerra em dezembro de 2027 A renovação de contrato com o zagueiro Léo Pereira é uma das prioridades do Flamengo. De momento, as…"
   },
   {
+   "titulo": "Bap faz avaliação sobre Abel Ferreira no Flamengo e defende escolha por Papa",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWxBakFOVWJqTWZEcTY4cjBvZ19NQjRobV9uSFVhR3hZUnlwV184bmRDNnMydzl4TUpSN0FlTlY0ZmxseVdfeFBkQkhmc2ZhUG9WWVkyUElwQzhWME9pbnFUMDBKQlNHMzRId01QZXdmcVF0bHZCWTBjd1JfeUJLUU8zNTZkNzZXbHpTQmlmc0xIZHZzNklyVjh2WEh4TUJBTi14bncxUkI1SnZTNWpGTHJQdlJkUQ?oc=5",
+   "data": "2026-12-16T18:14:02+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Campeonato Carioca obriga clubes a utilizar time principal a partir da terceira rodada",
    "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/16/campeonato-carioca-obriga-clubes-a-utilizar-time-principal-a-partir-da-terceira-rodada.ghtml",
    "data": "2026-12-16T17:40:42+00:00",
@@ -224,14 +280,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Quem é Joaquín Papa, novo técnico do Flamengo? Depois de deixar o Flamengo, Leonardo Jardim fez uma avaliação sobre o trabalho no clube. Em entrevista ao Record, de Portugal, o treinador afirmou que a passagem vitoriosa…"
-  },
-  {
-   "titulo": "Flamengo terá 10 dias de pré-temporada com Joaquín Papa antes de estrear com titulares no Carioca 2027",
-   "link": "https://colunadofla.com/2026/12/flamengo-tera-10-dias-de-pre-temporada-com-joaquin-papa-antes-de-estrear-com-titulares-no-carioca-2027/",
-   "data": "2026-12-16T16:12:25+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Clube abandona a base na estreia, terá 10 dias de treino e mantém Brasileirão e Libertadores como prioridade O Flamengo abandonou a estratégia de começar o Campeonato Carioca com a base e vai usar o elenco principal des…"
   },
   {
    "titulo": "Torcida do Flamengo reage a possível saída de titular: 'Tem que ficar'",
@@ -282,22 +330,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo mira na base e em elenco após investimento recorde em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZEJuY1dzMVNDNHhtUkM1WkNPTkxDdEZjODBtS0hQX3YydEVTa1N0VU5OQzZ3ZG4xNlJnZ2NIM1ZyaVItRHVrdWpsQUdCTDRQc0FTMEd3LXBqSzE5TzJobzFDS19pYmZETnlULTRmMjEzMm9NSmFqNExycWNjOFlLQ01YdFNQYjltSlhRbWtNa002RXpJVThWMTJ1cExyQldBc2tPWmN3bkdUSUZnY2U0VUNRNnFhS01udm9RMndVYlItRzAzRVAtQjdiV1RJcndjMGw5d2xPSlBlZmdn?oc=5",
-   "data": "2026-12-16T13:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo negocia contratação de Rodrigo Caio para comissão técnica",
-   "link": "https://colunadofla.com/2026/12/rodrigo-caio-volta-flamengo-comissao-permanente/",
-   "data": "2026-12-16T13:22:18+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Bap conduz as conversas com o ex-zagueiro, que pode voltar ao clube para ajudar na adaptação de Joaquín Papa O Rubro-Negro pode ter um velho conhecido da torcida na nova estrutura do futebol para 2027. Afinal, o preside…"
-  },
-  {
    "titulo": "Com renovação com Flamengo distante, Léo Pereira volta a despertar interesse do Besiktas",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNWlzUVdpQm5sTHJqbGhmdC1NS1RnblRudko5Z1JuRF9ndW1POUw5cGhkMnNVb0lzUS1vaVo1eVoyb2dpcGViSDVHWGtOeU8yY21Ldl80ckQtSjVPTXhjTFlzdWEwR1hPcDVQUEFlY0dEdE5aUWROakhGalN4WElod3UwZGJjNDlHeGhfX09kMVR3VGhVcG9INDVBcjlQcDJPV2RjYjhYQk9FLTUyVkFxTmpqSU5zQUpjcmxxdHAydnA4aXZhNUIyUUkzeFEyVlNiUDRIOG9ueXRFWGtyVk9fUURvT183X04ySUVHc1pkc1B0UmZ2OTR3ZUlvcFN4eHZjWkRFQjFKUDA?oc=5",
    "data": "2026-12-16T13:19:00+00:00",
@@ -335,6 +367,14 @@
    "data": "2026-12-16T12:54:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo mira na base e em elenco após investimento recorde em 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZEJuY1dzMVNDNHhtUkM1WkNPTkxDdEZjODBtS0hQX3YydEVTa1N0VU5OQzZ3ZG4xNlJnZ2NIM1ZyaVItRHVrdWpsQUdCTDRQc0FTMEd3LXBqSzE5TzJobzFDS19pYmZETnlULTRmMjEzMm9NSmFqNExycWNjOFlLQ01YdFNQYjltSlhRbWtNa002RXpJVThWMTJ1cExyQldBc2tPWmN3bkdUSUZnY2U0VUNRNnFhS01udm9RMndVYlItRzAzRVAtQjdiV1RJcndjMGw5d2xPSlBlZmdn?oc=5",
+   "data": "2026-12-16T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -554,14 +594,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Papa tem reuniões diárias com Flamengo e é esperado no RJ nos próximos dias",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTXpfeUI1eS1jTnprbUtaaWRtajRPaDZsSXY5SE1ER1ZmVGYxTzM5c3BJQlNDZVRLTWtfMEZSZ2NJbWFvczVyV3pTNnVSOENteVQtZEQxZFFaQXVFVjc5dEJoaDllSmNGZGtKUWRvX2JKT18zNEFraC1yeFNuMURmUEFOMWJiUWhoUVlXeC1GLVVHQ3FlYXZhcGZxcUZsLUMzVXk3V3MtalpMdmh0eHRaTm5ZNUlob0hYWC1Dd0FkOWxzVjNGa3NsN3RGLURQOHBjeUh3a3ZQcXJMWWJGREQzOQ?oc=5",
-   "data": "2026-12-15T13:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Rodrigo Mattos: Janela do Flamengo será enxuta, e foco é manter o elenco",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQW84bjBzdGN5Z0E5VE4zbnRWei10TGJPNVFZb2tKbkNzNllOS3h2OWdzUER3aUVvV240YlR6OWFtbGF1TjdJSE13aktoUy11YkxKNmF5cmtKWFhDbWpwX0N5WGdEUnV3VGlVU0VWQXhDb05WcEliNGtoQS0ySTktY0hvQTlDZU9CV0N2X1J1WW94UnJTNllKM0xFMFZqMzRJVnBNNGhad0NfcnJkUkJqMHlfUUk5cHc5WkE4QkVpUDZqeTBFRXNIU3NKcFBlSWYxd2c?oc=5",
    "data": "2026-12-15T13:19:10+00:00",
@@ -599,6 +631,14 @@
    "data": "2026-12-15T10:10:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Papa tem reuniões diárias com Flamengo e é esperado no RJ nos próximos dias",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTXpfeUI1eS1jTnprbUtaaWRtajRPaDZsSXY5SE1ER1ZmVGYxTzM5c3BJQlNDZVRLTWtfMEZSZ2NJbWFvczVyV3pTNnVSOENteVQtZEQxZFFaQXVFVjc5dEJoaDllSmNGZGtKUWRvX2JKT18zNEFraC1yeFNuMURmUEFOMWJiUWhoUVlXeC1GLVVHQ3FlYXZhcGZxcUZsLUMzVXk3V3MtalpMdmh0eHRaTm5ZNUlob0hYWC1Dd0FkOWxzVjNGa3NsN3RGLURQOHBjeUh3a3ZQcXJMWWJGREQzOQ?oc=5",
+   "data": "2026-12-15T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -778,6 +818,14 @@
    "resumo": ""
   },
   {
+   "titulo": "A caminho do Flamengo, Joaquín Papa se despede do Independiente del Valle",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYi1fWjZoX3MyaFhZOFp4cUNSWEd5TG5KYTlWWTctWW1QRGVKTkI1a0R3MDdQSVF4a1FMckdTLU1DamI2LXVSVFBsVHpzYl9md2lUYUt0QkpLS1c3ZWxaYUVYaHp1RHRaWWRmYWd5aEJZZzB1X2VoRkg3TzV5clNYQXJleFRGZ2FDMml3UFZUVmNLWUhFcGRoYlJRcU9PSmt4S0pyNDRycktjeThaY0RWVw?oc=5",
+   "data": "2026-12-14T17:03:56+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Flamengo negocia joia da Seleção e terá maior venda do futebol feminino do clube",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-negocia-joia-da-selecao-com-os-eua-e-tem-maior-venda-de-seu-futebol-feminino.ghtml",
    "data": "2026-12-14T16:57:38+00:00",
@@ -890,12 +938,28 @@
    "resumo": ""
   },
   {
+   "titulo": "Técnico do Flamengo, Joaquín Papa fala após despedida do Del Valle: 'Novos desafios'",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0xGbzRsaVlyUl9iV0RyMkhib0ZKTmMxUkFqNVVtNk5ERHVSdEl6TEZoY28zemQ4SDZDdzZJUnloa0VXTnlOcnpKZk04NU1haGEydWVXV1dDcUxRMUJ4eHBJY0NxbFJ5cDFaRnNSTEZHSE1NbUZIS1ZUaFFKNEdiMG5ma2pYME9ENU8zbU1MT3ZkMDhpZkhST1JGVms2NS1CbUhNVjBDMnl4RGJIdXc1blpEU21QMUt1Q1RV?oc=5",
+   "data": "2026-12-14T00:16:24+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Joaquín Papa anuncia quatro auxiliares que vão formar sua comissão técnica no Flamengo",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/joaquin-papa-anuncia-quatro-auxiliares-que-vao-formar-sua-comissao-tecnica-no-flamengo.ghtml",
    "data": "2026-12-13T23:13:10+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Flamengo anuncia contratação do técnico Joaquín Papa Depois das homenagens e do empate em 1 a 1 com o Barcelona de Guayaquil na tarde deste domingo, Joaquín Papa se despediu do Independiente del Valle na entrevista cole…"
+  },
+  {
+   "titulo": "Zico aprova contratação de Joaquín Papa pelo Flamengo: 'Tá chegando por méritos'",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHQ4QVZ4Yy1nZXdNeWNobWdQSGFnV3pJUGE1Rmk5T3lBNTFpQjdZWFRSRHJxTHhnekQ1aDdBaC1KUVAxOHdKS2dGQXZ0WVdJOWU2M1VJaTc4Z2ZNZWZHNEFHemNkMTJuYTVYcEstSFJ1WDYtQmpXZEJLWURlX0xwUFZwbGstU25JUllfSEpkZUpIUXdYQzB3VzFKR1g5aXdyWFNyamkwb1Z6VTFvMHhlaWJMR1E4VXM?oc=5",
+   "data": "2026-12-13T22:15:13+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Novo técnico do Flamengo, Joaquín Papa se despede do Del Valle em empate com o Barcelona-EQU",
@@ -914,12 +978,44 @@
    "resumo": ""
   },
   {
+   "titulo": "Independiente del Valle anuncia saída de Joaquín Papa, novo técnico do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTlZNzQ4NDJuQ1UwUGUzeGxzUGt2YnluTU5VOVRSbzFNVEF6enpYRm9iV0xKUVdxMjhQeWRqXy1HMGQzNlF5MGd3U0FBVXBpcDMzR0ZWakRtUVU2enMwWmhjcEFkZjd3Q0N6RHYzOEZDelAtcmRLeUxJa3pIOWFJWGsxSUluSHFRcnNnSnV6MGZVNUtEVkhFNGZ4QVo4Sm43U0RpNkVTclFmdDZTZndMMmxYNDhwMmo2?oc=5",
+   "data": "2026-12-13T19:41:31+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Joaquín Papa é homenageado em seu último jogo no Del Valle antes de se apresentar ao Flamengo",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/13/joaquin-papa-e-homenageado-em-seu-ultimo-jogo-no-del-valle-antes-de-se-apresentar-ao-flamengo.ghtml",
    "data": "2026-12-13T19:29:17+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Acertado com o Flamengo desde sexta-feira, Joaquín Papa se despediu neste domingo do Independiente del Valle. Antes de seu último jogo comandando a equipe, e que terminou empatado em 1 a 1 com o Barcelona de Guayaquil,…"
+  },
+  {
+   "titulo": "José Boto explica modelo de gestão adotado no Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGktZGdSbVVIN3lVY1cydFVfekhmVkhsYVIwTURreklRZWxFWUdUbWRVUlNOeF9kNEJJWEk3SW5BVlFRRlhGMUZYVjlLV3c1VU9aQUU2YmlPSGtDZGxrR3RzTlp3ZUVUMmhPOGxmb0laa2paS25pV2dLdTdsUWhzWFVnZmlUSjhCNFlYSmc1LU5sYWRjTHU3TDZ1NzJFSll5bjVXVDc1V1VUNnF4d2syckdaN0JMVjNoYzFkdzF1TlJUNjg?oc=5",
+   "data": "2026-12-13T18:14:25+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Empresários abrem o jogo sobre Yuri Alberto no Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXBoNExmSlctLUxRbFJUdnZfV05XV3FRb0duUGtZbFZjNldTX3ZhRE04a283cXVCUnhoS0RMSWk1TE1ZTlkwRGg0aHFUSUFEd3UwN3Y1a3VTZHBVM2xNODd5TW5aNmp0UzYxNl9IOFdwbFpmaEMwblZwaElpVGZQRDdsRFVEb29hLUdfaU9YZ0tTVTY2c19rREZnbkpNQ3I2QmJOc2hlMzJ2MWNIeklhWmZMbw?oc=5",
+   "data": "2026-12-13T17:52:23+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Emerson Royal avalia a contratação do novo técnico do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHBqSGNIUGpvNVRTS1RrXzhxUVAyUm9DVzVZUE1Nemp2S2V4cTBLakZlRF9UOURMTVFuVm11MXFhM0ZISGkwZXh1VTFrVHAzYmFZUDRCOXRkWjNhdFB6Y0VZck5fa0VMaF9OSEVQQWhaSXN1NGFVc3BadlFESGJ5Ykc1UkcxNk45V1hnMUQxcFQ1N2NiWDM4VEo0UktNQ2xhOG9aN0JvUVdZM01pX3RKSg?oc=5",
+   "data": "2026-12-13T17:34:35+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Almada comemora 1º título com River após ter recusado Flamengo: 'Ouvi que tinha vindo por dinheiro'",
@@ -959,6 +1055,14 @@
    "data": "2026-12-13T13:00:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Flamengo completa 45 anos do título mundial sobre o Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR085OUNXczFKLUdBU3RRZ2lORjlCWHZPZVU1WEpNQlVFdFRReFNzVGZMOHN2cXJrNXBVTXROb21FS0xwaE5tZy13SE9iRGs1WldQLVY3YkJqZzA4TkhhYVB2T1JXN0JKNUxRMk5jRVp5S1FSeUN0MUpYS1I5QjZRRVEzTmJsUXJwOUJ1YkU5cGhUVTBHLUZReGk1SWJSOUFUd29FbEIzbmoxQVVWZENBNEZ1aWJ2d1E?oc=5",
+   "data": "2026-12-13T10:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -1042,6 +1146,14 @@
    "resumo": "Torcida do Flamengo acompanha final em Manaus O Flamengo voltará a jogar na Arena da Amazônia, em Manaus, com o elenco profissional no início do Campeonato Carioca de 2027. O Rubro-Negro enfrentará a Portuguesa-RJ pela…"
   },
   {
+   "titulo": "Torcida do Flamengo reage à eliminação do Palmeiras: 'Não tem'",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnpxVUdvdWx0RTNxVHRZRGhCQV9Fa0RDLWtNMXVJZFR2SFV1dUdYQklNeEl1MDFKMXZXbzRUOTE1eDcwckxpOTNhQ1ppS0g3djc0eXhnVUpMcTl3emZfMUFVbW03NUYwa3BTeWxVNzRCdUVBU002V1VlVWdwNnl5NjBGQjZjN3duV3NYR0o5TkZSN0FtcUpzcHA2M3RfSU50bmc0eEdn?oc=5",
+   "data": "2026-12-12T20:18:02+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Flamengo provoca Palmeiras após eliminação na Copa Intercontinental",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/flamengo-provoca-palmeiras-apos-eliminacao-na-copa-intercontinental.ghtml",
    "data": "2026-12-12T19:57:21+00:00",
@@ -1053,6 +1165,14 @@
    "titulo": "Leonardo Jardim faz publicação enigmática após deixar o Flamengo",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEhvODNjRDRTb2xaUS1CUlZMS3N2Um5iano0blNaQ3ZmQzdsS0R6MGZSMTlmZ1VaTkktRGVoLUNLRjViOWxQbnVHRHpFaUpXZFdaazAtYTcwNUtrUldidGZFVVI3Tk55ZU9uSFJYdVI1NkN2QnVXa1BVaXloQlJCQkNoTkFxX0FnSkM4ZGN5SWQzYkR5U0xoSG1zRnE0aXVGUWcxenZnY0ZxclhV?oc=5",
    "data": "2026-12-12T18:55:54+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "O impacto milionário do Flamengo no mercado brasileiro de transferências desde 2019",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVgxdEg5NGZKaXRNb0FUT0VXNmRCdEZ0NEUyOTZVdlNqNWdHekpIM0ZNdGpiUWlfOGt1dnlZeE9OTGVBMlVlM2NzcDJQSk1iUXp3eFJGR1hRYktMWVpNYmdoUThJMWMzNUhjQ0lrU2NkV2p6dFI5NWFDRkRrUFNTVWxmTVZjWGlOSkh1ZXNEYkYzRmxpZFY0OXNwVDctXzNleWx3amVsdjJqX1JjcFhhLXEyOVJUUTZrUlo5WHNtSQ?oc=5",
+   "data": "2026-12-12T17:00:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -1109,126 +1229,6 @@
    "titulo": "Rodrigo Mattos: Por que Flamengo vê em novo técnico Papa um 'leão com fome'",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYllxc0VBNzV4a0tkb1JDRDY1Y3FFMl8yVXNiNzc2OTZPRnZ1Z1dfNG9XUlg4d2xpSTRaMVdabUVFNS1Ka2lkeS1pUmF6ZGhWWWZncGRxaFNsT2dfeG11UDhXMjVxSmZXb0xqbkdzSVBnbzUyd1BTanEtM29kY0JMdHhidTRfZzVpYlRQckQxSlpsZE04S3dRVXpacXBZVThhVXd6VlBicEsxRkNWQW1zZ0tHaXVTcFpWdVg2ZXFKeFlBSHQxNHdfcEFTN3lmRW8?oc=5",
    "data": "2026-12-12T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "No Flamengo, Joaquín Papa terá missão de ser primeiro técnico da \"safra Del Valle\" a vingar no Brasil",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/no-flamengo-joaquin-papa-tera-missao-de-ser-primeiro-tecnico-da-safra-del-valle-a-vingar-no-brasil.ghtml",
-   "data": "2026-12-12T04:00:01+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Flamengo anuncia contratação do técnico Joaquín Papa O Flamengo buscou o seu novo técnico para 2027 no Independiente del Valle, clube emergente que subiu neste século para a primeira divisão do Equador, vem conquistando…"
-  },
-  {
-   "titulo": "Joaquín Papa não tem currículo para treinar o Flamengo – e tudo bem",
-   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/11/joaquin-papa-nao-tem-curriculo-para-treinar-o-flamengo-e-tudo-bem.ghtml",
-   "data": "2026-12-12T01:06:34+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Flamengo anuncia contratação do técnico Joaquín Papa Se reclamamos da pobreza de ideias dos dirigentes brasileiros, se criticamos a falta de convicção que eles injetam na administração de seus clubes, se lamentamos quan…"
-  },
-  {
-   "titulo": "Na Justiça, Corinthians acusa Yuri de 'oportunismo de R$ 500 milhões' e cita possível ida ao Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmJjZWhfZDQ1cFI2aklONHBwYm4tNktRdl9Qb3FpOFNlRkdKOUtfdmwyMUlwVHgtMldjNEdWeVV6Y0hwYlJoam1UTmFIZUFOOTBnZDJDT1ZPWUo1UC1lV1lkRmxlZUJwLUxWSkc0eWcyV09YT2xHZ0R5RGFxMzVwdS01dlYzSXg0UElYQ0tCQmZjRXFxYjB4Z1dhOTItZUE3LTEzS3ZXS25RbnVmYmQtQzZzbzJWMVJzeVdVX2o1T2NDckxrY21iU1lrMDhzTURtbGlIYnFkbWFIZGduNWVGdU1sMzg1Z203NlNXaQ?oc=5",
-   "data": "2026-12-12T00:56:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo encaminha venda de Kaylane, joia da seleção, para time dos EUA",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSGxVclZzS1dfVENOdThJc0F5R25sb21WbUdIR3p6VnlNcmF6R0ZPQkdYVlZvWEx2d3NqelcycVBoWDNHaXNVLVk1OUVyMV9MYkdIRnNNQzJEX3RrRElOX21RLTBDajBZM1JhVi05cktCUGtTSU5sX1FRTHN4OFBqWmdJM2RxVWJHQkVmVjIydV92QWZmdTZvaFEwQ2pzbFdYWjRTcF9tUUZhNmxUQ2dFWFJ6bGFwbEx6MUdUVzZZMUZueHFWUjZkN2VRcWg3QQ?oc=5",
-   "data": "2026-12-12T00:09:02+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "HABEMUS! CONHEÇA JOAQUÍN PAPA, NOVO TÉCNICO DO FLAMENGO",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmdvM0VqclF2eGxxWUdwRjN6NEpkTVRkMFpzZzhIcUlGWnYtR3llMElIdVRfZElycGhja09GTkk4cjg0dXVPNTYzRVFWRkxqLXQ0UzBlZHZiTkw1aTRScFdXVmhlc1YxOWVFRGxFbENGWjNCNExJQVVRSnBGLUJ5ZDBkcWJMX3NremRPV1p3?oc=5",
-   "data": "2026-12-12T00:02:18+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mercado: Yuri livre, uruguaio no Flamengo, retorno no Palmeiras e mais",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkhERU5lZ3VrVWVXbF8tamNMOGZ0TVhsemdfTUNvMHlPZEFHSWxhNGJXQmRzUm1yaXV3ZWJxcDNvalVDaUxHdERzYXVBYVpFNl9lZHZpNmk1YU9RQ1VtU1JteC1vNE9IdEg1ZVJDaFNCLVlTZWZfQ1NCMWF6Q1VpdnQ2WjRVN19NRXpkNmhnZlpFMDdkRk1TVVhrQ2ZaU2FXQVk4NUpMdE1mMnp1d1AxbQ?oc=5",
-   "data": "2026-12-11T23:20:11+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Técnico do Flamengo, Joaquín Papa tratou Libertadores como 'obsessão'",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeVVJWm92cjdfTnk5bl9ybHNpaTh0T1dDMExhZFhiOHFEMUlXcTZMTUt1Um5Xb1pmOHhoTUVnR19VSnM3dUNpWDN6b3N3REFtVEdaSXROWlAyU0huamdMWThLdzJyQ0ZueHlxZkVXakVHVWFSNDF0dkhUa05MQ1pXVVNMeTh2SVFLUXpTVWhTa1VyVGV5OWhBMEFhNDdjTnNROVJ0cE0xbkhVaUJPY1U0RHNPTXkzZnRFblVtY0FxSVRrMkEzTWVEczZPVGk2ZkMzY1NRU1d2Tjk0VFRTR3VmNmtfSlJaNDJZZzhURFM4WFE4U2wzcjdzaEFHSGFGeDRJeENhSk45cU1DcEJpOUNhTA?oc=5",
-   "data": "2026-12-11T23:16:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo costurou acordo rápido com Joaquín Papa, trará auxiliares e espera técnico no Rio para assinar",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml",
-   "data": "2026-12-11T23:01:06+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Voz do Setorista: veja detalhes e bastidores de Papa e Barroca no Flamengo O Flamengo anunciou o uruguaio Joaquín Papa como seu novo técnico na tarde desta sexta-feira, mas continua trabalhando nos bastidores para amarr…"
-  },
-  {
-   "titulo": "Rodrigo Mattos: Flamengo avança e está próximo de fechar com Papa para técnico",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc1hIbThBOGFmM0UxazNsNVZiNjFBSllFTk83ZGhaMkFoNGxna3VWdFowRG40WWNlWE1vNTU4dG5EOUgyTjlsYkJXdXJfREh2SXZvZ1hxMldBR3hCVHE5MHBzQmwzWkNyUVZ0REN5eldKMFBkTy1GQ3pqcHNkRU9KWXd3bjFCamk2SUJIQlUybk5QOFpSY0N1ODlkNV9pSnc0TXdlRmFpQWxEN0VzaG5BdGFOd252eGJ2aWFCbEl3VFYzZGxmU3dJZWhZQm9sZDVyWnNlOU1n?oc=5",
-   "data": "2026-12-11T22:14:32+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "'Substituto surpreendente' e 'comparado a Bielsa': imprensa internacional reage a Flamengo de técnico novo",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmVFUTBKRG9rRDFtVEVKbmo5ZVZRWTJkbkNBMHl1ck5FMmRGYmZvT1RDNzBkek5RRUtTbzgydnp4UXNQaXczMVFCZVV2VzZEd2RIM3d2WlhZclAtMEF3ZWRoR1lNNjZUeTZ0Mm9rbkdVcG9zV0dnX1drWWFwRzZXRTFTVEtqZm1wcFhHTV9hVzJPMW15Uk85UnRxVkxjeXRxbUNrNGdNSFE4RzktNnFuMnV4eDRKZ3hOSm4xVjZPZjBhV3J5Y3FIam5qdw?oc=5",
-   "data": "2026-12-11T22:14:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Boletim UOL em 8: Copa feminina, técnico do Flamengo e morte em Interlagos",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSV9fYkd6bm5CZUVIdE1Lb214bktHMGljYlJzVFFnaGR2eU14NGRFcUxZQnhrOHhqRHdtNU53TDBxXzRXNVhoTVdfSXV1NV9EQnNUQ1E2aHJkRF96MEpadm8tWmFRbWhyR3A3U1owMG8wdjkzNjVfX21hcXN2UWZUMi1SQ0gwZVNuOXlFbzdFWGo0YkhwU1VBMlVBcW5nNGVtZlJuN2VNVEtoMlFxaGlsZS1Sakw4YkVWd2lSXzhzU1BLSnF5Vmk1WHcxVWtueFFYNnZ3c2pncHk?oc=5",
-   "data": "2026-12-11T21:00:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo anuncia a contratação do técnico uruguaio Joaquín Papa",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzBHZGl3ZlZKWVFoU2ZZZm9JczhrbTVvNlpKbVI2RXFWWmh3RGFVMmVUaVE2N1ZGcXh0Tk1ieFVQQU5lVnBLXzZLdzQybThKZUhLazVkVjZER0k4U3NZSVNiVmRNNk8zdWpqQV83SzNFOGtneERhZGY1cS14OUZDeFBmNTF5MFBtNTR3a25LU2dQRzQwaXBXYUZ2dGhUQnEwbmo0OGpueDVhRk9YY2F4aEVfcmkzQQ?oc=5",
-   "data": "2026-12-11T20:46:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Quem é o técnico Joaquín Papa e como o Flamengo dele deve jogar em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaEFvc3g2V2dFbE5vLXJVckROZWhUd2tmQmhsZFo3QzFFR0E4M1lFTzduTzI4S2xMR0NUaHJKUUpPUjVfNjV1bUR0S0JjaGtkVERDN25HdzVlY3FJQ0VwYWU3NGl5UmQyUnV1ZFpORFZsUzktTEZmc2tjLTlmNWJOR0hyUXd4ZlNvR2drdUlfbHNydTBSQmxwcUdMV0VKbjg1X2tVOHdEc0RScFdpZU02MGpyUnVNWmVVSU9kX2NvQ3BTVmYyS205b1lpbVE1Vmd0aFJEOTNjRHhKdw?oc=5",
-   "data": "2026-12-11T20:40:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro Cezar Pereira: Flamengo ofereceu a Papa o mesmo que a Jardine: dois anos de contrato",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDJJcXVlNEl3b0xnQkFSdVdpcTF1eXRPVlpuOExmdXBuR1FsY240eloxeU9rY1N0OC0xbnprUG10b25iMEZua1QxZzZwVzVUZnBZcGh4Wnc5bDlmT1RwcWZmTG9yM3JQaWxOU19PaHJhZkV3elMzRUpXdmtiaUxINXljekdPdTNoX2dsal9nNVFZV2JDRjZTcEpVWURJY2kzRHlaRmpzWGMwa1JsRl9lWW5TNXJDRENnX1RPdjR1Z1pOeUJIWUlqR3l0SVZBMFV1bmRlTjU3MjJHUTJXMUx2MExsZDY?oc=5",
-   "data": "2026-12-11T20:38:35+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "PVC: Joaquín Papa é técnico ofensivo e pode dar certo no Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMkswVzd1TFg4SzF1X1JHTk84N0ZDTTFpYzczeWdEUzJFQlI1ejhUVHlMeHlZYlNGM1ZYUkRoU25yUENxUzZGR2hwRk9QbGJpN05VOU53dE1temRxUzhqUU92SHNsaHhMTEJOSlZaWU16YjNjbS1pZ3BPUjRnZHJTRHdadXgwZVRhMFRoYWpfN3EtbjVuUlBaTDlaN3ZzQ2lwZGdlNFh6XzlMZmRVelMwZ0haSlVLNHhmM1dOajI2VnhyRWhIMnlJ?oc=5",
-   "data": "2026-12-11T19:41:20+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
