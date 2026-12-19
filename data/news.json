@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T02:37:10.888855+00:00",
+ "atualizadoEm": "2026-12-19T08:32:31.709156+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 29
+   "itens": 28
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,24 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 64
+   "itens": 62
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 68
+   "itens": 63
   }
  ],
  "itens": [
+  {
+   "titulo": "Craque do Brasileirão, Samuel Lino conta com ajuda de especialista fora de campo para brilhar no Flamengo",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/19/craque-do-brasileirao-samuel-lino-conta-com-ajuda-de-especialista-fora-de-campo-para-brilhar-no-flamengo.ghtml",
+   "data": "2026-12-19T07:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Eleito craque do Brasileirão, Samuel Lino agradece suporte: \"Ano muito bom\" Eleito o craque do Campeonato Brasileiro 2026, Samuel Lino viveu a sua melhor temporada da carreira. E não é só a imprensa ou a torcida que pen…"
+  },
   {
    "titulo": "Lenda do Arsenal é contra ida de Vini Jr para a Premier League: “Não está jogando bem no Real Madrid”",
    "link": "https://colunadofla.com/2026/12/lenda-do-arsenal-e-contra-ida-de-vini-jr-para-a-premier-league-nao-esta-jogando-bem-no-real-madrid/",
@@ -178,14 +186,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Os bastidores do primeiro dia de Joaquín Papa como técnico do Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUNtM3VFcUw1OG4yb2N5ZHNpVm1oZDF0OEduTkRVWjN6ZmRkTVdmNkpfdVlhNjh0cGJWSGFrOWRfUVp5YnhkVTVhYUhBSlpIaUxXWWNlbTROcGlWbHdFUXVPVEpjbU1SOHM3ZWRQUV9VUVR4N1VBWk9FTUdHbVE1NEpNSFJyeFhDUWZvQkNLYkxfREJsc21hak1mbkNzamR4ZVlldW5NOGc3WExDNExFMGtmMEY4aTQ?oc=5",
-   "data": "2026-12-18T19:04:17+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Internacional anuncia barca com ex-Flamengo e ex-Palmeiras",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHgxWFd6RXhwa1V3Q3ZCNnN6SHowYnd0blctMi1GcldWUEFhMUxuX3JJUlBhN0tGcHBnVW5hVFZiRFFhLUFLb1ZXWmtDcDFmRHhvMjVDeERaMzc4WWVCclRPUVJ4ckJJT2J2VzAxdTJVSTVRQkFnel81cl8yVUxzSE9hNFNFOG1MUVVQVHZhWXRGQTVZaE9NSnB4VlBpM3ZOMkpSVFMwVWJKM1E?oc=5",
    "data": "2026-12-18T18:36:01+00:00",
@@ -200,14 +200,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Viña não chega a acordo com o Cruzeiro e deve voltar ao Flamengo A disputa entre Flamengo e Gerson teve um novo desdobramento. A defesa do jogador acrescentou ao processo uma fala do ex-diretor de futebol do Flamengo, J…"
-  },
-  {
-   "titulo": "Gigante europeu manda recado a Danilo, do Flamengo, em visita",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUZZclBvb3BzVW5OZG03N2I3N1ZXS1FoRll3Uk5kOVZJM0lWUElMYnNCUnFJaUxETnlTUXJVZ1JXVnlQLVhtZVRWb2ZWWlJNaC1MekNZZk9PZ3lNM04tZWx3UGI2TFZIaWJkbVhVUE85RDZEcURlVzlta3RGY0dPcm1DdDJ5azJIRjF3QkhGUUN4NHBsZ3psY096c2lKUFdCcUhDYmNYcXFTMWRSVlk3TGRPOW1FSEE?oc=5",
-   "data": "2026-12-18T18:15:06+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
   },
   {
    "titulo": "Joaquín Papa vai ao Ninho do Urubu e conhece a estrutura do Flamengo; veja imagens",
@@ -232,14 +224,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Time dos EUA anuncia Kaylane, agora ex-Flamengo O Kansas City Current anunciou a contratação da meia Kaylane, agora ex-Flamengo e eleita a revelação do último Campeonato Brasileiro. A venda da atleta de 18 anos é a maio…"
-  },
-  {
-   "titulo": "A pedido de Alex, atacante deixa o Flamengo e vai para o Ceará",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTEyQkJCa1pOQVI0LS1sV0VRQ3U5WFRRX3E4dmtYaW5jYzBCYzd0T3VGcHRXU1dvTFdwd0FHVEQ5WGZ6dHAwOE5KaVBlVkNxc0FJWXV3VUpzRW13ZEtyeVBTVk5hU1c4QkhwSUZtaU9MdEJHSUREdVlKRXYwUHp4VnRMem00VnNrMnMxeF8xbk1DZy02anlqTDNfTUlSQ1hSc09YUDBzclc?oc=5",
-   "data": "2026-12-18T17:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
   },
   {
    "titulo": "Danilo, do Flamengo, visita a Juventus: \"Que bom te ver de novo\"",
@@ -330,14 +314,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Papa chega ao Flamengo e começa avaliações de saídas por freio em gastos",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3VOLW1UWGI3MUNmSWNRM3YyQWp2ZFJLVHRzbTRRbEVkbmVjdWNkZFVKRE5pbVkyVFY3cjJpMkMydkJBM1l0dDl4NXFEbEs3Wnd0UjE0Ti10MjJtdWNxMWdrRVdYWF9QMnkxVkxOTHJqXzNDaHlOOUVNYmthUnMwUWptUUoyN0Z5R2hsMm5RWGd1b29pREZOZEg5TDhTVm9GZjQ0MUFRNXFTbldmWWg0S2dwcDVrbjZ5VmhuSktaTjFxWTNoak5DOE1aS3NTZzBOQV9lU1VITzd3Q0xYUGc?oc=5",
-   "data": "2026-12-18T13:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Enredo de filme do Flamengo tem como pano de fundo nó tático em timaço do Botafogo e luto do urubu",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/enredo-de-filme-do-flamengo-tem-como-pano-de-fundo-no-tatico-em-timaco-do-botafogo-e-luto-do-urubu.ghtml",
    "data": "2026-12-18T13:00:00+00:00",
@@ -370,20 +346,20 @@
    "resumo": ""
   },
   {
+   "titulo": "Papa chega ao Flamengo e começa avaliações de saídas por freio em gastos",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3VOLW1UWGI3MUNmSWNRM3YyQWp2ZFJLVHRzbTRRbEVkbmVjdWNkZFVKRE5pbVkyVFY3cjJpMkMydkJBM1l0dDl4NXFEbEs3Wnd0UjE0Ti10MjJtdWNxMWdrRVdYWF9QMnkxVkxOTHJqXzNDaHlOOUVNYmthUnMwUWptUUoyN0Z5R2hsMm5RWGd1b29pREZOZEg5TDhTVm9GZjQ0MUFRNXFTbldmWWg0S2dwcDVrbjZ5VmhuSktaTjFxWTNoak5DOE1aS3NTZzBOQV9lU1VITzd3Q0xYUGc?oc=5",
+   "data": "2026-12-18T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "Retornos de Allan e Viña aumentam desafio do Flamengo de reduzir folha salarial",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/retornos-de-allan-e-vina-aumentam-desafio-do-flamengo-de-reduzir-folha-salarial.ghtml",
    "data": "2026-12-18T06:29:11+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Felipe Bastos aponta Joaquin Papa como o perfil ideal para o Flamengo Após terminar o período de empréstimo de Allan, no Corinthians, e Viña, no Cruzeiro, eles vão se reapresentar ao Flamengo em janeiro para serem avali…"
-  },
-  {
-   "titulo": "Joaquín Papa chega ao Rio e é recebido por Barroca e torcedores do Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUFOV0FXRThwdGlJY2lhVk0yeElhZ1dWdzlLOUs5akgwMHVZQm9QN01ZYTRvWnZxX3p0cGNDLUNDTWY1YWNBQ2J6bFFiU3FfTjZBWHVKbkZLWkM5N05uSkltYzkxWFZ2WUdoa1JpX29adUNaZXNDMlpjRktYMHVrREx1b2NEZWZOQ1VzVXVpNXNtczl3dGxnanI3WUxBUDl2dnI1UHdqUWdEUUl1alAyQS1BaGpZZEVkQlNqMVhJRExVdk5kb1lEVk5SSno4U2dzYXZZQVI3RXA4SDUxM2FJUA?oc=5",
-   "data": "2026-12-18T01:47:08+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
   },
   {
    "titulo": "Flamengo vence o Paulistano e encerra sequência de derrotas no NBB",
@@ -466,9 +442,25 @@
    "resumo": ""
   },
   {
+   "titulo": "Joaquín Papa chega ao Rio e é recebido por Barroca e torcedores do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUFOV0FXRThwdGlJY2lhVk0yeElhZ1dWdzlLOUs5akgwMHVZQm9QN01ZYTRvWnZxX3p0cGNDLUNDTWY1YWNBQ2J6bFFiU3FfTjZBWHVKbkZLWkM5N05uSkltYzkxWFZ2WUdoa1JpX29adUNaZXNDMlpjRktYMHVrREx1b2NEZWZOQ1VzVXVpNXNtczl3dGxnanI3WUxBUDl2dnI1UHdqUWdEUUl1alAyQS1BaGpZZEVkQlNqMVhJRExVdk5kb1lEVk5SSno4U2dzYXZZQVI3RXA4SDUxM2FJUA?oc=5",
+   "data": "2026-12-17T20:47:08+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "Torcedores rubro-negros vão ao Galeão recepcionar Joaquín Papa",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHNubzN0SmE5bWJWZ1o1Z28yemRId0RoUndoT3VlalhWRnJNaGFvTjBYaEE1WUtwYm9oUGNfN0ZkN2kwRjhpRXVFMDRpUXZaWVFtcXVrWkstanNjeG5leTdTclU4X2puY21EVHUtNHU0Z3BSdTJjdGZjNjBycEdOUGZfMGhZLWhQYVJWblNpT2l4dVlkbEQzWncwbkw?oc=5",
    "data": "2026-12-17T20:44:52+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Novo técnico do Flamengo, Joaquín Papa chega ao Rio; veja",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXV4U1V0N1ZHTV9uUEVwUzZ4VERhMzV6YkZKa3NvalJ4eF9KM0dqXzd5cWdKWE5RNEVPRGExQUItVVI4X1VwdmVaTnJWTC1sdl9BVG1TamQ3dXZ5NkRTOHh3VUc2ZkJ3ZjNfV3lpdTE5RTlWeGpfWDg0RlVJNGZZaFVLWHFTdkZSUUR3WVc2dXJXb1lrZXhvb3NqaldtT2lKZTVLU3pEYk45RVgyTEdFNnVpSjVhdw?oc=5",
+   "data": "2026-12-17T20:30:08+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -682,22 +674,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão em caso de doping",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa290OVhoeXdvN3owdWpaLVRSZ1hTblFvbDBfcUx2Wm9jejNPcmYyblpKM0ZsN2lJb0VlTVdlZGNkalBxQnZkcUE4YlIzM1NDcVlJd0ZIWTV3c3VQb1AzeGZIV0MxdVNiWUhUMUhSTXo5eEM0OG9majFxa2hmQno4NDUyVkpNN3FnazUxY2hibDZvZ01jVGZXaUlaZXhWald3dlNFcUFuT3pXbXl6RV9mYlBfdzBuQllhWFB3TjFCYWNsSGhpMlo5XzhQeklvczBDaGNWb3VmZGE?oc=5",
-   "data": "2026-12-17T02:21:42+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Samuel Lino, do Flamengo, é eleito o melhor jogador de 2026 no Pesquisão UOL",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WmZUbUN5RUpfTDhaNGg4dE1Cc0x3dDA5QXV6N3dTQVh2UHRteTgyekczZlZ0S0hXNG9JQjFvMjhKVVRRMTZZUl9YNkFuenExTGx3TFd1ZGoyMUZBOUxTVFdBQVRTNUE?oc=5",
-   "data": "2026-12-17T01:46:06+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "CBF divulga calendário do futebol feminino para 2027; veja as novidades",
    "link": "https://ge.globo.com/mg/futebol/futebol-feminino/noticia/2026/12/16/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-novidades.ghtml",
    "data": "2026-12-17T00:17:31+00:00",
@@ -768,6 +744,14 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Eric Faria opina sobre o caso de doping do Jorginho A Comissão Disciplinar da Conmebol encerrou nesta quarta-feira o julgamento do caso Jorginho, que testou positivo no exame antidoping por uso de diurético. O volante r…"
+  },
+  {
+   "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão em caso de doping",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa290OVhoeXdvN3owdWpaLVRSZ1hTblFvbDBfcUx2Wm9jejNPcmYyblpKM0ZsN2lJb0VlTVdlZGNkalBxQnZkcUE4YlIzM1NDcVlJd0ZIWTV3c3VQb1AzeGZIV0MxdVNiWUhUMUhSTXo5eEM0OG9majFxa2hmQno4NDUyVkpNN3FnazUxY2hibDZvZ01jVGZXaUlaZXhWald3dlNFcUFuT3pXbXl6RV9mYlBfdzBuQllhWFB3TjFCYWNsSGhpMlo5XzhQeklvczBDaGNWb3VmZGE?oc=5",
+   "data": "2026-12-16T21:21:42+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
   },
   {
    "titulo": "Flamengo terá retorno de jogador emprestado ao Corinthians para 2027; veja situação",
@@ -1232,6 +1216,22 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Sesc-Flamengo 3 x 1 Praia Clube |Melhores momentos | 10ª rodada | Superliga Feminina 26/27 O Sesc-Flamengo segue imparável na Superliga Feminina. Contra o Praia Clube, na noite desta segunda-feira, no Maracanãzinho, no…"
+  },
+  {
+   "titulo": "Bap exalta Barroca no Flamengo: \"Profissional de futebol brasileiro que mais me impressionou em 10 anos\"",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/bap-exalta-barroca-no-flamengo-profissional-de-futebol-brasileiro-que-mais-me-impressionou-em-10-anos.ghtml",
+   "data": "2026-12-15T01:31:01+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Quem vai ser responsável pelas contratações? GE Flamengo analisa nova estrutura do futebol Presidente do Flamengo, Bap deu uma entrevista publicada na noite desta segunda-feira na \"FlamengoTV\", canal oficial do clube no…"
+  },
+  {
+   "titulo": "CBF divulga regulamento do Brasileirão com mudança nas transferências de jogadores",
+   "link": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/14/cbf-divulga-regulamento-do-brasileirao-com-mudanca-nas-transferencias-de-jogadores.ghtml",
+   "data": "2026-12-15T01:01:39+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": ""
   }
  ]
 }
