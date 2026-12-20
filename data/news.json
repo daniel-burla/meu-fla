@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-20T06:07:28.227858+00:00",
+ "atualizadoEm": "2026-12-20T12:47:40.450861+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 52
+   "itens": 53
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,48 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 55
+   "itens": 58
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 57
+   "itens": 60
   }
  ],
  "itens": [
+  {
+   "titulo": "Filipe Luís revela troca de mensagens com Leonardo Jardim após saída do Flamengo e chama português de “lenda”",
+   "link": "https://colunadofla.com/2026/12/filipe-luis-revela-troca-de-mensagens-com-leonardo-jardim-apos-saida-do-flamengo-e-chama-portugues-de-lenda/",
+   "data": "2026-12-20T11:54:06+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Ex-treinador rubro-negro contou que manteve contato frequente com o português e revelou convite para um café em Mônaco Filipe Luís revelou detalhes da relação com Leonardo Jardim após a saída dos dois do Flamengo. Atual…"
+  },
+  {
+   "titulo": "Radar dos emprestados: veja a situação de cada jogador que pode retornar ao Flamengo em 2027",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/20/radar-dos-emprestados-veja-a-situacao-de-cada-jogador-que-pode-retornar-ao-flamengo-em-2027.ghtml",
+   "data": "2026-12-20T11:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Papo de Colecionador: Uma viagem no tempo pelas camisas do Fla O Flamengo passará por uma readequação na sua folha salarial para 2027, mas existe a possibilidade de o elenco aumentar com o retorno de jogadores emprestad…"
+  },
+  {
+   "titulo": "Flamengo prepara cargo de diretor para Danilo após fim da carreira",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVGNYRWlDRmFIaUgwYWZvY21NXzFqT1l5Q1U1OXUwVHpoZ0Jsc3lUY01iNERveS1NanVUb1hOak1lVVl6eFN5dXhfNjBLblJESC1CaUJIV2YtR0U3NU9HZHp5RkVWWHhWcnhYOHdJR28xWXJFdVlveU9wNkxnTnh6dDJ0eXhFTVFXcXJjZVdfbGpIZ0t2TzRITjZvTTBLTV9yem15OVpGNVhqMnU1MVBtQkJ6ejRJVlBabl9Kc3V3X2wxRGdOSTJKd0ZKOWd1SzJPYkZWVzNWeE9qRzBybHJYUA?oc=5",
+   "data": "2026-12-20T08:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Raio-X dos reforços: Paquetá terá brecha para crescer no Flamengo em 2027, e Freitas ganha espaço",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/20/raio-x-dos-reforcos-paqueta-tera-brecha-para-crescer-no-flamengo-em-2027-e-freitas-ganha-espaco.ghtml",
+   "data": "2026-12-20T07:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Papo de Colecionador: Uma viagem no tempo pelas camisas do Fla A temporada do futebol brasileiro chegou ao fim, e o Flamengo pode analisar com calma os seus reforços contratados. Em comum, todos eles vivem uma situação…"
+  },
   {
    "titulo": "Barroca explica função no Flamengo e revela papo com Bap: 'Esqueça sua vida'",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQVIxVmVHME8xY0VjemhwcEFudGZ3YlBSSnc3ZHFBQzE3dWQzNzlFaVZGbC1oNVM1MkptVHRYZGlVX1ZTZTdEcDRDcktHcGFsSzlUOFNCVGN3NVlYaDA2Q0VPb1dMYlY0aUNuTHFLZHkxXzBnYjl0X29PZkVXX1NhVnRmOC1qOEhZZTVMLUp4XzdZaW9KVTNNSzVJY3hHdUw1eGVBVFd5ZzAzb21KS3VDT3Z2QktieS1aWUNCT3dGbEVub1hkWEU4TE5aT3lMRzRVdTN4enZuRFk2SHV0OUlONEVSbEpseGxjRjFGUjF0ZTluYTZrOGd5NGd3?oc=5",
@@ -124,6 +156,14 @@
   {
    "titulo": "Athletico-PR x Flamengo (31 de jul, 2027) Ao vivo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU3M3bDNpZnRjckJLUHVuemt1VC10a1BzdG1fdXZDX0dxYUliZWZKSlFTeVhlUFJHLXZjSlNOVWFoa0VVZGx3UzUydEpsbExSTGk3LXV5WDNwOEpzOXcwZGprY3VqLWtTN0t6UnNlVFlzZXNvNjVaNzBEMGdwRktidWh0bndURDlPWS1uS3FkeEk4UQ?oc=5",
+   "data": "2026-12-20T01:09:43+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Vila Nova x Flamengo (27 de jan, 2027) Ao vivo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3gtRm1pY0FheUg2U2R2Q19fWVBHTm5BVDZUUVhLUjNpRXcxc3lrWEIxNXk5N0FybzJzaVZqX3dnd2FFblRwenU1QXEzLWlZSTJ6VE9LRV9hRkhBeDVhM3dHT3ozblBtQnFpMmVlcDRlU3RQbG9IMjkzUWw0czFEcFFSQQ?oc=5",
    "data": "2026-12-20T01:09:43+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
@@ -386,14 +426,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Pedro, Léo Pereira e mais 8 podem assinar pré-contrato a partir de julho; veja a situação no Flamengo",
-   "link": "https://colunadofla.com/2026/12/flamengo-tem-10-jogadores-com-contrato-ate-o-fim-de-2027-veja-lista/",
-   "data": "2026-12-19T16:48:37+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Pedro, Léo Pereira e Rossi são prioridades de renovação O Flamengo tem dez jogadores com contrato apenas até dezembro de 2027. A partir de julho do próximo ano, todos poderão assinar pré-contrato com qualquer equipe. As…"
-  },
-  {
    "titulo": "Elogiado por Bap, Barroca explica missão no Flamengo em 2027: \"Trabalho de construção\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/19/elogiado-por-bap-barroca-explica-missao-no-flamengo-em-2027-trabalho-de-construcao.ghtml",
    "data": "2026-12-19T16:31:07+00:00",
@@ -490,14 +522,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Barroca revela novo objetivo do Flamengo em 2027: 'Uma das missões'",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOamFPWXBWTlVkdGlXSU5pRm5MNG53LU1FU0ZPNllMUGRfRFhYRFpWTWI3aUhnZDB5WHJ1Qno2d3p3cnFLaVh0WXBySVI5bk5OVG5rcUVFbVhZQkJ1NW1XQ3hoY20xSVZZeFJpQ2pOVFdKQXZMYklkTl9lbWRXZEo5dlJZQVdHY0RrcWZsXzlrQ2xoblc2RlQ2dlV4V0F3ay1haFYyTlMzY3NPcE4tUU0wMG94TG0wNVVrSjFMZA?oc=5",
-   "data": "2026-12-18T22:00:00+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Sampaoli processa jornal e nega uso de maconha com ex-dirigente do Olympique",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/sampaoli-processa-jornal-e-nega-uso-de-maconha-com-dirigente-do-olympique.ghtml",
    "data": "2026-12-18T20:46:33+00:00",
@@ -527,14 +551,6 @@
    "data": "2026-12-18T19:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo inicia era Joaquín Papa; veja bastidores do primeiro dia do treinador",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUNtM3VFcUw1OG4yb2N5ZHNpVm1oZDF0OEduTkRVWjN6ZmRkTVdmNkpfdVlhNjh0cGJWSGFrOWRfUVp5YnhkVTVhYUhBSlpIaUxXWWNlbTROcGlWbHdFUXVPVEpjbU1SOHM3ZWRQUV9VUVR4N1VBWk9FTUdHbVE1NEpNSFJyeFhDUWZvQkNLYkxfREJsc21hak1mbkNzamR4ZVlldW5NOGc3WExDNExFMGtmMEY4aTQ?oc=5",
-   "data": "2026-12-18T19:04:17+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -690,6 +706,14 @@
    "resumo": ""
   },
   {
+   "titulo": "Filipe Luís vira assunto na Europa após vitória do Monaco: 'Misericórdia'",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNscXQtc250Q1JXZlp5S1pOVThpNl8xbFNxdlpFeTNKc283ZlBLV1NWUFFESUplSEVMWXFGaElBUFphNjk5UEhjd0VqclA5UXprenFQM0h4bkE1aUNPb2E0b0tCYmxiMk1KWDhnSHdnbnRVN0NhQmttU3psSktfSW51YjZCdWZWSFFucFowVmNEVktoTGowNkozcHlPQ1lpRER1ajFzODROdG5VZXpkWHliTFk?oc=5",
+   "data": "2026-12-18T11:40:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Entenda postura do Flamengo no mercado após punição de Jorginho",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdCV2FCMlBsNkFYU1FVRzJ2MzhMWm80WEw2QXI5ajN3Nk56b24tZkZZRzhxZm1mY0VzS2lPMGh6dG5ITGRWYno2M0dqd245TlBoVDI0Uy1BVkFXN0E2blhUbnNOZ0ZEaUU1Rkc4Qld2WUZONDF3ei1zbTY0cGlWZF9Xeno4cTVXVlNfcnVTTnhCU2VYQ2dNak5PS0NZVkFGeFdrWjdkOEktbG5pWmhEWmJmTDZlUndGOEc4Yg?oc=5",
    "data": "2026-12-18T10:00:00+00:00",
@@ -754,12 +778,28 @@
    "resumo": ""
   },
   {
+   "titulo": "Flamengo define postura após sondagem de clube europeu por Pedro",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmhZbGFCMDJSVDYtMEpjdTE3cll0WkdJU3RaY0M3SEtiTUZ1QTFHZ1RsZ19YWFF3N0N0RTlMUEdFMzVTSTNpcE51R0NHM0k2UmRtMXJuOVcxc09NelJJZkNhT3hNcjdiZTVQLXhBMGw2N3lIdXVReElHRmJ3a3VtbGNXYTlVb0g3X2ZRS1B0bE0waXpBdGJxUGRTdXVtMk1oaGNNaTYyX0ZrZTM3LUhV?oc=5",
+   "data": "2026-12-17T23:01:05+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
    "titulo": "Lateral da base do Flamengo estreia pela seleção sub-15 de Portugal",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/lateral-da-base-do-flamengo-estreia-pela-selecao-sub-15-de-portugal.ghtml",
    "data": "2026-12-17T22:54:56+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Pedro Moreno analisa impacto de Joaquin Papa e Barroca na base do Flamengo O lateral-esquerdo Gustavo Cardoso, de 14 anos, estreou nesta semana pela seleção sub-15 de Portugal. O jogador do Flamengo entrou aos 14 minuto…"
+  },
+  {
+   "titulo": "Barroca e Joaquín Papa vai dar certo no Flamengo? Seda Sem Filtro",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0FYV3lVZm9JU05mN21IN0Z5cmlIRU52R1J1V2tOQWR2OVNmQmhZQzRDekVDVVhaZmw2eUV6d2I4Z004ZDluNkw1WnRYa0t3UkxSYW0zczJQS01zdTdkb3Z0M253R1Y1QkNHQ0JhdWRRUTdUaTF1Nm51M0hrX0dNdTRLczBRUHBQSDRSdXdCNmdFMkdyVnN2bnYyQ2o?oc=5",
+   "data": "2026-12-17T22:42:52+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Milly: Um ano para Papa no Flamengo é pouco; direito de errar é importante",
@@ -770,19 +810,19 @@
    "resumo": ""
   },
   {
-   "titulo": "Casagrande: Nenhum técnico chega tranquilo ao Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGNnVmpzR2IzOE5FVVlxZUtyTHV3bmRKS3EzdUwtcUh0ZmlzVkhYWDRZb2FRMFQ2NGprN0JSZ3ZsdHNwNVFqNDA3bnp5dlRVYm81a3dfUmlFRjBaVmxxZWpDSFRZT1lWWjBZZWJJSUotUGZGT1ZxTEJxcTRGMzNBVmNCcXhUUVN2LVAwaTd0U1Z4Wm1oNzk2WVhkVm4tRmU5cnJWRnQ3TmVhMzM0MzZFUVVHb09KZkl2U3ZLYno3YVFnYUk?oc=5",
-   "data": "2026-12-17T21:54:21+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Joaquín Papa chega ao Rio e é recebido por Barroca e torcedores do Flamengo",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUFOV0FXRThwdGlJY2lhVk0yeElhZ1dWdzlLOUs5akgwMHVZQm9QN01ZYTRvWnZxX3p0cGNDLUNDTWY1YWNBQ2J6bFFiU3FfTjZBWHVKbkZLWkM5N05uSkltYzkxWFZ2WUdoa1JpX29adUNaZXNDMlpjRktYMHVrREx1b2NEZWZOQ1VzVXVpNXNtczl3dGxnanI3WUxBUDl2dnI1UHdqUWdEUUl1alAyQS1BaGpZZEVkQlNqMVhJRExVdk5kb1lEVk5SSno4U2dzYXZZQVI3RXA4SDUxM2FJUA?oc=5",
    "data": "2026-12-17T20:47:08+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Torcedores rubro-negros vão ao Galeão recepcionar Joaquín Papa",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHNubzN0SmE5bWJWZ1o1Z28yemRId0RoUndoT3VlalhWRnJNaGFvTjBYaEE1WUtwYm9oUGNfN0ZkN2kwRjhpRXVFMDRpUXZaWVFtcXVrWkstanNjeG5leTdTclU4X2puY21EVHUtNHU0Z3BSdTJjdGZjNjBycEdOUGZfMGhZLWhQYVJWblNpT2l4dVlkbEQzWncwbkw?oc=5",
+   "data": "2026-12-17T20:44:52+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -1138,6 +1178,14 @@
    "resumo": "Veja o calendário dos times do Rio em 2027; Campeonato Carioca começa em 13 de janeiro O Campeonato Carioca de 2027 terá uma exigência mais rigorosa para os clubes em relação à utilização de suas equipes principais. De…"
   },
   {
+   "titulo": "Vitor Roque leva gancho por final da Copa do Brasil e perde Flamengo x Palmeiras",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRUtrREUyajYxcGpncmE1OUt6VDhsZS1mOVlONWpTb3owdE9LMldMRXhkekNVUTFLY2xUTF9pTVNSa3JWZDlqMURmakxULWdGSE03VG1JMzZfSkZ3UGIzNEZQZTB6VXo3TzVjTmx6amhhVUhfaXNtODBSaWFiaE1pOENfX2paZXoxNkNOa2ZaVW1rSzlJTTVoeHJfaVpSd1ZmaFdRcjNHb1lyazFfQkRHRjZoN0txX3J1X0NDR1VlM3pEdDVTUkRkYncyQzBuN0hRRGpYcGd5T2Q3Sk8wUUdNMnZ3Tk8?oc=5",
+   "data": "2026-12-16T16:50:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
    "titulo": "Jardim admite dificuldades de técnicos no Flamengo após sucesso de Jesus e cita conjunto de fatores em saída",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/jardim-admite-dificuldades-de-tecnicos-no-flamengo-apos-sucesso-de-jesus-e-cita-conjunto-de-fatores-em-saida.ghtml",
    "data": "2026-12-16T16:14:47+00:00",
@@ -1184,54 +1232,6 @@
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
-  },
-  {
-   "titulo": "OPINIÃO: Abel Ferreira daria certo no Flamengo, como Jorge Jesus seria um sucesso no Palmeiras",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcG94c3FmclpkcVlQRVlFNVJ4RFRRTXhHT0lLM09zT1NfV2dYbnRKY3FxUzRaa3lsc28zdjBwMllKV0QtcXdHSTd5UmdwRWhTa0VtM1VoZ29ZeGprNjZ0bGRIUU04YlJNblpCb25ab092NHpsMHZMblZUYVB5cGVZZVZyOGRhdG9mMTllUzZpRjVnR1ZNYXZtcGFJTzVYdWVJSmdHVlRWQl9FNi1MX0NqR3k4dVlYZ3UzWHNmSFgzWXllMVpVVUF4YjN2XzFrNjNIek5TajM2SnNpdFpqa1E?oc=5",
-   "data": "2026-12-16T13:12:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Mauro Cezar: Flamengo necessita vender jogadores; torcedor precisa entender",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORHEtaHc4dWpOQnBUZ0E1SzZyZnhQSDZPVExxMkxadllxdFVQQ1VBV3RXOThjOHZXdUh4WGRjRVVDcV9MTmIyOERCTjg0YUdRUnBFNzViRG5iRHFwNkkwV2w4RkJTbmxmbGVpVnh0TGhFU2pjd1NmUU4tUHBocTVfTWFaeGlHMmpOdFhscVNRMFVzeDZUU1lXOTlsUkREejYtb3drWEpHSHBoeWkyY0ZmSGV3eTJqSWxlQjlIZ3NjbHotN1hWQ2ZEek5JQmc0OUplVEtmREUwbGdoNHQwRlZWWEFtcw?oc=5",
-   "data": "2026-12-16T13:11:48+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Allan vai se reapresentar ao Flamengo e aguarda avaliação de Papa para definir futuro",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/allan-vai-se-reapresentar-ao-flamengo-e-aguarda-avaliacao-de-papa-para-definir-futuro.ghtml",
-   "data": "2026-12-16T12:58:37+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "O que esperar do Flamengo? Troca de Passes projeta início de 2027 O Flamengo projeta uma postura discreta no mercado para 2027, mas deve ter ao menos um reforço na reapresentação do elenco, em janeiro. Emprestado ao Cor…"
-  },
-  {
-   "titulo": "Jardim admite 'dificuldade' que técnicos enfrentam após Jorge Jesus no Flamengo",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR2JpWmVJWXZnM01lR0RhR1ptcmZZWl8yNmxTVTRWRXJKbmdHSTdOSGdpWFQ1cUU5c1otWUFsVGpaRXNDdUwwU0ZVbUNZQ1E1d0tzWk5SWGRrV2cwazdERDdtSjh4MjczeWNWcUpHaGlkUjdkOThySmkySmlzeXl6UkhuaWxuWURCTDR5WFVfMHp1eVNMNWFCRjRJckdLamdEWWJwRndTRW5mQTdNNGlmRzJqRFpHcjdlQ0dQQ2QtRHJZWk1xOENHQWVQVUxITVM2R2dGOXJ4SzgxNjI5SkdGODhxMWJzUQ?oc=5",
-   "data": "2026-12-16T12:54:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo mira na base e em elenco após investimento recorde em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZEJuY1dzMVNDNHhtUkM1WkNPTkxDdEZjODBtS0hQX3YydEVTa1N0VU5OQzZ3ZG4xNlJnZ2NIM1ZyaVItRHVrdWpsQUdCTDRQc0FTMEd3LXBqSzE5TzJobzFDS19pYmZETnlULTRmMjEzMm9NSmFqNExycWNjOFlLQ01YdFNQYjltSlhRbWtNa002RXpJVThWMTJ1cExyQldBc2tPWmN3bkdUSUZnY2U0VUNRNnFhS01udm9RMndVYlItRzAzRVAtQjdiV1RJcndjMGw5d2xPSlBlZmdn?oc=5",
-   "data": "2026-12-16T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Satisfeito com o elenco, Flamengo evita loucuras e planeja a janela de olho em oportunidades de mercado",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/satisfeito-com-o-elenco-flamengo-evita-loucuras-e-planeja-a-janela-de-olho-em-oportunidades-de-mercado.ghtml",
-   "data": "2026-12-16T07:00:00+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "O que esperar do Flamengo? Troca de Passes projeta início de 2027 O Flamengo passou por várias mudanças no departamento de futebol para descentralizar decisões e dividir melhor as funções do dia a dia. O processo de mon…"
   }
  ]
 }
