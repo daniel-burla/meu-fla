@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T00:45:42.246361+00:00",
+ "atualizadoEm": "2026-12-24T07:19:04.530511+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -23,16 +23,40 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 48
+   "itens": 46
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 45
+   "itens": 41
   }
  ],
  "itens": [
+  {
+   "titulo": "Quem são os jogadores do sub-16 do Flamengo elogiados por Bap: \"Categoria que temos muito orgulho\"",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/quem-sao-os-jogadores-do-sub-16-do-flamengo-elogiados-por-bap-categoria-que-temos-muito-orgulho.ghtml",
+   "data": "2026-12-24T06:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 O Flamengo espera colher frutos das mudanças nas categorias de base em 2027, mas projeta as maiores esperanças a partir de 2028. O clube coloca expectativas…"
+  },
+  {
+   "titulo": "NBB: Yago Mateus brilha, e Flamengo vence Pinheiros na Arena Niterói",
+   "link": "https://ge.globo.com/basquete/nbb/noticia/2026/12/23/nbb-yago-mateus-brilha-e-flamengo-vence-pinheiros-na-arena-niteroi.ghtml",
+   "data": "2026-12-24T01:30:38+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Flamengo 94 x 73 Pinheiros | Melhores momentos | 20ª rodada | NBB 2026/27 O Flamengo não tomou conhecimento do Pinheiros nesta quarta em partida válida pelo Novo Basquete Brasil (NBB). Com grande atuação de Yago Mateus,…"
+  },
+  {
+   "titulo": "FERJ divulga tabela do Campeonato Carioca 2027 e marca jogo do Flamengo um dia após Supercopa",
+   "link": "https://colunadofla.com/2026/12/ferj-divulga-tabela-do-campeonato-carioca-2027-e-marca-jogo-do-flamengo-um-dia-apos-supercopa/",
+   "data": "2026-12-24T01:08:03+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Rubro-Negro enfrentará o Madureira 28 horas após decisão contra o Palmeiras, mas partida ainda aparece como ‘a confirmar’ A Federação de Futebol do Estado do Rio de Janeiro (FERJ) divulgou, nesta quarta-feira (23), a ta…"
+  },
   {
    "titulo": "Boto detalha escolha de Joaquín Papa e nega participação na contratação do técnico pelo Flamengo",
    "link": "https://colunadofla.com/2026/12/boto-detalha-escolha-de-joaquin-papa-e-nega-participacao-na-contratacao-do-tecnico-pelo-flamengo/",
@@ -72,6 +96,14 @@
    "fonte": "colunadofla",
    "fonteNome": "Coluna do Fla",
    "resumo": "Torcedores poderão adquirir entradas para a decisão em Brasília a partir das 14h (horário de Brasília); reconhecimento facial é obrigatório e cadastro já está disponível A torcida do Flamengo já pode se programar para a…"
+  },
+  {
+   "titulo": "'Dispenso o Pedro sem nem pensar': Birner não considera atacante entre os melhores do Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LU2p0T0tkTFE1dmR0T0JvQjVtTWxMQlRKNGNQM3V5UXlCZWozN253S3ZxZlJjRTNNejFCcUg0WHN2a3BDa2o2eXVwQnQ0cC1YRU9BeDByRGl4cjg?oc=5",
+   "data": "2026-12-23T22:21:42+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
   },
   {
    "titulo": "Tabela do Carioca prevê Flamengo em campo no dia seguinte à Supercopa",
@@ -130,14 +162,6 @@
    "resumo": "Ex-jogador retomou comparação com o uruguaio durante participação no Pod Boa Podcast Arrascaeta voltou a entrar na pauta de Carlos Alberto. Durante participação no Pod Boa Podcast, o ex-jogador voltou a falar sobre o ca…"
   },
   {
-   "titulo": "Zico volta a falar sobre treinar o Flamengo e reforça decisão: “De maneira nenhuma”",
-   "link": "https://colunadofla.com/2026/12/zico-revela-que-nunca-quis-treinar-o-flamengo-de-maneira-nenhuma/",
-   "data": "2026-12-23T19:52:53+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Ídolo rubro-negro responde sobre a possibilidade de assumir o comando técnico do clube durante entrevista Zico contou novamente que nunca teve interesse em assumir o comando técnico do Flamengo. Durante participação no…"
-  },
-  {
    "titulo": "Ex-diretor do Flamengo, José Boto explica o que torna clube diferente de outros gigantes: “É uma religião”",
    "link": "https://colunadofla.com/2026/12/ex-diretor-do-flamengo-jose-boto-explica-o-que-torna-clube-diferente-de-outros-gigantes-e-uma-religiao/",
    "data": "2026-12-23T19:11:57+00:00",
@@ -146,7 +170,7 @@
    "resumo": "Português compara a força da torcida rubro-negra com experiências no Benfica (POR) e no PAOK (GRE) e relembra momentos marcantes durante passagem pelo clube O ex-diretor de futebol do Flamengo, José Boto, definiu a pass…"
   },
   {
-   "titulo": "Volante e aposentado aos 22: a carreira de Joaquín Papa, técnico do Flamengo, como jogador",
+   "titulo": "Joaquín Papa jogava bem? Conheça a curta carreira do técnico do Flamengo",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkVkSkE3YzYxTkJzbDg4VHJldENEUnZiTlNQY1dUZi1qWVZyMWl5QzRlUF9NTzd3WG5hZ1RYb1QzX01aLXIwZU5UNnNtRzN1OE1JRjNTazBQUWlpVjlNdzlfeF83dHJ0NldjWDhXZnZHX3M2V2o4Slp2OHJJMEpVZjN4ZGUyY0RlRFVFbm5qR2RnNnJZclpmY09JaHdxQ2pLbXZVMkQ5SU9ZeUhaTklXbEJlUjJGVE15SkpJblAzb19QZXZr?oc=5",
    "data": "2026-12-23T18:33:34+00:00",
    "fonte": "lance",
@@ -258,9 +282,9 @@
    "resumo": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira Com uma projeção de investimentos discretos na janela de transferências, o Flamengo tem como prioridade, neste momento, as renovaç…"
   },
   {
-   "titulo": "Ex-Flamengo e Cruzeiro, Mancuello se aposenta aos 37 anos e vira técnico na Argentina - LANCE!",
+   "titulo": "Ex-Flamengo e Cruzeiro, Mancuello se aposenta aos 37 anos e vira técnico na Argentina",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVlFkbkN6US1kQ2JxYXRza0VYb3g2bTg2THhFbGtHMFB2RGVHZXF5MkZRamFCTjh2UFNzOFZCOE5xWXFKZDEtWFBDRTRLODFrTW9kQ0FiTWludE03LXF3NjVCUjU5eE9jTmFMck9ORzdPWFVEV20yMGkyVldpM2hValdzdTFDWGt3TFRLRXVzUmZxZy1pektXQS1oTzFBSXpkMDZJVnlzSUVWM0xtaVVsQ1RqX1JXWm9FM1dfU3dabG93aVYyTHVJbW04Zw?oc=5",
-   "data": "2026-12-23T10:18:01+00:00",
+   "data": "2026-12-23T10:15:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -296,14 +320,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica permanente do clube. O ge já havia noticiado a possibilida…"
-  },
-  {
-   "titulo": "Flamengo encaminha volta de multicampeão para trabalhar com Papa",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZk83NFNWRWdVakR5Y0hyTDZaS0dsVlNuTDRXczZRc0huYVJYNm5xdHUtcE1ESzBkRUhjRVV6dDhLWEs2a004S05HdzVybUtkVl9EY1V3VzRoWS0yUWdtQ1FvNnFVdHpyZ196bFhUSHFMdDU1STcwYVc1VUJheXc5VldGay1LVE1uX1pxWkZ1SjFhWG9vM195U21BLWNkb2ZNM1FoZ0tkODJ5LUN2enBEc05ydVIxbHFKTXlrdExiZEo?oc=5",
-   "data": "2026-12-22T23:27:51+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
   },
   {
    "titulo": "Vini Jr diz que voltar ao Flamengo é o maior sonho da vida: 'Quero dar alegria à torcida que me fez chegar aqui'",
@@ -586,14 +602,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Liverpool provoca Flamengo com paródia ao relembrar título mundial",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ub21GWWc4akdPWmxXR3NGQ05vd1VhOVdWZzFyalVaUEttLWRxQ0RXUGZjaWdKblFVUWZvaTdfLTRyaHlfVG5yQTRTbXl2NVJLNUJJSG02N0pwV1hoTnRldnNRNGloVUE?oc=5",
-   "data": "2026-12-21T18:28:48+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Zico se diz chateado com decisão de Flamengo e Fluminense: 'Surreal'",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVC14T1JfaU1VOFhHZ0ZJX3hVUXd4SndMRTg1c2xQemhkcjhFNzRyMi1YR0R6ZjBBMjNnalYtZ0ExVkMzeGJwOHRMbWp0cGpnNG5vRnBPU0lwN2F4bHlXbUliRTJRVDdGa2g5bmRVVi1fZFVtMXRtUFAtc2hwQU83Sjk5UEJOakRrMUF4WUhJclY3R2tvWEtkUnhacTB2ck1TQ3dPN2x0emtVM3ZFZHdRR1BJUXFIQ1VsU2RLbQ?oc=5",
    "data": "2026-12-21T18:15:13+00:00",
@@ -621,14 +629,6 @@
    "titulo": "Alvo de proposta milionária do Flamengo, ex-Vasco fala sobre retorno ao Brasil",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUZTdXZGQzc5WlNWYTZ1NDN3R1FpWTFWZkxNRWZHUEx4VVhuT3p6UEpsSEl2R3VaaGNaRXAzRXV5aEhzcDVNd0d6UjBYOThmQ2o1dzFXODJBRkZnejluazRnRWxWMnBLTHV5R3hvcGQzWlVLbmFFLTZoREU3dFlCLWR1RWRaNS03U2JCRlZibVpkYkI1a2FzRzFmcW4tcVlSVzdrS0lEYW9BdEZINGNGVms4ank0X1V1eDVYSk5VUjViQQ?oc=5",
    "data": "2026-12-21T17:38:08+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo negocia troca de Luiz Araújo por joia do Grêmio",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnVON3labUVxQjlQVlJvTkctNDJlYnd3WWRLMWR1YTRiUnJpZzlfUDRNTVJZaXBMb0hHQUxBUUo5MV9GbVg2M3VSVjBTZ0Z1MVF1Qm1WTTlfN0VkcWc5MGhhSWY0SFBuQzd6QTlMSUxueFRLeHlsYlZ3RUF6cTdfVmFMYUd6bC1TOUplZ2tENzRpVmVHU3N5RUdtOA?oc=5",
-   "data": "2026-12-21T16:15:14+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -834,9 +834,9 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo x Palmeiras (1 de set, 2027) Ao vivo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3RYTkpxRVhUOXpvR2RVWjNWbi0xcnhWWnhrMVlKX2V5eXRQbnRRY3NleUVKWmlydzJvWG12SW01eE1GLWgySnZEY21JZEYyMUdXSkFqRVQxc2p2cmpQR0hTbWJIYVVsSzA0QXhjZGthV3d4dnAwbTRhZzBuRnhrVmtocw?oc=5",
-   "data": "2026-12-20T00:51:42+00:00",
+   "titulo": "Flamengo x Fortaleza (17 de fev, 2027) Ao vivo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDRoZUpSOWh4ZnJCZkNSbnBUX0Y2Z1NFVDB5WVdCamlTazR4cE9fdWhGX3FnX2RiVFo5eXllWVV1WWV6d1lnVW4xQVJVb3FBWE9oUlRBMkVROTFiWV9POFUwb2tGWkEySUN0NHBCbExtUEl1d1kyZDRURVNNX1hVM0dnSQ?oc=5",
+   "data": "2026-12-20T01:09:42+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
@@ -903,6 +903,14 @@
    "data": "2026-12-19T20:39:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Ex-Flamengo decide no Japão e faz balanço de temporada especial",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTQwV3ZGSGNEVTBBb3pLUk5YckpUR1JkTWd3WUFNX2p4ZGhiZXJmQUZ0OE9hWi0tRUNSNUU0Qkg1dHZ6Mnd1ZGtabk40bnVGeU1kU2w5M3hjUzJ0Qk5ZWFczdks3ZEV3Mm9VLXBUV1RzRm00ZzQ3NWZtMEpMT0RsSnVGLTJYZlFLMGxtSVFZNjQwNTZOSVY5VjhEOEdjNXJXT2ZXOHlrNlpTdFkyNnVINHF6TkU1QQ?oc=5",
+   "data": "2026-12-19T20:03:36+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -1026,14 +1034,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Ex-presidente do Flamengo, Landim revela por que Jorge Jesus nunca voltou ao clube: 'Achei que ali daria certo'",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NYzd4UjNRZ3F3NFp3NWl6N2Q2SDhuQTlwcmtZSW5tdXRnRC1Hei12bjVIa3RyWGV1bkNNRHU2N0tCSHA5NU9NTWtOQUxqLTZMMmVtZWJjNVYyaWt2cWc?oc=5",
-   "data": "2026-12-18T20:48:26+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
    "titulo": "Sampaoli processa jornal e nega uso de maconha com ex-dirigente do Olympique",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/sampaoli-processa-jornal-e-nega-uso-de-maconha-com-dirigente-do-olympique.ghtml",
    "data": "2026-12-18T20:46:33+00:00",
@@ -1138,14 +1138,6 @@
    "resumo": "O Flamengo se despediu da atacante Cristiane, que não renovou contrato com o clube e está a caminho do Cruzeiro. Aos 41 anos, ela estava na equipe carioca desde 2024 e tinha vínculo até dezembro. - Chegou o momento de n…"
   },
   {
-   "titulo": "Cristiane deixa o Flamengo e acerta com novo clube para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3YyOXN0SnVoOHJFaHVmM00xNk4tVzhEbEw0YzZLdW53RTF3TGRsSURFN3JOX25hMWIzenh2amlfVzJMSmJPcjdqQzBQUnZ0WVBTX1FLQnVNMnhsYlBtMER3eFdpanlJUDQxN3FNRC1IUlJFZkJ4amQ3YmRLdGFQVzhUMkRJUEh3N2RRdUZhZXpNMEtfN25EX0dxQi0wbWxKcHFSMVltUkZIMzB2VnhiazZOZ0Z2d0Vq?oc=5",
-   "data": "2026-12-18T14:23:01+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Ex-técnicos do Flamengo, Filipe Luís e Jardim se encontram em Mônaco",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG1DUUdIam1Zay1LUVBub3pZTXRwekRONDhaRUU5SzNwamM2eGh6VEhyQnZTTzIwdFNJRklmdDBwYUItNDZObk05MmxtZk1wWVAyV1N0MnRJYnZ2MUNYN2QtcDVfajBJMTgyR09hMldxVzhhVDcxc2MzZHhmYjVkblVjYkhWMUZoTUhJTnFHMXYyUjVSYk96UENOcTJVM1pIZGtORXVuN0VBX05PUGprN1Y2OTRaNXllRkNnTUVDTQ?oc=5",
    "data": "2026-12-18T13:39:57+00:00",
@@ -1232,6 +1224,14 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Pedro Moreno analisa impacto de Joaquin Papa e Barroca na base do Flamengo O lateral-esquerdo Gustavo Cardoso, de 14 anos, estreou nesta semana pela seleção sub-15 de Portugal. O jogador do Flamengo entrou aos 14 minuto…"
+  },
+  {
+   "titulo": "Barroca e Joaquín Papa vai dar certo no Flamengo? Seda Sem Filtro",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0FYV3lVZm9JU05mN21IN0Z5cmlIRU52R1J1V2tOQWR2OVNmQmhZQzRDekVDVVhaZmw2eUV6d2I4Z004ZDluNkw1WnRYa0t3UkxSYW0zczJQS01zdTdkb3Z0M253R1Y1QkNHQ0JhdWRRUTdUaTF1Nm51M0hrX0dNdTRLczBRUHBQSDRSdXdCNmdFMkdyVnN2bnYyQ2o?oc=5",
+   "data": "2026-12-17T22:42:52+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   }
  ]
 }
