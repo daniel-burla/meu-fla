@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T00:41:12.864583+00:00",
+ "atualizadoEm": "2026-12-25T07:35:25.944412+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 27
+   "itens": 26
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,24 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 44
+   "itens": 43
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 37
+   "itens": 35
   }
  ],
  "itens": [
+  {
+   "titulo": "Equilíbrio do elenco, janela, títulos: veja cinco desafios de Joaquín Papa no Flamengo",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/equilibrio-do-elenco-janela-titulos-veja-cinco-desafios-de-joaquin-papa-no-flamengo.ghtml",
+   "data": "2026-12-25T07:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate O técnico Joaquín Papa está prestes a chegar definitivamente ao Rio de Janeiro para assumir o comando do Flamengo. Contratado após a saída…"
+  },
   {
    "titulo": "Flamengo busca acordo com River Plate para manter Sayago por mais 1 ano; veja situação",
    "link": "https://colunadofla.com/2026/12/flamengo-busca-acordo-com-river-plate-para-manter-sayago-por-mais-1-ano-veja-situacao/",
@@ -178,6 +186,14 @@
    "resumo": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A torcida capixaba terá a oportunidade de acompanhar de perto o elenco principal do Flamengo em 2027. O clube confirmou que utilizará seus principa…"
   },
   {
+   "titulo": "Rodrigo Mattos: Rivalidade e apelo levam CBF a optar por Flamengo x Palmeiras em Brasília",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSHdIRkhEUkxVYkpqcWdISHlickF0RWI2M0drVnJHOFhCc3pvMlFKTDJYdk1xeWc4bm5rZVBqTGp0VXRBWUxPRWxvbTNVQ0prMy1nQi1pSllkcTNjejFDcXNGXzYzZXNGOE1jRk9XeTFtVkVwRXJoMW1kTEFERXJIWk9EcVVUUzNWTDdQS2FieG1ZMXVFWVZUNzg0UXZXN1dUcWhhMUhqV21CSGlxVEkwN0J0OHFkdTBxdzVIN21pcEhzVG9VRW0zZ2VlX2pyQ2Zyako0N0tvMjNuanl0eVRTUFpMdFM?oc=5",
+   "data": "2026-12-24T13:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeF9MWnVYOGZOQ1BxRUI5b2p3UkE2M21qSXR1S0ItU2ZUREhSV2tyUTlrcml3NjR4SmFmUTNuR1B1bndQcS1paW11NzN3SEpZampvN2l1Qks3SE56RlIxdGlENnFRNXk4WmlaU2dpVjcwVGk3X0NMbW04eEIyRzAxanhjNXpyTjNsdWdrVlFrVXBuY0FVNERmUG00cTY1RWJnaHA5Z29BVFJPYWdrUUd4STlCOEM?oc=5",
    "data": "2026-12-24T13:10:00+00:00",
@@ -191,14 +207,6 @@
    "data": "2026-12-24T13:10:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Rodrigo Mattos: Rivalidade e apelo levam CBF a optar por Flamengo x Palmeiras em Brasília",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSHdIRkhEUkxVYkpqcWdISHlickF0RWI2M0drVnJHOFhCc3pvMlFKTDJYdk1xeWc4bm5rZVBqTGp0VXRBWUxPRWxvbTNVQ0prMy1nQi1pSllkcTNjejFDcXNGXzYzZXNGOE1jRk9XeTFtVkVwRXJoMW1kTEFERXJIWk9EcVVUUzNWTDdQS2FieG1ZMXVFWVZUNzg0UXZXN1dUcWhhMUhqV21CSGlxVEkwN0J0OHFkdTBxdzVIN21pcEhzVG9VRW0zZ2VlX2pyQ2Zyako0N0tvMjNuanl0eVRTUFpMdFM?oc=5",
-   "data": "2026-12-24T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
    "resumo": ""
   },
   {
@@ -298,7 +306,7 @@
    "resumo": ""
   },
   {
-   "titulo": "Volante e aposentado aos 22: a carreira de Joaquín Papa, técnico do Flamengo, como jogador",
+   "titulo": "Joaquín Papa jogava bem? Conheça a curta carreira do técnico do Flamengo",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkVkSkE3YzYxTkJzbDg4VHJldENEUnZiTlNQY1dUZi1qWVZyMWl5QzRlUF9NTzd3WG5hZ1RYb1QzX01aLXIwZU5UNnNtRzN1OE1JRjNTazBQUWlpVjlNdzlfeF83dHJ0NldjWDhXZnZHX3M2V2o4Slp2OHJJMEpVZjN4ZGUyY0RlRFVFbm5qR2RnNnJZclpmY09JaHdxQ2pLbXZVMkQ5SU9ZeUhaTklXbEJlUjJGVE15SkpJblAzb19QZXZr?oc=5",
    "data": "2026-12-23T18:33:34+00:00",
    "fonte": "lance",
@@ -316,14 +324,6 @@
   {
    "titulo": "“O FLAMENGO JAMAIS CONTRATARIA”: A curta e curiosa carreira de Joaquín Papa nos gramados",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnZtS1lrbXdjOTVwN2VXWGtjNWlkMG55WUk5RXJCWURIdkEwUHpwa2E4S3ZOYk9MZXdHbHJvcUhlMlNwRXNrMTFKXzFBWTNNcElfejAyM24yS1ZaUGg5ZTdEUkdxU1NCa0FPV2hJOW9qTVhUTnpoQU5HeEZyWUhISXFWMURvaE9ZWkctTTJEVFRyTGd2TEZQY3d3QnhxSmRjREFFY3FHazdFRVFSU3BIVXRXeGs4X3RYVGNn?oc=5",
-   "data": "2026-12-23T18:10:41+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "A Copa é Delas: O retorno de Angelina ao Vasco, bastidores do Flamengo e Copa do Mundo 2027",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHd1aU5tcm0xM1F1cUZZYUZXR3hCZHpOTHRRZXZRSjZRc3RJU0VFMUpZMFdKd0pHSlEzbnlPZ0wxM2xzelZMQlFLZGdNZ0NaSmZUNXVFcEQxVjNxLWNYNlRIbmp2U3JLU0RmZlZJOF9GWWNYc2JTOXdIZGNKeHRESGpQcnhpNjFKTE8zVDB1Nks5N3I1V05ETlFHS0o0dlhfaUJ1WEhQekI2ak1kOWp6RzdmcnNKSWktWm40bU9uQ3lkdWJn?oc=5",
    "data": "2026-12-23T18:10:41+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
@@ -354,19 +354,19 @@
    "resumo": ""
   },
   {
+   "titulo": "Mauro Cezar Pereira: Fama de 'salvador' do Flamengo de Fred Luz não se confirma em outros clubes",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWlJnSFFKWWxEMENIN05OQ1ZJQm1LZGlTZ2xqTE5jMll3TnZHQXpDbTVpRUhxUHBZMmhLNi0wSElISVAySTdpV29FWjkxVC1sazEzNVNKMjNRY0dJcW5TejFnVXRHam1zei1CV0Ytc2t4VTNYcU9sQW8yOFVzZHNYMlFZNTJWcFRmYlFBTlhxSk56aGVvaEJzMG1VaWxlcHJnZjBxNUpKM0lTaGd3MzlWTUgwSUpsLXg5MWp0M3VPTFVWWWNJWGpHOGRjcjNDX1N4YXUtenFLZUpmTGlBY3BRNGJmeVNlXzlzaWxn?oc=5",
+   "data": "2026-12-23T13:30:00+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "OPINIÃO: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTlBSmItbG5DTzJxSVVMNWtDS1F5YmZjUlVHMlJ0dXYzbE1RZzFaSERfRC1LMmM2NHpPRnRCd3ZzMkpXREM4XzdZbVJTMldIYUZZdVdaUWN0V2ZIRXItTmVfQTI5Vk9MUU96dkQ4TEhabEtWODdhLWx6Z3I4ZnVTamtiTXVzbEpwMjJLelUycHJHUUloX3FEV29FWHFQNkhZU01NTVVIa3pNbUotOTNjdEhQQ1J6cXVDdF9fOUNuQk40ZDZoaktR?oc=5",
    "data": "2026-12-23T12:52:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
-   "titulo": "Angelina em São Januário, venda milionária no Flamengo e 1 milhão de ingressos para a Copa 2027!",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWVGWWthVVhaLWdQVGNGR0djUkdFUHZQamtQdUJiR1NNSlg4R0xnVUJ2T2VsY2ZHcUlacHZBT2xhdTlaa245RXcteWxiRnJJNThZRUs4MmhYY3FrQ0hSMUhvT0dXUGpvWk15aldPTG1PaTFZOGZUSUFVa1lDdVQyLW5sTUlISF9uMXZEQjctZUw3NlhuRVVVdGNubFFkbmdfU2dURGdZOGFmWm05ZXplRTR4VnhBREdJMU14amhEQllvaE5L?oc=5",
-   "data": "2026-12-23T11:21:27+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -410,20 +410,20 @@
    "resumo": ""
   },
   {
-   "titulo": "Mauro Cezar Pereira: Fama de 'salvador' do Flamengo de Fred Luz não se confirma em outros clubes",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWlJnSFFKWWxEMENIN05OQ1ZJQm1LZGlTZ2xqTE5jMll3TnZHQXpDbTVpRUhxUHBZMmhLNi0wSElISVAySTdpV29FWjkxVC1sazEzNVNKMjNRY0dJcW5TejFnVXRHam1zei1CV0Ytc2t4VTNYcU9sQW8yOFVzZHNYMlFZNTJWcFRmYlFBTlhxSk56aGVvaEJzMG1VaWxlcHJnZjBxNUpKM0lTaGd3MzlWTUgwSUpsLXg5MWp0M3VPTFVWWWNJWGpHOGRjcjNDX1N4YXUtenFLZUpmTGlBY3BRNGJmeVNlXzlzaWxn?oc=5",
-   "data": "2026-12-23T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Com a volta de Rodrigo Caio, Flamengo desenha nova comissão técnica para descentralizar poderes",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/com-a-volta-de-rodrigo-caio-flamengo-desenha-nova-comissao-tecnica-para-descentralizar-poderes.ghtml",
    "data": "2026-12-23T07:00:01+00:00",
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica permanente do clube. O ge já havia noticiado a possibilida…"
+  },
+  {
+   "titulo": "A Copa é Delas: O retorno de Angelina ao Vasco, bastidores do Flamengo e Copa do Mundo 2027",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkpFbnJHeDlKNDhDb2poR2ItazhoUEZJc1ZKaVpDTHZtNmdiNmQ1djR4RVFUeWhIS1RZZ1A3WnAtbmV1V0hPd3VpWGZwdWdnNFZIbkJCWGJfekZ6ZkZiYW9qa2tHa2VkZnM1MTNBYUF1SlE0NkZvMnhnZ1lod0pkSEtBZFMyT0p3SDBqVEl3TnZsV0hlMERQVDFkNnBMMTJaTzAyRGdCcHVlNjdkMFBUa20xaHVfRUpfMFNfQ2tB?oc=5",
+   "data": "2026-12-22T23:35:12+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Flamengo encaminha volta de multicampeão para trabalhar com Papa",
@@ -666,6 +666,14 @@
    "resumo": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate Depois de dois dias de trabalho no Ninho do Urubu, o técnico Joaquín Papa retornou a Montevidéu, no Uruguai, no último domingo. Ele conclui…"
   },
   {
+   "titulo": "Rodrigo Mattos: Grêmio negocia Luiz Araújo com Flamengo, que analisa troca",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXkzVVpaRTY5d0ZFWEVYWHhESUVuUklfRE5taUVteUd2RGJYd0JZR1Y2M1d1UFRZLVhoM2tLRjFaMEFZUGs4TExBSXJ0bzNKM0xSQzM2a0puaEtOUGtGWmdhbUNvRzVRdS1TMkEzWVVIekVTTzNPUHIwZXlFTlFkUDAyZUhHdl90c3RiWFNJaVhxbUQxYl8zMmpBV3NiT181RUFYRHhKdld1ZXV0RjJ1RFNaY3JoY3FMWFR2VGVVQzBpbTN2OEtPYmp2RDdrVkE?oc=5",
+   "data": "2026-12-21T20:18:24+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
    "titulo": "Zico detona veto do Maracanã para Jogo das Estrelas e alfineta Xuxa: ‘Fez quantos gols lá?’",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbExxRXVaWEY5NHphOEFhS3lrWGM0UmlNYU5hb1NrTWhUQUE1YWJVYU1rcmhRM2haTmVnS1lOcDVyaDNqNENmbXljQ1JxbWdLRWkwbHBlWkhBSjl0VnFOYzV0cVdVUzlWVlctd3d6dVFlYUpwZzFGVlFWWFpITWdTcUVyZld2czNZX1hVNXQ0Q2pWMXZKZEdpR1VQdGJuLVFVTmZLSlVUbWt3X2p1MENHcWtkejNiY0g1X1FTX2k0MnpxYXc2UXlFQWRpX1dNTGxlY2hHeHBaVVJhZUpBdDNDUld2UWp6YlBSMmUwSkRtdw?oc=5",
    "data": "2026-12-21T20:10:00+00:00",
@@ -744,14 +752,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Everton Ribeiro se declara ao Bahia e revela gratidão pelo clube Sem clube depois de deixar o Bahia, Everton Ribeiro manifestou o desejo de retornar ao Flamengo para se aposentar. Durante o evento Craque do Amanhã, o me…"
-  },
-  {
-   "titulo": "Rodrigo Mattos: Grêmio negocia Luiz Araújo com Flamengo, que analisa troca",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXkzVVpaRTY5d0ZFWEVYWHhESUVuUklfRE5taUVteUd2RGJYd0JZR1Y2M1d1UFRZLVhoM2tLRjFaMEFZUGs4TExBSXJ0bzNKM0xSQzM2a0puaEtOUGtGWmdhbUNvRzVRdS1TMkEzWVVIekVTTzNPUHIwZXlFTlFkUDAyZUhHdl90c3RiWFNJaVhxbUQxYl8zMmpBV3NiT181RUFYRHhKdld1ZXV0RjJ1RFNaY3JoY3FMWFR2VGVVQzBpbTN2OEtPYmp2RDdrVkE?oc=5",
-   "data": "2026-12-21T15:18:24+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
   },
   {
    "titulo": "Vasco prepara investida por atacante revelado pelo Flamengo",
@@ -884,6 +884,14 @@
   {
    "titulo": "Quem são os quatro profissionais que Joaquín Papa levará ao Flamengo?",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWtKdDlPMTVYYWM0VmhFOTNubDJBXzRqWGNqRE90cVpOSFNsMk4xZ2w0SXpwVWRHQUlBc1dTZklLak1MalZwcVl2YWZvV1I2ZlZDR1JRY2Q4cFpLMmotTnVmSEVJa0hjMks2bVY1YjZrbXh2YXhMZ1FTaGttWkNfcVFYNjAwMmFoN3BpTkZDVHctWlJlaDdMMmZqWVFwTTRreDM4VmQwSHVrcUNwalBJOHA0S00?oc=5",
+   "data": "2026-12-20T13:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Mauro Beting aponta o que sobra ao Palmeiras e falta ao Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTy03WjVTMkN3ZUdSQnE2VXdGSWlQTTlMM1B1bFNfT3JkY0o2dU5PcnpvQzl0TVFyV2ZWTHkzeXpob2ZfU2VReXItSnZ4SEoxLTJ1MWlmQmtyZV9xN1RoZndBOHJ2VkIzYTBIQVFQX3lubFptN0V0bFozaXdIRlYwVkNkMHFmLVZOdGhiNU5yS3lHbTk5T01RUmc2NlFSaTlyNXF6Ti12VDBlQmJT?oc=5",
    "data": "2026-12-20T13:00:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
@@ -1221,14 +1229,6 @@
    "titulo": "Cristiane deixa o Flamengo e acerta com novo clube para 2027",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3YyOXN0SnVoOHJFaHVmM00xNk4tVzhEbEw0YzZLdW53RTF3TGRsSURFN3JOX25hMWIzenh2amlfVzJMSmJPcjdqQzBQUnZ0WVBTX1FLQnVNMnhsYlBtMER3eFdpanlJUDQxN3FNRC1IUlJFZkJ4amQ3YmRLdGFQVzhUMkRJUEh3N2RRdUZhZXpNMEtfN25EX0dxQi0wbWxKcHFSMVltUkZIMzB2VnhiazZOZ0Z2d0Vq?oc=5",
    "data": "2026-12-18T14:23:01+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Ex-técnicos do Flamengo, Filipe Luís e Jardim se encontram em Mônaco",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG1DUUdIam1Zay1LUVBub3pZTXRwekRONDhaRUU5SzNwamM2eGh6VEhyQnZTTzIwdFNJRklmdDBwYUItNDZObk05MmxtZk1wWVAyV1N0MnRJYnZ2MUNYN2QtcDVfajBJMTgyR09hMldxVzhhVDcxc2MzZHhmYjVkblVjYkhWMUZoTUhJTnFHMXYyUjVSYk96UENOcTJVM1pIZGtORXVuN0VBX05PUGprN1Y2OTRaNXllRkNnTUVDTQ?oc=5",
-   "data": "2026-12-18T13:39:57+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
