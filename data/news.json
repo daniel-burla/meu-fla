@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T18:53:49.842289+00:00",
+ "atualizadoEm": "2026-12-29T02:19:09.494469+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 20
+   "itens": 19
   },
   {
    "id": "colunadofla",
@@ -23,16 +23,128 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 41
+   "itens": 42
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 39
+   "itens": 40
   }
  ],
  "itens": [
+  {
+   "titulo": "Arrascaeta faz treinos específicos no Uruguai para se reapresentar em boa forma no Flamengo",
+   "link": "https://colunadofla.com/2026/12/arrascaeta-faz-treinos-especificos-no-uruguai-para-se-reapresentar-em-boa-forma-no-flamengo/",
+   "data": "2026-12-28T23:50:59+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Capitão do Flamengo, Arrascaeta realizou treinos na praia na última semana O Flamengo volta a campo no dia 14 de janeiro de 2027. Contudo, antes mesmo da virada de ano, o meia De Arrascaeta já começou os trabalhos para…"
+  },
+  {
+   "titulo": "Fenerbahçe ‘imita’ Flamengo e monitora Yuri Alberto; atacante vai sair do Corinthians",
+   "link": "https://colunadofla.com/2026/12/fenerbahce-imita-flamengo-e-monitora-yuri-alberto-atacante-vai-sair-do-corinthians/",
+   "data": "2026-12-28T22:35:53+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Com acordo para deixar o Corinthians, Yuri Alberto vai definir futuro nas próximas semanas Atacante de 25 anos, Yuri Alberto está pronto para tomar novos rumos na carreira. Afinal, o jogador chegou a um acordo para deix…"
+  },
+  {
+   "titulo": "Zenit faz sondagem por Gonzalo Plata, do Flamengo",
+   "link": "https://colunadofla.com/2026/12/zenit-faz-sondagem-por-gonzalo-plata-do-flamengo/",
+   "data": "2026-12-28T21:33:26+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Plata tem contrato com o Flamengo até 2029 O Zenit (RUS), abriu sondagens para avaliar a contratação do atacante equatoriano Gonzalo Plata, do Flamengo. Além disso, o clube russo também buscou dados sobre Keny Arroyo, d…"
+  },
+  {
+   "titulo": "PSG e Al Ahly superam Flamengo em premiação no Globe Soccer Awards",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjUyb0pXLTlWRFExbHJELTdYUm1QczFpbmhrUm5MSWFnLXdPalo2ZlFJUzlIUjdOZ3JNdHFpXzdSbzQ2Z0ZEbUZUZnIwRGVxaFk3VUVjeXhrTVNMSEFuYW9WXzItZ0loTDdRV0h5RkVRNGo1Yk55bEtXbG84Y0lDRkdCUXg0bkQxZGQ1VkFKTTRHLUloeFhOdVNicUZGVGZQUXJXMFUzNzc?oc=5",
+   "data": "2026-12-28T21:31:18+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Pedro é recebido com presente e reverência em jogo da NBA, nos EUA",
+   "link": "https://colunadofla.com/2026/12/pedro-e-recebido-com-presente-e-reverencia-em-jogo-da-nba-nos-eua/",
+   "data": "2026-12-28T21:16:11+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Atacante ganhou camisa personalizada do Orlando Magic com o número 9 Pedro foi recebido com presente e reverência em um jogo da NBA, no domingo (27), em Orlando, nos Estados Unidos. O atacante do Flamengo assistiu à vit…"
+  },
+  {
+   "titulo": "Alex Sandro abre o jogo sobre desafios da temporada do Flamengo em 2026 e projeta o novo ano",
+   "link": "https://colunadofla.com/2026/12/alex-sandro-relembra-dificuldades-e-projeta-2027-no-flamengo/",
+   "data": "2026-12-28T20:30:49+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Lateral relembra crise no início da temporada, destaca união do elenco e faz alerta para os desafios de 2027 Alex Sandro fez um balanço da temporada do Flamengo e não escondeu as dificuldades enfrentadas pelo elenco em…"
+  },
+  {
+   "titulo": "Papa e comissão técnica vão ao Ninho e dão novos passos para planejamento da temporada do Flamengo",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/papa-e-comissao-tecnica-vao-ao-ninho-e-dao-novos-passos-para-planejamento-da-temporada-do-flamengo.ghtml",
+   "data": "2026-12-28T20:01:01+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Bastidores do primeiro dia de Joaquín Papa no Ninho do Urubu O técnico Joaquín Papa iniciou, nesta segunda-feira, o trabalho presencial no Flamengo. Após antecipar a sua viagem e desembarcar no Rio de Janeiro no último…"
+  },
+  {
+   "titulo": "Papa tem reunião com departamento de saúde do Flamengo no Ninho",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVDFWWGxvQjJXR055U3lzTjRqeU5CR0c1eEJFZEtmaHpkaFVuZ3d1emxNNDFoV0l1VmR0TXU2WmdhdkdXa2VxaHFkUHh2TDVZdFBPQUdQRkc2TGZ3MUtRUTRjR1F1RDRQaF9HVWNMQzM4eW50WkZsMHBFVXliYlo1QllTRmF1aThNQU1tT1BXVmUyQldVN2dWb3Nid29aNlB4NlE5RDU0WHM4bVNnMGwySzNKQzFPZ2RGZVZlZUcydUtYZklQSWV3NndCSnZvdVd2?oc=5",
+   "data": "2026-12-28T19:45:42+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Comissão técnica do Flamengo se reúne no CT para planejar temporada 2027",
+   "link": "https://colunadofla.com/2026/12/comissao-tecnica-do-flamengo-se-reune-no-ct-para-planejar-temporada-2027/",
+   "data": "2026-12-28T19:43:06+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Joaquín Papa e os quatro auxiliares iniciam trabalho no Ninho do Urubu antes da reapresentação do elenco A comissão técnica do Flamengo iniciou, nesta segunda-feira (28), a rotina de trabalho no CT Ninho do Urubu. Joaqu…"
+  },
+  {
+   "titulo": "Flamengo x Palmeiras: preços e como comprar ingressos para a Supercopa",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmNQNVZMSjJ1Wjg3M1lHREtiRm1jcVg0XzhiUnFMWlppcGdpaDFHUEZoMFVjVzJCczJHaGxHRDRmc2dDRUxhbzAydFRjLXZNazZPZnVqV0hCQ3JGeVc2VnFRWFRaZUl4bWtyLU4zZFg3Mmhwa0wzSXRwWTZsb0l1Q3hWLUV6Z1pYWUJfWGFfY2Q5bDIwTjBJRE5fZ2JrRy1ULWVsQWNGUVltWGpVYTR2Sy0yLTdZbENmMERBU1BQNi1fSEk?oc=5",
+   "data": "2026-12-28T19:25:28+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Ex-Flamengo, Athirson analisa chegada de Joaquín Papa e destaca força do elenco",
+   "link": "https://colunadofla.com/2026/12/ex-flamengo-athirson-analisa-chegada-de-joaquin-papa-e-destaca-forca-do-elenco/",
+   "data": "2026-12-28T19:18:17+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Ex-jogador rubro-negro acredita que treinador encontrará uma equipe estruturada e terá condições favoráveis para implementar suas ideias em 2027 Joaquín Papa terá um cenário favorável para iniciar a trajetória no comand…"
+  },
+  {
+   "titulo": "Torcedores reclamam de ingressos caros para Fla x Palmeiras na Supercopa",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbUJ6ZDhIOF9GbTh4cHVwYTdyc195MjY3YkRtVmJheFRMYTBzTWU2bWNxQnpWVm83OVFoMEpydm81RVlfVXhxeXhDRk1sR3lmOTdoUDdia3F1SlNjWU16dDhxNVR0SlZKNjNQeFV1Rmc0eDNMb1U0aE1ieHg1QkF1bEktLVFhbG80MEdPV2ZrVFZpNUFBci11RUV0cEd0c1FKNDNkd0t3Z0NnQWx3QnlRTzhlaGpxTTBfM1I2bUNjVmxMbFFVVVZZdWtmeXZwbFBjSVE?oc=5",
+   "data": "2026-12-28T19:16:48+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
+   "resumo": ""
+  },
+  {
+   "titulo": "Comissão técnica acelera planejamento do Flamengo para 2027; saiba os próximos passos",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjU0YzlwYWRXT3M4ZG5JRlViOWRKX1U0b0NVeV9xcXZHR1VFRTQwVDBrbHBwZnNQZ0tCeEdYUzFFYXdVUFR0LXloRDBRaXR2UlN2bGFFZXN2c0hLNnQxTjhjVkVYRUFYY3ZxV2p6Z3lUSmcySkpwbVhpeV9obG1nLUszbUtlZ3I5NlFSQnVrRXNWRjVfcVRtcUNVb1dwVlFualRydW5scmxrREIxQ2hCdkJoSEp0VEFkYXN1ejJ5ZnM?oc=5",
+   "data": "2026-12-28T19:03:09+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Grêmio vê Luiz Araújo mais distante e busca ‘Plano B’ para atacante do Flamengo",
+   "link": "https://colunadofla.com/2026/12/gremio-ve-luiz-araujo-mais-distante-e-busca-plano-b-para-atacante-do-flamengo/",
+   "data": "2026-12-28T18:55:39+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Time de Porto Alegre queria contratação de Luiz Araújo, aprovado por Renato Gaúcho A janela de transferências do futebol nacional tem sido discreta, mas é justamente um jogador do Flamengo que está movimentando os basti…"
+  },
   {
    "titulo": "Saiba quem é Sayago e entenda por que o Flamengo decidiu renovar empréstimo",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/saiba-quem-e-sayago-e-entenda-por-que-o-flamengo-decidiu-renovar-emprestimo.ghtml",
@@ -42,23 +154,15 @@
    "resumo": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Além de se movimentar no elenco profissional, como o feito com as contratações de Joaquín Papa e Eduardo Barroca, o Flamengo também tem novidades na sua…"
   },
   {
-   "titulo": "Desejado por torcedores do Flamengo, Gabigol deve ser emprestado novamente pelo Cruzeiro",
-   "link": "https://colunadofla.com/2026/12/desejado-por-torcedores-do-flamengo-gabigol-deve-ser-emprestado-novamente-pelo-cruzeiro/",
-   "data": "2026-12-28T18:13:43+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Atacante está perto de permanecer no Santos em 2027, enquanto parte da torcida rubro-negra ainda alimenta o desejo de vê-lo de volta ao clube. O futuro de Gabigol para a próxima temporada está próximo de uma definição.…"
-  },
-  {
    "titulo": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZnptVjdnamtGN3d3VWVQbEgtN1hrOVp5ejMySWllTjhyN0pVSTJyRElvX0w3cjVzSTFaSFZFZTR1NGhqOE5EbE9rTG51bUZKQmg1R2xacXdxMWFnZ2VOdlFsVUxFZVA4OWJQb0NMVURqRGdtTnpUN25ld191djdUZnFSUVJLY0JFMzdZTnEwYW9MVi1HbkR6dFg2RFhCMnc5cTE5ZUYyaElkS28tWnZ5MVpCY0xQckhicjloVzNsTUtqMVFzOVpHdi02QmlfcTl1dUZ0aA?oc=5",
-   "data": "2026-12-28T17:12:46+00:00",
+   "data": "2026-12-28T17:48:00+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
-   "titulo": "Flamengo x Palmeiras: ingressos da Supercopa começam a ser vendidos hoje",
+   "titulo": "Flamengo x Palmeiras: começa venda de ingressos da Supercopa; veja preços",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU1BuTldpajlNTXhsNjJVVkNQdkUtLXF1MjdrUkdjT1Y0TURMZWJ2VEg2M2dWZ1VDb3V0aWlwNWtRejgtM0ZlelRMOXpJNFJ6aDlCcmN0QnN3bkNERVAyRkM0TGtuNE8zYWxwOG1iZ1Zka2t5d0JFUkpBbHZLeDd0bjk3Y3ZPclBlTTk0SmlnYWpwQlVNUUxpSl8xSllHSUNRSlAySVptY1Q5cE91R2JkRWxlRVhlakpuTERaRmFUcE8ydl9oem43VGdkZWQxNEtsejBQRURTakNGZ0U?oc=5",
    "data": "2026-12-28T16:23:57+00:00",
    "fonte": "uol",
@@ -66,12 +170,12 @@
    "resumo": ""
   },
   {
-   "titulo": "Joaquín Papa antecipa chegada ao Rio e inicia trabalho no Flamengo uma semana antes da reapresentação do elenco",
-   "link": "https://colunadofla.com/2026/12/joaquin-papa-antecipa-chegada-ao-rio-e-inicia-trabalho-no-flamengo-uma-semana-antes-da-reapresentacao-do-elenco/",
-   "data": "2026-12-28T15:53:53+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Treinador uruguaio já está no Rio de Janeiro com os quatro integrantes da comissão técnica O Flamengo já conta presencialmente com Joaquín Papa para iniciar os preparativos da temporada 2027. O treinador uruguaio desemb…"
+   "titulo": "Ex-Flamengo, Leonardo Jardim deve assinar contrato com seleção que avançou para mata-mata da última Copa do Mundo",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YcTVHclJ0bDh2Q2lHLXZqZWNWbEM3dFlhTzJsTUE0bnQzMUlVRTFqQmgxVVdvcngtaFlJdW9NOXNKYzBVTlNwdGJTX3FrSVdZWVFsU0pUN084bDQ?oc=5",
+   "data": "2026-12-28T15:59:37+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
   },
   {
    "titulo": "Marcelinho Carioca opina sobre possível ida de Yuri Alberto ao Flamengo e aconselha atacante",
@@ -96,14 +200,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Alex Sandro encerrou 2026 com o sorriso no rosto após a conquista do decacampeonato brasileiro, mas admite que o ano teve momentos difíceis. Em entrevist…"
-  },
-  {
-   "titulo": "Ronaldo Angelim afirma que pagaria para treinar o Flamengo: “Tem alguém mais flamenguista do que eu?”",
-   "link": "https://colunadofla.com/2026/12/ronaldo-angelim-afirma-que-pagaria-para-treinar-o-flamengo-tem-alguem-mais-flamenguista-do-que-eu/",
-   "data": "2026-12-28T15:02:14+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Herói do hexacampeonato brasileiro relembra recusa à proposta mais vantajosa do Palmeiras e expõe sacrifícios financeiros para defender o Manto Sagrado Ronaldo Angelim voltou a demonstrar toda a paixão pelo Flamengo dur…"
   },
   {
    "titulo": "Jardim tem acordo encaminhado com seleção da Argélia após deixar Flamengo",
@@ -170,36 +266,12 @@
    "resumo": ""
   },
   {
-   "titulo": "Ronaldo Angelim ‘entorta’ Deyverson no Jogo das Estrelas e torcida do Flamengo vai à loucura; veja vídeo",
-   "link": "https://colunadofla.com/2026/12/ronaldo-angelim-entorta-deyverson-no-jogo-das-estrelas-e-torcida-do-flamengo-vai-a-loucura-veja-video/",
-   "data": "2026-12-28T12:28:14+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Magro de Aço, autor do gol do hexacampeonato brasileiro do Flamengo, aplicou drible desconcertante no atacante e arrancou comemorações dos rubro-negros nas redes sociais Aos 51 anos, Ronaldo Angelim mostrou que a habili…"
-  },
-  {
-   "titulo": "Flamengo derrota Minas fora de casa e sobe na classificação após 4ª vitória seguida no NBB",
-   "link": "https://colunadofla.com/2026/12/flamengo-derrota-minas-fora-de-casa-e-sobe-na-classificacao-apos-4a-vitoria-seguida-no-nbb/",
-   "data": "2026-12-28T11:23:45+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Orgulho da Nação superou o Minas, chegou ao quinto lugar e confirmou a boa fase no Novo Basquete Brasil O Flamengo conquistou uma importante vitória no Novo Basquete Brasil (NBB) nesse domingo (27). Fora de casa, o Orgu…"
-  },
-  {
    "titulo": "Flamengo terá de definir futuro de dupla que custou quase R$ 86 milhões",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEE3Wkg5X1pKRGZFMHlEaXFIV3ZEbnM3M3o4S1pta1cyMElrNlZhY2I0UEkyMU1vV1Vna2pWcGpjeU9ZUHdobWlwazI5VXBhT3JvT0tYRUlMRGxYZm9wWEVrS0pKTEJrRERCU29OSjllb1VRTFk4bUVfWUozNWJxNUlxMjV3aEM0WlN2czhwbGVWVjVFMExVWk5mN1BYSE95VExDWEdURTg2ajdOMFE?oc=5",
    "data": "2026-12-28T11:00:00+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
-  },
-  {
-   "titulo": "Os 10 títulos brasileiros do Flamengo: técnico, artilheiro e campanha de cada um",
-   "link": "https://colunadofla.com/2026/12/os-10-titulos-brasileiros-do-flamengo-tecnico-artilheiro-e-campanha-de-cada-um/",
-   "data": "2026-12-28T10:04:37+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Tabela traz técnico, artilheiro e campanha dos 10 títulos do Flamengo no Brasileirão O Flamengo conquistou o décimo título brasileiro em 21 de novembro de 2026, com um empate por 1 a 1 com o Palmeiras no Nubank Parque.…"
   },
   {
    "titulo": "O que 1º contato de nova comissão do Flamengo indica ao elenco para 2027",
@@ -226,20 +298,12 @@
    "resumo": "Conheça mais sobre Joaquín Papa, novo treinador do Flamengo O técnico Joaquín Papa começa, nesta segunda-feira, o trabalho presencial no Flamengo. Ele já vinha realizando reuniões à distância, mas desembarcou no Rio de…"
   },
   {
-   "titulo": "Zico revela mágoa com consórcio do Maracanã e reclama de 'aviso em cima da hora'",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ja3lUaks3ek9wbFNjbVVMN1hPektMdEtYUlVSSGNaODROX01YcHp3YTFzZHFWMHF2NmZFekxYUGV5aGZDZUJGTXNJa1E3MDVfNTV3cXFHdEdxSnR3NkE?oc=5",
-   "data": "2026-12-28T01:16:54+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
+   "titulo": "Zico minimiza polêmica com Xuxa e critica gestão do Maracanã: 'Insensível'",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXRTZXBORHBMTWZLcy1qOTUxMXpUejNnTnJNSmF4bHRGcVFaT2dTc1Z4c1pGZXBiM2FVbGdpSkdRaHl5dUhBVHk1dVpmaWxGMVFLeGY0UkFpa0pfUzl6ckFDU1hQdGpBRkU3VFhQNnJMY21XbVVQVDdNV1hpT3ZXSk00Z1RYNnVuY2F0T19xU015eHFic3NHcHhuS1dUM1B6LTJ3QXBMR2dyUU5NSy1EQVlmZ29jeHZOUXN6WXNKTUc1UXZ0dEt6YXB6dGo0UjN2ZHdEN3JfeWVmNjg?oc=5",
+   "data": "2026-12-28T01:59:29+00:00",
+   "fonte": "uol",
+   "fonteNome": "UOL",
    "resumo": ""
-  },
-  {
-   "titulo": "Zico anuncia despedida do Jogo das Estrelas após 22 anos de tradição e expõe drama físico: “Dói muito”",
-   "link": "https://colunadofla.com/2026/12/zico-revela-despedida-do-jogo-das-estrelas-apos-22-anos-de-tradicao-e-expoe-drama-fisico-doi-muito/",
-   "data": "2026-12-27T23:00:20+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Maior ídolo da história do Flamengo revela necessidade de colocar prótese no joelho e explica sacrifício para participar do tradicional evento beneficente que idealizou O Jogo das Estrelas, tradicional evento beneficent…"
   },
   {
    "titulo": "Flamengo derrota o Minas fora de casa e emplaca quarta vitória consecutiva no NBB",
@@ -272,14 +336,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Leo Ortiz revela conversa com Joaquín Papa e fala da emoção de encontro com Zico O zagueiro Léo Ortiz revelou a empolgação do elenco do Flamengo com a chegada de Joaquín Papa ao comando da equipe. O treinador entrou em…"
-  },
-  {
-   "titulo": "Zico minimiza polêmica com Xuxa e critica gestão do Maracanã: 'Insensível'",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXRTZXBORHBMTWZLcy1qOTUxMXpUejNnTnJNSmF4bHRGcVFaT2dTc1Z4c1pGZXBiM2FVbGdpSkdRaHl5dUhBVHk1dVpmaWxGMVFLeGY0UkFpa0pfUzl6ckFDU1hQdGpBRkU3VFhQNnJMY21XbVVQVDdNV1hpT3ZXSk00Z1RYNnVuY2F0T19xU015eHFic3NHcHhuS1dUM1B6LTJ3QXBMR2dyUU5NSy1EQVlmZ29jeHZOUXN6WXNKTUc1UXZ0dEt6YXB6dGo0UjN2ZHdEN3JfeWVmNjg?oc=5",
-   "data": "2026-12-27T20:59:29+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
   },
   {
    "titulo": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
@@ -322,7 +378,7 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo planeja transmitir os próprios jogos no Brasil a partir de 2030",
+   "titulo": "Flamengo planeja transmitir os próprios jogos com imagem; entenda",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzA5bHJWLXNrV1Q1cGpvd3hGMjBrOXRFTHpQTHg2SzE0V05Ubi0yREhHLWVLVWZhQ0xFamI2eE1GeV9CRVh6SkNuaEhpZk1ZeXpZZC1QbXprMk1YU1MxTjM5eVRiUU5JQVBRUXJqdkVOWnVZZVcyMjlkaTg0LWxPbDNGdUpiVDViNk1vaUp6UmhiY3R4UmprVnlHSTl2RVBZLWRrVUtpclI3Ui02T3Badg?oc=5",
    "data": "2026-12-27T17:45:26+00:00",
    "fonte": "lance",
@@ -498,14 +554,6 @@
    "resumo": ""
   },
   {
-   "titulo": "ENTREVISTA COM PETKOVIC: Bastidores do Flamengo, gols de falta, Adriano e mágoa com diretoria.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXN3RVZzLTVRZHhEYVFQWHB1LTNrbXZzajN0QmNHVGwxbDc0dHl4VUw4d3Bfa0RISGx4MlVHdnhLbHFsUkFabTk0Ui10Zmo0SjU4TFJfRmwtVEljUnAzTTRDVm1QVHFnOW5BU0RHYXd0ZVlEOWlBbVhYN09FX2ZRLUtiSE9EbHFHel9jMmk4NF9NQnpKMEt3d0p5M3hrNXkzSlBvMERzZmcxYnBhR3oxZWpsdFMyczRBRURRSW1idEV0dw?oc=5",
-   "data": "2026-12-26T15:23:38+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Jogo do Flamengo no Kleber Andrade tem 6 mil ingressos vendidos em pleno Natal",
    "link": "https://ge.globo.com/es/futebol/noticia/2026/12/26/jogo-do-flamengo-no-kleber-andrade-tem-6-mil-ingressos-vendidos-em-pleno-natal.ghtml",
    "data": "2026-12-26T14:41:24+00:00",
@@ -624,14 +672,6 @@
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
-  },
-  {
-   "titulo": "Flamengo sinaliza proposta de R$ 36 milhões por Lucas Rodrigues, do Goiás, mas não avança; saiba o motivo",
-   "link": "https://colunadofla.com/2026/12/flamengo-sinaliza-proposta-de-r-36-milhoes-por-lucas-rodrigues-do-goias-mas-nao-avanca-saiba-o-motivo/",
-   "data": "2026-12-25T14:58:03+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Rubro-Negro demonstrou interesse verbal no volante durante gestão de José Boto, mas considera Pedro Henrique uma alternativa para a posição Lucas Rodrigues virou um dos nomes em evidência no mercado da bola brasileiro n…"
   },
   {
    "titulo": "Como Bap explica mercado do Flamengo com tênis, calça e rapadura",
@@ -834,16 +874,16 @@
    "resumo": ""
   },
   {
-   "titulo": "A Copa é Delas: O retorno de Angelina ao Vasco, bastidores do Flamengo e Copa do Mundo 2027",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHd1aU5tcm0xM1F1cUZZYUZXR3hCZHpOTHRRZXZRSjZRc3RJU0VFMUpZMFdKd0pHSlEzbnlPZ0wxM2xzelZMQlFLZGdNZ0NaSmZUNXVFcEQxVjNxLWNYNlRIbmp2U3JLU0RmZlZJOF9GWWNYc2JTOXdIZGNKeHRESGpQcnhpNjFKTE8zVDB1Nks5N3I1V05ETlFHS0o0dlhfaUJ1WEhQekI2ak1kOWp6RzdmcnNKSWktWm40bU9uQ3lkdWJn?oc=5",
+   "titulo": "“O FLAMENGO JAMAIS CONTRATARIA”: A curta e curiosa carreira de Joaquín Papa nos gramados",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnZtS1lrbXdjOTVwN2VXWGtjNWlkMG55WUk5RXJCWURIdkEwUHpwa2E4S3ZOYk9MZXdHbHJvcUhlMlNwRXNrMTFKXzFBWTNNcElfejAyM24yS1ZaUGg5ZTdEUkdxU1NCa0FPV2hJOW9qTVhUTnpoQU5HeEZyWUhISXFWMURvaE9ZWkctTTJEVFRyTGd2TEZQY3d3QnhxSmRjREFFY3FHazdFRVFSU3BIVXRXeGs4X3RYVGNn?oc=5",
    "data": "2026-12-23T18:10:41+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
   },
   {
-   "titulo": "“O FLAMENGO JAMAIS CONTRATARIA”: A curta e curiosa carreira de Joaquín Papa nos gramados",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnZtS1lrbXdjOTVwN2VXWGtjNWlkMG55WUk5RXJCWURIdkEwUHpwa2E4S3ZOYk9MZXdHbHJvcUhlMlNwRXNrMTFKXzFBWTNNcElfejAyM24yS1ZaUGg5ZTdEUkdxU1NCa0FPV2hJOW9qTVhUTnpoQU5HeEZyWUhISXFWMURvaE9ZWkctTTJEVFRyTGd2TEZQY3d3QnhxSmRjREFFY3FHazdFRVFSU3BIVXRXeGs4X3RYVGNn?oc=5",
+   "titulo": "A Copa é Delas: O retorno de Angelina ao Vasco, bastidores do Flamengo e Copa do Mundo 2027",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHd1aU5tcm0xM1F1cUZZYUZXR3hCZHpOTHRRZXZRSjZRc3RJU0VFMUpZMFdKd0pHSlEzbnlPZ0wxM2xzelZMQlFLZGdNZ0NaSmZUNXVFcEQxVjNxLWNYNlRIbmp2U3JLU0RmZlZJOF9GWWNYc2JTOXdIZGNKeHRESGpQcnhpNjFKTE8zVDB1Nks5N3I1V05ETlFHS0o0dlhfaUJ1WEhQekI2ak1kOWp6RzdmcnNKSWktWm40bU9uQ3lkdWJn?oc=5",
    "data": "2026-12-23T18:10:41+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
@@ -986,14 +1026,6 @@
    "resumo": "Vini Jr. é tietado por rivais em jogo do Real; Endrick pede pra sair Cria do Ninho do Urubu, o atacante Vini Jr se declarou para o Flamengo e afirmou que seu maior sonho é retornar ao clube em algum momento da carreira.…"
   },
   {
-   "titulo": "Flamengo deve viajar quase sete vezes mais que o Palmeiras até a Supercopa",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenlBRG5LZHBSQzRvME0xUy1JUlByazhhVWU5RnJ0emc5c3FaWGlKaHVtVDJfUkw2V0c3UEdnNTF4ZWF0bmxEdnRtU193dWhBQ3d3TE0tV3FXZXpwQWc2NkNJSDJJQmVLVzZHSFNyUDU4ZEJ2bUdaeERPdDJPX0hibVFvTk1qNmpZaFozTE9uWmMtZE1tcmhzY0hsWWQwanI3dTdLbElTUEt0RmNZd2JwM1g1RVlWdw?oc=5",
-   "data": "2026-12-22T19:29:22+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "CBF confirma Brasília como sede da Supercopa Rei 2027 entre Palmeiras e Flamengo",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVmVEOFlzMkE1Ql9Fcm5UWEc1VEJXSW5Ca2IwelB6QWxVN2Jwdk1IdXVKU2lWZXhfcXRnSWE1UXRQVjJJSnVSVFB6Z0ZodkYtcnU1RXZQRWtHMVYtQU5GN0NRT3BwVFNTRHNRN0NURXVwLTFFWkU5TXZTRF96ZG1IVnR1Rm9XUUZVWmVmY0t5QVBZSXkzU052Tm4yWXprX25FQzdpVjFOX0VhN3RwV3VORFNoejViOE5PMUJ2c3ZTSG9Vd0hidWhnbFNMLVhLSm9QMk5UcDJVWTctNXVNOXRHOExMNVRIQQ?oc=5",
    "data": "2026-12-22T17:15:00+00:00",
@@ -1032,6 +1064,14 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Saúl revela drama familiar e comemora assistência em retorno após lesão Uma estratégia de sucesso repetida. O Flamengo replicou os procedimentos da temporada passada e rodou o elenco nas 65 partidas de 2026. Em 2025, is…"
+  },
+  {
+   "titulo": "Ibson comenta sobre chegada de Joaquín Papa ao Flamengo",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2xLOVA0NDhsRkUtcElYUkZtTk5uY3ZwaW9lZnhjcGttUXNCZHZ3ZDE2LUpqV0xkOWlKWDAyNklMOWw3SzloNWhOSHg2Wnk2ejZ0OC13d1pJYld6SnJhWHhYM3VhM0xTb0cydEpDLXhQSGJyR1k5OUFoS2NfbXhRRlhXMFd5ckZvRmhkQTAwaTY?oc=5",
+   "data": "2026-12-22T14:27:10+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
   },
   {
    "titulo": "Vila Nova x Flamengo: estreia dos dois times no Brasileirão será em Brasília",
@@ -1106,22 +1146,6 @@
    "resumo": "Flamengo 92 x 75 Osasco | melhores momentos | 14ª rodada | NBB 2026/2027 O Flamengo não teve muito trabalho para vencer o penúltimo lugar do NBB (Novo Basquete Brasil), o Osasco, nesta segunda-feira. No primeiro dos doi…"
   },
   {
-   "titulo": "Mercado: Fla estuda troca com Grêmio, São Paulo acerta com zagueiro e mais",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVFNmajdBUEowQVcyU0xUMkFwTW5FQjlEdVZqdktvR19maGtpdnVoUjl5anFRVlJ4azRxamE0SkljWTFzNk52WTdXX2RXanU3YVc4bG50SURNbXdoWjcwbHUzSjRmbXhYT05ITW12X1Z4RlFrdUhOM2RpMEw2SmI0Tk5ZMEw2OEQzdUNadGtENUZkZ3BtdEFFNkRDVXJXSWxQTnI5LUhBN2IzNURtX0ZrMzFXSWZjMk9pRWM5V0JHVG5nVXZ3T2JNTzNKNXd3MU8wNmpxb0w3bVJFN3pI?oc=5",
-   "data": "2026-12-21T22:31:15+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Petkovic alerta Joaquín Papa sobre o Flamengo: 'Não é bem assim'",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNQMWFuaFU1d2xYdEkxVnJNbndmcGJHWEkySE5wM1hCQUdwUUJtRWsxcTBNLUdSWmFVQUZQeVN2TVo3VGQwOGJ4VjVwUzlyQjBKNGRoMlBHRURTSVR0MEx1WF9IVWRwdi00ODVKazlTamYyRXh3RXpYd1poRTZEdGhMQUFJTlhIQ3VRUXJzdjk2ZFNHM2NoemVCdWJTekx5RERCemFTMGU1ckdnLVVScE1LLThNTlBPaFpoQmdpNjhCUWx3Z0NKeQ?oc=5",
-   "data": "2026-12-21T21:22:43+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
    "titulo": "Joaquín Papa retorna ao Uruguai após ajustar planejamento do Flamengo, e Barroca avalia: \"Reuniões produtivas\"",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/21/joaquin-papa-retorna-ao-uruguai-apos-ajustar-planejamento-do-flamengo-e-barroca-avalia-reunioes-produtivas.ghtml",
    "data": "2026-12-21T21:09:43+00:00",
@@ -1178,14 +1202,6 @@
    "resumo": "Veja os nomes do radar do Grêmio para reforçar o ataque O Grêmio tem negociações com o Flamengo pelo atacante Luiz Araújo. Os clubes conversam para que ocorra uma troca, com a ida de Pedro Gabriel para o Rio. Conheça ma…"
   },
   {
-   "titulo": "Landim fala de volta à política do Flamengo, estádio, cita perseguição de Bap e vê finanças do clube em risco sem bets: 'Começa a preocupar'",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTGFOM2tXSlJRY2lIZm5uV0tmTEVhMlczM0hEMUtVQzN3UzB3dEE0WDByRm00UWVIRXJRU19JVFZlbkU4Zk04clplam5mWDRSLVJ4cTZlUzdlWDB0S0U5bGRNajhPYnBnbVM0dmtLQ3NJeGkxVlg3dWVXNmhINGw5bWEyd2h5LTU5RnlzSE5yejdHUjFQaGhCVE5qT2RXTDZRb29QRVNQSm1hQURab2pPMTFWcHQwZkNmNGZtYWhGZzJjMFRERXA5Q0ZxSHA0UGdOMjhnZ2FaYlk0ajJiQ0tDY3Z1UEJjUlpFRWp3RFRNeWRyMWIxalFlS1d5d1kwRmNi?oc=5",
-   "data": "2026-12-21T12:14:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
-  },
-  {
    "titulo": "Flamengo prioriza base em chegada de Barroca e projeta melhor aproveitamento de jovens",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/21/flamengo-prioriza-base-em-chegada-de-barroca-e-projeta-melhor-aproveitamento-de-jovens.ghtml",
    "data": "2026-12-21T07:00:00+00:00",
@@ -1216,22 +1232,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Papo de Colecionador: Uma viagem no tempo pelas camisas do Fla O Flamengo passará por uma readequação na sua folha salarial para 2027, mas existe a possibilidade de o elenco aumentar com o retorno de jogadores emprestad…"
-  },
-  {
-   "titulo": "Raio-X dos reforços: Paquetá terá brecha para crescer no Flamengo em 2027, e Freitas ganha espaço",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/20/raio-x-dos-reforcos-paqueta-tera-brecha-para-crescer-no-flamengo-em-2027-e-freitas-ganha-espaco.ghtml",
-   "data": "2026-12-20T07:00:00+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "Papo de Colecionador: Uma viagem no tempo pelas camisas do Fla A temporada do futebol brasileiro chegou ao fim, e o Flamengo pode analisar com calma os seus reforços contratados. Em comum, todos eles vivem uma situação…"
-  },
-  {
-   "titulo": "Brasileirão 2027: CBF divulga tabela",
-   "link": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/19/brasileirao-2027-cbf-divulga-tabela.ghtml",
-   "data": "2026-12-19T21:10:10+00:00",
-   "fonte": "ge",
-   "fonteNome": "ge",
-   "resumo": "CBF divulga regulamento do Brasileirão 2027 A CBF divulgou neste sábado, a tabela básica das 38 rodadas do Campeonato Brasileiro de 2027. Assim como ocorreu em 2026, o torneio será disputado de janeiro a dezembro. A com…"
   }
  ]
 }
