@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T19:44:17.414419+00:00",
+ "atualizadoEm": "2027-01-02T01:09:59.323236+00:00",
  "fontes": [
   {
    "id": "ge",
@@ -11,7 +11,7 @@
    "id": "espn",
    "nome": "ESPN Brasil",
    "ok": true,
-   "itens": 12
+   "itens": 11
   },
   {
    "id": "colunadofla",
@@ -23,22 +23,70 @@
    "id": "lance",
    "nome": "Lance!",
    "ok": true,
-   "itens": 35
+   "itens": 36
   },
   {
    "id": "uol",
    "nome": "UOL",
    "ok": true,
-   "itens": 33
+   "itens": 31
   }
  ],
  "itens": [
   {
-   "titulo": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEE3cjg4NHVaVkFhYW5TWjl3ZWxJV2VhQmpyM1I4NDlwaEQxNkFZMVM2dXhZX2gtZFlMMFl3d05hQmltbGtRMFV2anRTR1pORW5fcUZMRGxHdnpTLWtVNVRicU5aRl9QRlMxTjlGVjhBZ01LeEhSclktSlFLWmt2STgwSFdLbEhXcGh5Vkx1alNJbVdqb2p5aEZsV29zQWY4aVBGSklaQk1UM0JWZ1Y0RHc5V3BGa1c1SGdjNXVmaVdPbDlnZ0FjYk9zYWJkYWpLenA0ZDhtamdvMkVxUWtlX0lwRUc2WkZpblhTT3NuT3l1YUdKa1E?oc=5",
-   "data": "2027-01-01T19:40:21+00:00",
+   "titulo": "Leeds supera gol de ex-Flamengo, goleia o Everton e 'dorme' no G4 da Premier League",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aOUh0b0hTdEQzRi1lcVhWbzZILWtBOUtBTEZ6VEMtRHpvVTZ6dzlDRGk1V001LTdqZTdxTjJhZXpfY3lvZmpBRzZiMWFzRnVOd1VZMUIzUTRkU1N0NGc?oc=5",
+   "data": "2027-01-01T22:26:31+00:00",
    "fonte": "espn",
    "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Pulgar, do Flamengo, revela que é torcedor do Colo-Colo; time chileno jogará a Libertadores",
+   "link": "https://colunadofla.com/2027/01/pulgar-do-flamengo-revela-que-e-torcedor-do-colo-colo-time-chileno-jogara-a-libertadores/",
+   "data": "2027-01-01T21:45:21+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Volante do Flamengo, Erick Pulgar nunca jogou no clube do coração No Flamengo desde 2022, Erick Pulgar marcou o nome na história de uma das gerações mais vencedoras do Rubro-Negro. Atualmente com 32 anos, o volante está…"
+  },
+  {
+   "titulo": "Onde assistir ao vivo aos 6 jogos do Flamengo na 1ª fase do Carioca",
+   "link": "https://colunadofla.com/2027/01/onde-assistir-ao-vivo-aos-6-jogos-do-flamengo-na-1a-fase-do-carioca/",
+   "data": "2027-01-01T20:50:25+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "FERJ divulgou a divisão de transmissões dos jogos do Flamengo no Campeonato Carioca O ano de 2027 chegou, então, falta pouco para o Flamengo entrar em campo novamente. No dia 14 de janeiro, o Mais Querido encara o Boavi…"
+  },
+  {
+   "titulo": "Com 10 jogadores em reta final de contrato, Flamengo prioriza renovações",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFE0U2tnWVNWdWloRExxcEJoOGhnaFpNVDFDOWY4OTBDZWNqbGx3TGVudkdTZnNROEMzTldhY0dhSm5WRGFFVXBtSW5IZ1lNcElmLUhXTF9BTVZMcFgwWFZQMUotc3V0R3AzNlBKRl81a1k5OU1iYzYxbDBGOHpOeUtBc20yTWZ1QU1hb0xjNXRqNTJvV05OX28zRV9CLTBLWFVqUzN1NFBkeVVEU1NR?oc=5",
+   "data": "2027-01-01T20:38:52+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
+   "resumo": ""
+  },
+  {
+   "titulo": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEE3cjg4NHVaVkFhYW5TWjl3ZWxJV2VhQmpyM1I4NDlwaEQxNkFZMVM2dXhZX2gtZFlMMFl3d05hQmltbGtRMFV2anRTR1pORW5fcUZMRGxHdnpTLWtVNVRicU5aRl9QRlMxTjlGVjhBZ01LeEhSclktSlFLWmt2STgwSFdLbEhXcGh5Vkx1alNJbVdqb2p5aEZsV29zQWY4aVBGSklaQk1UM0JWZ1Y0RHc5V3BGa1c1SGdjNXVmaVdPbDlnZ0FjYk9zYWJkYWpLenA0ZDhtamdvMkVxUWtlX0lwRUc2WkZpblhTT3NuT3l1YUdKa1E?oc=5",
+   "data": "2027-01-01T20:28:00+00:00",
+   "fonte": "espn",
+   "fonteNome": "ESPN Brasil",
+   "resumo": ""
+  },
+  {
+   "titulo": "Técnico do Cruzeiro, Artur Jorge revela que foi procurado pelo Flamengo após saída de Leonardo Jardim",
+   "link": "https://colunadofla.com/2027/01/tecnico-do-cruzeiro-artur-jorge-revela-que-foi-procurado-pelo-flamengo-apos-saida-de-leonardo-jardim/",
+   "data": "2027-01-01T20:00:36+00:00",
+   "fonte": "colunadofla",
+   "fonteNome": "Coluna do Fla",
+   "resumo": "Artur Jorge tem longo contrato com o Cruzeiro Depois do comunicado de Leonardo Jardim sobre a não permanência no Flamengo para 2027, o clube foi intenso na busca por um substituto. Antes de fechar com Joaquín Papa, o Ma…"
+  },
+  {
+   "titulo": "Joia do Flamengo termina 2026 com dois títulos e espaço aberto no profissional",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNndyaUI0LW15RTAtOTk4aC10aEx4dDU1RDIyR3BYTEdsZTZsdG5CTTB4dlYzV2NMY0ZaOC1lQ2hyU01VTVB2U0xxVmtxN292YkRoV1NsSVJqUFNmdTd4dzF0VEh3MEt5MDBXRjNKb0hmS1hfSXZVeC16MFZOTFVCTTNyNFNYTTU5eHEzRlFkRWlCZ3Uwbi13OUZCSGxQUFZLa3FOTENpMUdUdEY2QlhVbGV2LXpablV0dWtYRHBmNEktaE5ENWlxcVNR?oc=5",
+   "data": "2027-01-01T20:00:00+00:00",
+   "fonte": "lance",
+   "fonteNome": "Lance!",
    "resumo": ""
   },
   {
@@ -66,14 +114,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Léo Nannetti: conheça a joia do Flamengo que ganha espaço em 2027",
-   "link": "https://colunadofla.com/2027/01/leo-nannetti-joia-flamengo-2027/",
-   "data": "2027-01-01T18:53:31+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Com a saída de Dyogo Alves, goleiro de 19 anos assume a terceira posição na hierarquia da equipe e inicia nova etapa no profissional O Flamengo começa 2027 com uma novidade na hierarquia dos goleiros. Segundo informaçõe…"
-  },
-  {
    "titulo": "Estudo aponta que Arrascaeta, do Flamengo, é ‘gêmeo’ de Lamine Yamal; entenda",
    "link": "https://colunadofla.com/2027/01/estudo-aponta-que-arrascaeta-do-flamengo-e-gemeo-de-lamine-yamal-entenda/",
    "data": "2027-01-01T18:35:26+00:00",
@@ -96,14 +136,6 @@
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
-  },
-  {
-   "titulo": "Flamengo pode igualar marca histórica do São Paulo e conquistar tri do Brasileirão em 2027",
-   "link": "https://colunadofla.com/2027/01/flamengo-tri-brasileirao-2027/",
-   "data": "2027-01-01T17:46:56+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Rubro-Negro venceu o Brasileirão em 2025 e 2026 e tenta igualar feitos de Santos e São Paulo na história do campeonato O Flamengo chega a 2027 com a chance de conquistar o tricampeonato brasileiro consecutivo, algo inéd…"
   },
   {
    "titulo": "Palmeiras supera Flamengo e Cruzeiro e fecha ano com melhor aproveitamento da Série A",
@@ -260,18 +292,10 @@
   {
    "titulo": "Rafael Reis: Melhor do Brasil, ataque do Fla é só o 37º do mundo em 2026; veja ranking",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZm5VcHQ3a3hmcnBkcmQ1UnhHTHlFY1NxcmtmdDBMRmJWVm42RVA5TjZlMl9qMTM1eHJqdFBJazdIbTZfYXFVaGdmQThaNzBiSF92SVJPd21lZ0RjR0F4NjhPMDI2Y01uYVdMclZoTVhhMWZUNXE3aVdtR3NwbUQxb09CcG4yOWdfMFNoTV9DUXVFMjVqV1gtUjZGMVNXUFNaTXBpNFFRU0Y2WHBHOEhnWXUzZkpjb3FheF9HZkJtb01VTGR3aHBRcWJPVXN2OG9ORllrQ0F4WjZSM0p5?oc=5",
-   "data": "2026-12-31T13:30:00+00:00",
+   "data": "2026-12-31T08:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
    "resumo": ""
-  },
-  {
-   "titulo": "Flamengo promove trio que se destacou na Copa do Mundo Sub-17 para o profissional",
-   "link": "https://colunadofla.com/2026/12/flamengo-promove-trio-que-se-destacou-na-copa-do-mundo-sub-17-para-o-profissional/",
-   "data": "2026-12-31T11:22:14+00:00",
-   "fonte": "colunadofla",
-   "fonteNome": "Coluna do Fla",
-   "resumo": "Gabriel Werneck, Daniel Thuram e João Vitor Couto vão treinar com o elenco de Joaquín Papa Uma das prioridades do Flamengo para 2027 é o aproveitamento dos garotos oriundos das categorias de base. Até mesmo jovens do ti…"
   },
   {
    "titulo": "Apenas um sobrevivente do Ninho ainda está no Flamengo, e não como jogador",
@@ -368,14 +392,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Sorteio da Copa do Mundo Feminina de 2027 revela os oito grupos do torneio O Governo do Estado do Rio de Janeiro e o Consórcio Fla-Flu fecharam com a Fifa novo acordo para o aluguel do Maracanã para a Copa do Mundo Femi…"
-  },
-  {
-   "titulo": "Morre Eduardo Moraes, o Vassoura, responsável pelo histórico anúncio do 'Senhor Waldemar' no Flamengo; relembre",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DSVdaVjhYRHVKOGxJdzZkOTVycW95N0VKMUl1Z3FoRFR0N3hNTVRWclhkQVNoanZienJlNHlGV2dNY194dXdnV19VR1NSek1Xc1VkUXJtZXFQdU5Ga2c?oc=5",
-   "data": "2026-12-30T17:52:49+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
-   "resumo": ""
   },
   {
    "titulo": "Despedida em paz: Leonardo Jardim agradece à torcida do Flamengo e exalta títulos de 2026",
@@ -578,14 +594,6 @@
    "resumo": ""
   },
   {
-   "titulo": "Mauro Cezar Pereira: Flamengo TV transmitindo o Brasileirão: ambição real ou mera estratégia?",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcUFmMlFrSWtiUl9Ddy1uSHpmcXJGb19uRWVEQzJyRzJqWGFUTDVUZmZuSlJIRXRWaDhsWFB6OFZZdEFERFBtaHBvYWVKS2puVWtkblNQOEx5d3JfazRTZHZDMm1KcXBMYVlibmlqMm15VU5nRDFWREtnM01ORTA1MXZpR0RYN1BxTU8tMGtYQzlrXzZSMWZuQmJ6dkVxWWgwSGlHQkxvaXF0ZTJDbkxjZnM5QzV0OXk3bW5vVXB5YS1lRFVPT2NzbE9HT2w3UUZmbXdFVHVsaEZDeFA5alU2Qmh4MjY2QzA?oc=5",
-   "data": "2026-12-29T08:30:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
    "titulo": "Rodrigo Mattos: Flamengo negocia e já se adapta a caixa apertado em 2027 por fim de bets",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2M2ZUtpdW1OQ2FPTjhlakF5bFF1c0lFTEdiNWlMV0VvU3ZTcVRVdFowSndMWXhwNzlFSXdvQjZLV2FjNHFBbUxXZ1lGNDJIdVQtTFY5SFV3clI0OS1wT0dHaFJGcXc2S1FPTW9YWVFKc1gyVDBzMnRwd2d0M2wyXzZwLTVyMHpfdDhCb2F6NU04dktycmswaG1pT21BQmRrVmxnMm5VZlFmZ1FYbGJQWlJ6RDJYUXFYSEFSTHhwcm9OUTZBODRzOFR0TUl2UEdqemFGTjd1S053dk10OGt4Vll2RQ?oc=5",
    "data": "2026-12-29T08:30:00+00:00",
@@ -770,7 +778,7 @@
    "resumo": ""
   },
   {
-   "titulo": "Flamengo terá de definir futuro de dupla que custou quase R$ 86 milhões",
+   "titulo": "Papa precisa definir futuro de dupla que custou R$ 86 milhões ao Flamengo",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEE3Wkg5X1pKRGZFMHlEaXFIV3ZEbnM3M3o4S1pta1cyMElrNlZhY2I0UEkyMU1vV1Vna2pWcGpjeU9ZUHdobWlwazI5VXBhT3JvT0tYRUlMRGxYZm9wWEVrS0pKTEJrRERCU29OSjllb1VRTFk4bUVfWUozNWJxNUlxMjV3aEM0WlN2czhwbGVWVjVFMExVWk5mN1BYSE95VExDWEdURTg2ajdOMFE?oc=5",
    "data": "2026-12-28T11:00:00+00:00",
    "fonte": "lance",
@@ -783,14 +791,6 @@
    "data": "2026-12-28T08:30:00+00:00",
    "fonte": "uol",
    "fonteNome": "UOL",
-   "resumo": ""
-  },
-  {
-   "titulo": "Jake Paul, Iniesta e até premiação com o Flamengo: eventos em Dubai reúnem astros do esporte no fim do ano",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTVpdl8tN3FRR1BPUVlDbmRSckR4LUE0MVFHUWlXbjRLWWtObmJjMUFqeVpCTFRzcE56eFNIV2t2RzBQeEV2alJNOFVYeGIyWXkxanpfLVV1Z0I3SzFHbWlrMjVQa2dLVndlWW9BLWdreG0waGUybjdiTVZPZlZvcjBhTFViLXUyZ3N0Mm9xYlB2RFZHbl84NWx5WVgxZkxDOElwM280QnNiNzRqeWozcTdyV2RGbjI0M2NDWmpHaklvUGhsUk51X25B?oc=5",
-   "data": "2026-12-28T08:00:00+00:00",
-   "fonte": "espn",
-   "fonteNome": "ESPN Brasil",
    "resumo": ""
   },
   {
@@ -877,14 +877,6 @@
    "titulo": "Argentinos se revoltam com 'reforço' do Flamengo para 2027: 'Ninguém explica'",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnBsLWdUZ1Z4M29QZUxzUTR5RFdFZlZ3b2wwLWpjazZ4Z05pcXZPQThYWGhsMlFaR0tuUWlaSThiUThLLTlCTmhfMW5qMkF3TFNjakl5WHhHRDYxQUU0WXRNR2o1RFRVTkRTcjRrak1SQ3duLVlIX1FaU0UwZ2RibEFYa0kwSUUtMnk5bzY5N1R4MklRS2Z4U3NuMUszTzBTZHkxbHBMTGhNczV6M1RfcUxtM0YydFU?oc=5",
    "data": "2026-12-27T19:02:22+00:00",
-   "fonte": "lance",
-   "fonteNome": "Lance!",
-   "resumo": ""
-  },
-  {
-   "titulo": "Flamengo planeja transmitir os próprios jogos com imagem; entenda",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzA5bHJWLXNrV1Q1cGpvd3hGMjBrOXRFTHpQTHg2SzE0V05Ubi0yREhHLWVLVWZhQ0xFamI2eE1GeV9CRVh6SkNuaEhpZk1ZeXpZZC1QbXprMk1YU1MxTjM5eVRiUU5JQVBRUXJqdkVOWnVZZVcyMjlkaTg0LWxPbDNGdUpiVDViNk1vaUp6UmhiY3R4UmprVnlHSTl2RVBZLWRrVUtpclI3Ui02T3Badg?oc=5",
-   "data": "2026-12-27T17:45:26+00:00",
    "fonte": "lance",
    "fonteNome": "Lance!",
    "resumo": ""
@@ -1008,14 +1000,6 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 Depois de um 2025 mágico, o Flamengo viveu um ano de muitos altos e baixos em 2026. Com frustrações no futebol, troca de comando, desgastes internos por dif…"
-  },
-  {
-   "titulo": "Flamengo é o clube mais valioso do Brasil e tem Palmeiras no encalço; veja ranking",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR0R5Mkx6N2NLajJLeWdXSWhyN295clpIa2FFYkZWdWJITF95dnlIQnk4WXlYeE9VaFd1eUZXRTJ2U2pXVnluT0ZIWnNqa2p1NDB0TlFyeEQzZGZ4ZzF2VlFTTW9fcV9tLTlRYmVzcXNKU3VTT1EzcDVoVXNZQkFVQ2I2N1ZqRkJoN1BJXzlEQURrbW9nTGhGMkdBcll1alBaMDFZUm5POW14TFpzbFlBb3pTeHh3MjNPckVCQWQ4TnhmcTg1Q0pudHo4Xy1kcXVsTm44c2k5MHFqWHNzMXJBTUoyaC1McVU?oc=5",
-   "data": "2026-12-25T21:50:00+00:00",
-   "fonte": "uol",
-   "fonteNome": "UOL",
-   "resumo": ""
   },
   {
    "titulo": "Flamengo x Boavista: ingressos no Mangueirão para estreia do Cariocão custam a partir de R$ 125",
@@ -1232,6 +1216,22 @@
    "fonte": "ge",
    "fonteNome": "ge",
    "resumo": "Veja os nomes do radar do Grêmio para reforçar o ataque O Grêmio tem negociações com o Flamengo pelo atacante Luiz Araújo. Os clubes conversam para que ocorra uma troca, com a ida de Pedro Gabriel para o Rio. Conheça ma…"
+  },
+  {
+   "titulo": "Flamengo prioriza base em chegada de Barroca e projeta melhor aproveitamento de jovens",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/21/flamengo-prioriza-base-em-chegada-de-barroca-e-projeta-melhor-aproveitamento-de-jovens.ghtml",
+   "data": "2026-12-21T07:00:00+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "A estrutura do Departamento de Futebol do Flamengo, sem um diretor O Flamengo mudou o modelo de gestão e investimento nas categorias de base nos últimos anos. Depois de dar alguns passos atrás, como definiu o presidente…"
+  },
+  {
+   "titulo": "Ídolo do Botafogo, Luiz Henrique cita conversa com Flamengo e descarta retorno ao Brasil: \"Quero muitos anos lá fora\"",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/20/idolo-do-botafogo-luiz-henrique-cita-conversa-com-flamengo-e-descarta-retorno-ao-brasil-quero-muitos-anos-la-fora.ghtml",
+   "data": "2026-12-20T22:40:49+00:00",
+   "fonte": "ge",
+   "fonteNome": "ge",
+   "resumo": "Bizarelo detalha desafios e presença de Gabriel de Alba na reestruturação do Botafogo Ídolo do Botafogo pelas conquistas no Brasileirão e na Libertadores de 2024, Luiz Henrique não planejar voltar ao futebol do Brasil.…"
   }
  ]
 }
